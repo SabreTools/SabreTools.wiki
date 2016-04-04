@@ -5,7 +5,7 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
     * [History of the Project](https://github.com/mnadareski/wizzardRedux/wiki/Introduction#history-of-the-project)
     * [Current Development](https://github.com/mnadareski/wizzardRedux/wiki/Introduction#current-development)
     * [Future Development](https://github.com/mnadareski/wizzardRedux/wiki/Introduction#future-development)
-* Build a Local Copy
+* [Build a Local Copy](https://github.com/mnadareski/wizzardDesktop/wiki/Build-a-Local-Copy)
 * Development Information
     * Coding Practices
     * [DAT File Formats](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats)
