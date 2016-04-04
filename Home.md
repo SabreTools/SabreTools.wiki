@@ -7,7 +7,7 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
     * [Future Development](https://github.com/mnadareski/wizzardRedux/wiki/Introduction#future-development)
 * [Build a Local Copy](https://github.com/mnadareski/wizzardDesktop/wiki/Build-a-Local-Copy)
 * Development Information
-    * Coding Practices
+    * [Coding Practices](https://github.com/mnadareski/wizzardDesktop/wiki/Coding-Practices)
     * [DAT File Formats](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats)
         * [RomVault Format](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats#romvault-format)
         * [Logiqx XML Format](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats#logiqx-xml-format)
