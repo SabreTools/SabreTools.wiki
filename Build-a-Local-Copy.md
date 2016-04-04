@@ -12,5 +12,5 @@
 2. Extract the project to an empty directory
 3. Open the solution in the root of the extracted project directory
 4. Build the solution
-5. **Optional** Place the DATabase.sqlite and Headerer.sqlite files from the latest release in the build directory
+5. (**Optional**) Place the DATabase.sqlite and Headerer.sqlite files from the latest release in the build directory
     * The pre-populated databases contain information that will make it easier to test your builds locally
