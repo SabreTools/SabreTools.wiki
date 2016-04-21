@@ -9,7 +9,7 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
 * Development Information
     * [Coding Practices](https://github.com/mnadareski/wizzardDesktop/wiki/Coding-Practices)
     * [DAT File Formats](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats)
-        * [RomVault Format](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats#romvault-format)
+        * [ClrMamePro Format](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats#clrmamepro-format)
         * [Logiqx XML Format](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats#logiqx-xml-format)
         * [MAME Software List XML Format](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats#mame-software-list-xml-format)
         * [RomCenter Format](https://github.com/mnadareski/wizzardRedux/wiki/DAT-File-Formats#romcenter-format)
