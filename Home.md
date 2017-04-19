@@ -17,7 +17,7 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
         * [RomCenter Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#romcenter-format)
         * [SabreDAT Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#sabredat-format)
         * [SFV Hashing Formats](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#sfv-hashing-formats)
-        * [Standardized CSV and TSV Formats](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#standarized-csv-and-tsv-formats)
+        * [Standardized CSV and TSV Formats](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#standardized-csv-and-tsv-formats)
     * [Add a New Import Class](https://github.com/SabreTools/wizzardRedux/wiki/Add-a-New-Import-Class)
 
 **Note:** This Wiki is subject to change as the project progresses. Please check back periodically for new or updated information.
