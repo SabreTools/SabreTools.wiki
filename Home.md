@@ -9,11 +9,15 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
 * Development Information
     * [Coding Practices](https://github.com/SabreTools/SabreTools/wiki/Coding-Practices)
     * [DAT File Formats](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats)
+        * [AttractMode Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#attractmode-format)
         * [ClrMamePro Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#clrmamepro-format)
         * [Logiqx XML Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#logiqx-xml-format)
         * [MAME Software List XML Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#mame-software-list-xml-format)
+        * [OfflineList XML Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#offlinelist-xml-format)
         * [RomCenter Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#romcenter-format)
         * [SabreDAT Format](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#sabredat-format)
+        * [SFV Hashing Formats](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#sfv-hashing-formats)
+        * [Standardized CSV and TSV Formats](https://github.com/SabreTools/wizzardRedux/wiki/DAT-File-Formats#standarized-csv-and-tsv-formats)
     * [Add a New Import Class](https://github.com/SabreTools/wizzardRedux/wiki/Add-a-New-Import-Class)
 
 **Note:** This Wiki is subject to change as the project progresses. Please check back periodically for new or updated information.
