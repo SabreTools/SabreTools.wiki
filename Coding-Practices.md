@@ -1,6 +1,10 @@
-**Below is a list of coding practices for this project in no necessary order:**
+# Coding Practices
 
-* The proper way to use brackets { } is to put them on the next new line not next to the statement.
+Below is a list of coding practices for this project in no necessary order:
+
+## Brackets
+
+The proper way to use brackets { } is to put them on the next new line not next to the statement.
 
 **INCORRECT**
 
@@ -14,7 +18,9 @@
         // code
     }
 
-* Function naming should use camel case, not an underscore to separate words
+## Naming
+
+Function naming should use camel case, not an underscore to separate words
 
 **CORRECT**
 
@@ -30,7 +36,9 @@
         // CODE
     }
 
-* Comment code as often as necessary to clarify what functions or code blocks do.
+## Comments
+
+Comment code as often as necessary to clarify what functions or code blocks do. More specifically, place a summary comment before the name of the class to explain its purpose and include any developer notes and TODOs. Try to avoid placing large notes and TODOs in the code itself unless it is required for clarity.
 
 **EXAMPLES**
 
@@ -48,9 +56,16 @@
 
         // If it doesn't, create the table
         ...
+
+		// TODO: Extract this later
+		...
     }
 
-* Avoid duplicating code. If a block of code of significant size (3+ lines usually) is used multiple times within the code, create a method and abstract it. If the block is duplicated across multiple classes, create a helper class (if the function is significantly different than existing classes) to add the method to or add to an existing helper class.
-* A class should represent a single function or set of highly related functions. For example, a class should not contain importing and exporting DATs. On the contrary, having similar functions spread across multiple classes is unnecessary. If it's an edge case, contact the project lead for the official ruling.
-* Place a summary comment before the name of the class to explain its purpose and include any developer notes and TODOs. Try to avoid placing large notes and TODOs in the code itself unless it is required for clarity.
+## Organization
+
+* **Avoid duplicating code.** If a block of code of significant size (3+ lines usually) is used multiple times within the code, create a method and abstract it. If the block is duplicated across multiple classes, create a helper class (if the function is significantly different than existing classes) to add the method to or add to an existing helper class.
+* **A class should represent a single function or set of highly related functions.** For example, a class should not contain importing and exporting DATs. On the contrary, having similar functions spread across multiple classes is unnecessary. If it's an edge case, contact the project lead for the official ruling.
+
+## Code Additions
+
 * Be sure to look around the codebase before deciding to add a new function. Oftentimes, the code already contains something that you can use instead of creating your own version. In the case that it doesn't do exactly what you need, look to see if that function can be changed without affecting current usage. If all else fails, THEN you can create the new function.
