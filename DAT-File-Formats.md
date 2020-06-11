@@ -35,7 +35,7 @@ The [ClrMamePro](https://mamedev.emulab.it/clrmamepro/) DAT format is considered
         disk ( name "DISKNAME" md5 MD5 sha1 SHA1 )
         sampleof "SAMPLE PARENT"
         sample 1.wav
-        sample2.wav
+        sample 2.wav
     )
     
     resource (
@@ -44,6 +44,33 @@ The [ClrMamePro](https://mamedev.emulab.it/clrmamepro/) DAT format is considered
         year YEAR
         rom ( name "ROMNAME" size SIZE crc CRC md5 MD5 sha1 SHA1 )
     )
+
+## DOSCenter Format
+
+The [DOSCenter](http://totaldoscollection.org/DOSCenter/) DAT format is heavily based on the above ClrMamePro format wit the notable differences being the lack of higher-order hashes by default and the inclusion of a `date` field. It is largely compatible with ClrMamePro formats but tend to miss a lot of the more common fields, especially the `disk` and `resource` types
+
+    doscenter (
+        name "DATNAME"
+        description "DESCRIPTION"
+        version "VERSION"
+        comment "COMMENT"
+        author "AUTHOR"
+    )
+
+    game (
+        name "NAME"
+        description "DESCRIPTION"
+        year YEAR
+        rom ( name "ROMNAME" size SIZE crc CRC date DATE )
+    )
+
+## Everdrive SMDB Format
+
+The [Everdrive SMDB](https://github.com/SmokeMonsterPacks/EverDrive-Packs-Lists-Database) format is a tab-separated format which has the unique feature of natively including SHA-256 hashes. This makes it largely incompatible with other existing formats since the highest-order hash usually supported is SHA-1. These are another tailor-made format specific to the associated project. Another notable aspect is that there are no sizes included by default, making the combination of hashes the only source of truth
+
+	11a486ccc36d81d435d97d50331cebbe7d62e3cfcdd582fed6e5c5b7cc5e0607	Atari 2600/1 US A-M/3-D Tic-Tac-Toe (USA).a26	21d983f2f52b84c22ecae84b0943678ae2c31c10	0db4f4150fecf77e4ce72ca4d04c052f	58805709
+	c9dfed23d2f3c23735b51d55d609179b686187669d458ffbb4f5960627e028d8	Atari 2600/1 US A-M/Acid Drop (USA).a26	d7c62df8300a68b21ce672cfaa4d0f2f4b3d0ce1	17ee23e5da931be82f733917adcb6386	14cddac7
+	f7dfe0d2deab3dedb62832d4648dae7159f7e2080ccec200333a63e2ab3659c4	Atari 2600/1 US A-M/Action Force (USA).a26	9e6fb047ee9fa0a454ca23673ed9693430032dc6	b9f6fa399b8cd386c235983ec45e4355	896446cf
 
 ## Logiqx XML Format
 
@@ -503,6 +530,15 @@ Below is the DTD as included at the top of every Listxml generated DAT including
 
 The absolutely incredible number of options that any given item can have shows just how many different machine types this DAT format supports. Only MAME and similar projects currently create this DAT format due to most of the fields and options being unnecessary for other applications
 
+## Missfile Format
+
+Missfiles are the simplest of the formats, generally only including a list of game or item names that are missing. This is based on the [GoodTools](http://cowering.blogspot.com/) missfile format where generally each "game" was associated with an item. The only additional support included in SabreTools is the ability to have SHA-1 missfiles, if based off of a Romba-style depot
+
+	gamename1
+	gamename2
+	gamename3
+	gamename4
+
 ## OfflineList XML Format
 
 Yet another XML-based format was used by the mostly-defunct file manager [OfflineList](http://offlinelist.free.fr/) and is wholly incompatible with other XML formats. This format is unique in a few ways that make it more desirable for frontends and scene releases: it includes information about screenshots, release info, emulation info, and allows for multiple file extensions. A major downside is that it only relies on the CRC hash for included files which makes it more prone to incorrect matches. At the time of this writing, I have been unable to find a proper DTD or XSD for the format, but the following example should suffice for now.
@@ -600,6 +636,48 @@ Yet another XML-based format was used by the mostly-defunct file manager [Offlin
 	</dat>
 
 There are not many file managers that still use this format, though as previously mentioned, there are some emulators and frontends that use its advanced features. SabreTools can read and partially write to this format.
+
+## openMSX XML Format
+
+The [openMSX](https://raw.githubusercontent.com/openMSX/openMSX/master/share/softwaredb.xml) XML format is unique to the [openMSX emulator](http://openmsx.org/) and contains many distinctions between items that are not available in other formats. These DATs tend to be used to catalog the available pieces of MSX software and have been tailor-made for this purpose.
+
+	<?xml version="1.0" encoding="utf-8"?>
+	<!DOCTYPE softwaredb SYSTEM "softwaredb1.dtd">
+	<softwaredb timestamp="1590601761">
+	<!-- Credits -->
+	<![CDATA[
+	The softwaredb.xml file contains information about rom mapper types
+
+	- Copyright 2003 Nicolas Beyaert (Initial Database)
+	- Copyright 2004-2013 BlueMSX Team
+	- Copyright 2005-2020 openMSX Team
+	- Generation MSXIDs by www.generation-msx.nl
+
+	- Thanks go out to:
+	- - Generation MSX/Sylvester for the incredible source of information
+	- p_gimeno and diedel for their help adding and valdiating ROM additions
+	- GDX for additional ROM info and validations and corrections
+
+
+	]]>
+	<software>
+		<title>Flipper Slipper</title>
+		<system>SVI</system>
+		<company>Spectravideo</company>
+		<year>1983</year>
+		<country>UK</country>
+			<dump><rom><hash>7acd00c9053fbf7f7d698485759d170a483b123d</hash><remark>SD-291C</remark></rom></dump>
+	</software>
+	<software>
+		<title>Frantic Freddie</title>
+		<system>SVI</system>
+		<company>Spectravideo</company>
+		<year>1983</year>
+		<country>UK</country>
+			<dump><rom><hash>60adadb294d5492dfe6ada4b0710c5c31ef3e69c</hash><remark>SD-232C</remark></rom></dump>
+	</software>
+	</softwarelist>
+	<!-- Roms in this XML file:5821 - Created on Wed May 27 2020 - 9:49:32 AKDT-->
 
 ## RomCenter Format
 
@@ -754,7 +832,7 @@ This format was created due to perceived inefficiencies in existing formats thou
 	
 ## SFV Hashing Formats
 
-SFV files are commonly used with scene releases and include the name of the file and a simple CRC hash to compare against. Since SFV files were introduced, there have been other variants for higher-order hashes, such as MD5, SHA-1, SHA-256, SHA-384, and SHA-512. These provide a better, more secure hash to compare against, but generally does not take into account size.
+SFV files are commonly used with scene releases and include the name of the file and a simple CRC hash to compare against. Since SFV files were introduced, there have been other variants for higher-order hashes, such as MD5, RIPEMD160, SHA-1, SHA-256, SHA-384, and SHA-512. These provide a better, more secure hash to compare against, but generally does not take into account size.
 
 These simple hashing files have an extension mirroring the hash that is being used inside, with the exception of SFV which uses CRC32. This means that an MD5 hash file would have the extension .md5, and so forth.
 
