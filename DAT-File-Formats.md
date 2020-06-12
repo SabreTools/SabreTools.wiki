@@ -47,7 +47,7 @@ The [ClrMamePro](https://mamedev.emulab.it/clrmamepro/) DAT format is considered
 
 ## DOSCenter Format
 
-The [DOSCenter](http://totaldoscollection.org/DOSCenter/) DAT format is heavily based on the above ClrMamePro format wit the notable differences being the lack of higher-order hashes by default and the inclusion of a `date` field. It is largely compatible with ClrMamePro formats but tend to miss a lot of the more common fields, especially the `disk` and `resource` types
+The [DOSCenter](http://totaldoscollection.org/DOSCenter/) DAT format is heavily based on the above ClrMamePro format with the notable differences being the lack of higher-order hashes by default and the inclusion of a `date` field. It is largely compatible with ClrMamePro formats but tend to miss a lot of the more common fields, especially the `disk` and `resource` types
 
     doscenter (
         name "DATNAME"
@@ -216,7 +216,7 @@ One final note: As far as I am aware, SabreTools is the only program that can re
 
 ## MAME List XML Format
 
-Due to the need to document an exceedingly high number of different pieces of data, [MAME](http://mamedev.org/) uses their own version of an XML DAT format to store their information. Nearly every version supports outputting this by running `mame.exe -listxml` or by looking at the software list DATs included in the **hash** folder. There are some parts that are similar and compatible with the Logiqx XML format, but overall, they should not be considered 100% interchangeable. 
+Due to the need to document an exceedingly high number of different pieces of data, [MAME](http://mamedev.org/) uses their own version of an XML DAT format to store their information. Nearly every version supports outputting this by running `mame.exe -listxml` or by looking at the software list DATs included in the **hash** folder. There are some parts that are similar and compatible with the Logiqx XML format, but overall, they should not be considered 100% interchangeable. Please note that software list DATs contain some other special features such as the `dataarea` and `diskarea` tags.
 
 	<!-- DTD normally goes here, see next section for more details -->
 	<mame build="0.189 (mame0189)" debug="no" mameconfig="10">
