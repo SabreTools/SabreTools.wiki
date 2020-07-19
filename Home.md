@@ -6,6 +6,15 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
     * [Current Development](https://github.com/SabreTools/SabreTools/wiki/Introduction#current-development)
     * [Future Development](https://github.com/SabreTools/SabreTools/wiki/Introduction#future-development)
 * [Build a Local Copy](https://github.com/SabreTools/SabreTools/wiki/Build-a-Local-Copy)
+* Feature Overviews
+    * [Universal Features](https://github.com/SabreTools/SabreTools/wiki/features/Universal)
+    * [DAT From Dir (DFD/D2D)](https://github.com/SabreTools/SabreTools/wiki/features/DAT-From-Dir)
+    * [Extract and Restore Headers](https://github.com/SabreTools/SabreTools/wiki/features/Extract-Restore)
+    * [Sort/Rebuild from DAT](https://github.com/SabreTools/SabreTools/wiki/features/Sort)
+    * [Specialized DAT Splitting](https://github.com/SabreTools/SabreTools/wiki/features/Split)
+    * [Statistics Output](https://github.com/SabreTools/SabreTools/wiki/features/Stats)
+    * [Update/Merge/Diff/Replace DATs](https://github.com/SabreTools/SabreTools/wiki/features/Update)
+    * [Verify from DAT](https://github.com/SabreTools/SabreTools/wiki/features/Verify)
 * Development Information
     * [Coding Practices](https://github.com/SabreTools/SabreTools/wiki/Coding-Practices)
     * [DAT File Formats](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats)
