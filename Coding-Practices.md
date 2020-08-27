@@ -20,9 +20,16 @@ The proper way to use brackets { } is to put them on the next new line not next 
 
 ## Naming
 
-Function naming should use camel case, not an underscore to separate words
+Function naming should use upper-case first letter then camel case after. Straight camel case and snake case are not accepted.
 
 **CORRECT**
+
+    public static void GetDir (object param1)
+    {
+        // CODE
+    }
+
+**INCORRECT**
 
     public static void getDir (object param1)
     {
@@ -46,7 +53,7 @@ Comment code as often as necessary to clarify what functions or code blocks do. 
     /// Create or update a table in the database
     /// </summary>
     /// <param name="tablename>Name of the table to be updated</param>
-    public static bool createUpdateTable(string tablename)
+    public static bool CreateUpdateTable(string tablename)
     {
         // First, we check if the table exists
         ...
@@ -65,6 +72,7 @@ Comment code as often as necessary to clarify what functions or code blocks do. 
 
 * **Avoid duplicating code.** If a block of code of significant size (3+ lines usually) is used multiple times within the code, create a method and abstract it. If the block is duplicated across multiple classes, create a helper class (if the function is significantly different than existing classes) to add the method to or add to an existing helper class.
 * **A class should represent a single function or set of highly related functions.** For example, a class should not contain importing and exporting DATs. On the contrary, having similar functions spread across multiple classes is unnecessary. If it's an edge case, contact the project lead for the official ruling.
+* **Namespacing should be reasonable.** Each of the internal namespaces of the library code represent (mostly)-distinct subsets of functionality. For example, the `SabreTools.Library.IO` namespace contains both extensions for `System.IO` objects as well as custom reading and writing.
 
 ## Code Additions
 

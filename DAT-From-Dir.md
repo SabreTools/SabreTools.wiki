@@ -35,10 +35,6 @@ Create a DAT file from an input directory or set of files. By default, this will
 		  Normally, the DAT will be created with the date in the file name in
 		  brackets. This flag removes that instead of the default.
 
-	  -fp=, --forcepacking=	   Set force packing
-		  Set the forcepacking tag to the given value.
-		  Possible values are: None, Zip, Unzip
-
 	  -aaf, --archives-as-files   Treat archives as files
 		  Instead of trying to enumerate the files within archives, treat the
 		  archives as files themselves. This is good for uncompressed sets that
@@ -86,6 +82,10 @@ Create a DAT file from an input directory or set of files. By default, this will
 		  output for physical files. Where appropriate, Romba depot files will
 		  be created as well.
 
+		--depr, --romba-depth		Set depth of depot for outputs
+			Optionally, set the depth of output depots. Defaults to 4 deep
+			otherwise.
+
 	  -ska, --skip-archives	   Skip all archives
 		  Skip any files that are treated like archives
 
@@ -103,6 +103,9 @@ Create a DAT file from an input directory or set of files. By default, this will
 
 	  -c=, --category=			Set the category of the DAT
 		  Set the category header field for the output DAT(s)
+
+	  -r=, --root=				Set a new rootdir
+		  Set the rootdir (as used by SuperDAT mode) for the output DAT(s).
 
 	  -v=, --version=			 Set the version of the DAT
 		  Set the version header field for the output DAT(s)
@@ -126,6 +129,18 @@ Create a DAT file from an input directory or set of files. By default, this will
 		  Set the type flag to "SuperDAT" for the output DAT as well as
 		  preserving the directory structure of the inputted folder, if
 		  applicable.
+
+	  -fm=, --forcemerging=	   Set force merging
+		  Set the forcemerging tag to the given value.
+		  Possible values are: None, Split, Merged, Nonmerged, Full
+
+	  -fn=, --forcenodump=		Set force nodump
+		  Set the forcenodump tag to the given value.
+		  Possible values are: None, Obsolete, Required, Ignore
+
+	  -fp=, --forcepacking=	   Set force packing
+		  Set the forcepacking tag to the given value.
+		  Possible values are: None, Zip, Unzip
 
 	  -ef=, --exclude-field=	  Exclude a game/rom field from outputs
 		  Exclude any valid item or machine field from outputs. Examples
@@ -178,6 +193,11 @@ Create a DAT file from an input directory or set of files. By default, this will
 		  Normally, CHDs would be processed using their internal hash to
 		  compare against the input DATs. This flag forces all CHDs to be
 		  treated like regular files.
+
+	  -ini=, --extra-ini=       Apply a MAME INI for given field(s)
+		  Apply any valid MAME INI for any valid field in the DatFile. Inputs are
+		  of the form 'Field:path\to\ini'. Multiple instances of this flag are
+		  allowed.
 
 	  -fi=, --filter=             Filter a game/rom field with the given value(s)
 		  Filter any valid item or machine field from inputs. Filters are input
@@ -384,3 +404,7 @@ Create a DAT file from an input directory or set of files. By default, this will
 		  -1 means unlimited threads created.
 
 ## Examples
+
+Create an XML DAT from a folder of zipped sets setting a custom name
+
+	--dfd --output-type=xml --name=DatName Path\To\Files

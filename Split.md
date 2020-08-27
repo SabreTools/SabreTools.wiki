@@ -6,7 +6,7 @@ This feature allows the user to split input DATs by a number of different possib
 
 ## Options
 
-	  -ot=, --output-type=		Output DATs to a specified format
+-ot=, --output-type=		Output DATs to a specified format
 		  Add outputting the created DAT to known format. Multiple instances of
 		  this flag are allowed.
 		  

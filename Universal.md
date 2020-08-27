@@ -13,3 +13,10 @@ Shows the list of available features if no additional parameters are supplied. S
 **Flags**: `--script`
 
 Enables "script execution mode". This ensures that the screen doesn't attempt to get cleared at the start or end of runs and produces a friendlier output for running inside of scripts.
+
+## Notes
+
+For any command that includes a `field` of any sort, the name of the fields are standardized:
+- If the field is in the header (such as filename, author, date), the format will be `header.name`
+- If the field is in the game/machine (such as game name, publisher, manufacturer), the format will be `game.name`
+- If the field is in the dat items (such as CRC, size, or optional flag), the format will be `item.name`

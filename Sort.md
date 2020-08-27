@@ -19,6 +19,10 @@ This feature allows the user to quickly rebuild based on a supplied DAT file(s).
 		  If this flag is used, all input directories will be assumed to be
 		  romba-style depots.
 
+ 		  --depd, --depot-depth		Set depth of depot for inputs
+			Optionally, set the depth of input depots. Defaults to 4 deep
+			otherwise.
+
 	  -del, --delete			  Delete fully rebuilt input files
 		  Optionally, the input files, once processed and fully matched, can be
 		  deleted. This can be useful when the original file structure is no
@@ -79,6 +83,10 @@ This feature allows the user to quickly rebuild based on a supplied DAT file(s).
 			  and output for physical files. Where appropriate, Romba depot
 			  files will be created as well.
 
+  			--depr, --romba-depth		Set depth of depot for outputs
+				Optionally, set the depth of output depots. Defaults to 4 deep
+				otherwise.
+
 	  -tzip, --torrent-zip		Enable Torrent Zip output
 		  Instead of outputting files to folder, files will be rebuilt to
 		  TorrentZip (TZip) files. This format is based on the ZIP archive
@@ -127,3 +135,7 @@ This feature allows the user to quickly rebuild based on a supplied DAT file(s).
 		  -1 means unlimited threads created.
 
 ## Examples
+
+Run a fixdat for a friend based on a couple folders the files can be in and outputting in TorrentZip format
+
+	--sort --dat=Fix.dat --torrent-zip --output-dir==FixDir InDir1 InDir2

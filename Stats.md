@@ -19,7 +19,7 @@ The stats that are outputted are as follows:
 
 ## Options
 
-	  -srt=, --report-type=	   Output statistics to a specified format
+-srt=, --report-type=	   Output statistics to a specified format
 		  Add outputting the created DAT to known format. Multiple instances of
 		  this flag are allowed.
 		  
@@ -30,6 +30,27 @@ The stats that are outputted are as follows:
 		  ssv			  - Standardized Semicolon-Separated Value
 		  text			 - Generic textfile
 		  tsv			  - Standardized Tab-Separated Value
+
+	  -as, --all-stats			Write all statistics to all available formats [DEPRECIATED]
+		  Output all statistical information to all available formats.
+		  [DEPRECIATED]
+
+	  -csv, --csv				 Output in Comma-Separated Value format [DEPRECIATED]
+		  Output all statistical information in standardized CSV format.
+		  [DEPRECIATED]
+
+	  -html, --html			   Output in HTML format [DEPRECIATED]
+		  Output all statistical information in standardized HTML format.
+		  [DEPRECIATED]
+
+	  -tsv, --tsv				 Output in Tab-Separated Value format [DEPRECIATED]
+		  Output all statistical information in standardized TSV format.
+		  [DEPRECIATED]
+
+	  -txt, --text				Output in generic text format [DEPRECIATED]
+		  Output all statistical information in generic text format. If no
+		  other format flags are enabled, this is the default output.
+		  [DEPRECIATED]
 
 	  -f=, --filename=			Set the external name of the DAT
 		  Set the external filename for the output DAT(s)

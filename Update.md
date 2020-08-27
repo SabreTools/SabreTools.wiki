@@ -86,6 +86,10 @@ This is the multitool part of the program, allowing for almost every manipulatio
 			  and output for physical files. Where appropriate, Romba depot
 			  files will be created as well.
 
+			--depr, --romba-depth		Set depth of depot for outputs
+				Optionally, set the depth of output depots. Defaults to 4 deep
+				otherwise.
+
 		  -dpc, --deprecated		 Output 'game' instead of 'machine'
 			  By default, Logiqx XML DATs output with the more modern "machine"
 			  tag for each set. This flag allows users to output the older
@@ -300,6 +304,11 @@ This is the multitool part of the program, allowing for almost every manipulatio
 			  Add a DAT or folder of DATs to the base set to be used for all
 			  operations. Multiple instances of this flag are allowed.
 
+		  -bg, --by-game		   Diff against by game instead of hashes
+			  By default, diffing against uses hashes to determine similar files.
+			  This flag enables using using each game as a comparision point
+			  instead.
+
 	  -br, --base-replace		 Replace from base DATs in order
 		  By default, no item names are changed except when there is a merge
 		  occurring. This flag enables users to define a DAT or set of base
@@ -385,6 +394,11 @@ This is the multitool part of the program, allowing for almost every manipulatio
 			  In times where the first DAT does not need to be written out a
 			  second time, this will skip writing it. This can often speed up
 			  the output process. [Both diff-cascade and diff-reverse-cascade]
+
+	  -ini=, --extra-ini=       Apply a MAME INI for given field(s)
+		  Apply any valid MAME INI for any valid field in the DatFile. Inputs are
+		  of the form 'Field:path\to\ini'. Multiple instances of this flag are
+		  allowed.
 
 	  -fi=, --filter=             Filter a game/rom field with the given value(s)
 		  Filter any valid item or machine field from inputs. Filters are input
@@ -592,3 +606,15 @@ This is the multitool part of the program, allowing for almost every manipulatio
 		  -1 means unlimited threads created.
 
 ## Examples
+
+Convert a DAT file to XML and put it in a new folder
+
+	--update --output-type=xml --output-dir=OutDir Path\To\DatFile.dat
+
+Convert a folder of DAT files to ClrMamePro and strip parent tags. *Note*: This would output the created files to the SabreTools folder
+
+	--update --output-type=cmp --exclude-of=romof --exclude-of=sampleof --exclude-of=cloneof Path\To\Dats
+		
+Remove all files found in a base set of DATs from another set. This example is useful for getting ride of cross-set duplicates without touching similar files in the same set.
+	
+	--update --diff-against --base-dat="Path\To\Base" InDr

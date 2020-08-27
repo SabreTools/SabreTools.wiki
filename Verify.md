@@ -15,9 +15,17 @@ When used, this will use an input DAT or set of DATs to blindly check against an
 		  If this flag is used, all input directories will be assumed to be
 		  romba-style depots.
 
+		  --depd, --depot-depth		Set depth of depot for inputs
+			Optionally, set the depth of input depots. Defaults to 4 deep
+			otherwise.
+
 	  -t=, --temp=				Set the temporary directory to use
 		  Optionally, a temp folder can be supplied in the case the default
 		  temp directory is not preferred.
+
+	  -out=, --output-dir=		Output directory
+		  This sets an output folder to be used when the files are created. If
+		  a path is not defined, the runtime directory is used instead.
 
 	  -ho, --hash-only			Check files by hash only
 		  This sets a mode where files are not checked based on name but rather
@@ -70,6 +78,11 @@ When used, this will use an input DAT or set of DATs to blindly check against an
 		  Preprocess the DAT to have child sets contain all items from the
 		  parent sets based on the cloneof and romof tags as well as device
 		  references. This is incompatible with the other --dat-X flags.
+
+	  -ini=, --extra-ini=       Apply a MAME INI for given field(s)
+		  Apply any valid MAME INI for any valid field in the DatFile. Inputs are
+		  of the form 'Field:path\to\ini'. Multiple instances of this flag are
+		  allowed.
 
 	  -fi=, --filter=             Filter a game/rom field with the given value(s)
 		  Filter any valid item or machine field from inputs. Filters are input
