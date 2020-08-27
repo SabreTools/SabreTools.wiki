@@ -46,6 +46,11 @@ When used, this will use an input DAT or set of DATs to blindly check against an
 		  or specific copier headers by name (such as "fds.xml") to determine
 		  if a file matches or not.
 
+	  -caf, --aaruformats-as-files		Treat AaruFormats as regular files
+		  Normally, AaruFormats would be processed using their internal hash to
+		  compare against the input DATs. This flag forces all AaruFormats to be
+		  treated like regular files.
+
 	  -ic, --chds-as-files		Treat CHDs as regular files
 		  Normally, CHDs would be processed using their internal hash to
 		  compare against the input DATs. This flag forces all CHDs to be

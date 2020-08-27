@@ -41,6 +41,11 @@ This feature allows the user to quickly rebuild based on a supplied DAT file(s).
 		  can only get the CRC and size from most archive formats, leading to
 		  possible issues.
 
+	  -caf, --aaruformats-as-files		Treat AaruFormats as regular files
+		  Normally, AaruFormats would be processed using their internal hash to
+		  compare against the input DATs. This flag forces all AaruFormats to be
+		  treated like regular files.
+
 	  -ic, --chds-as-files		Treat CHDs as regular files
 		  Normally, CHDs would be processed using their internal hash to
 		  compare against the input DATs. This flag forces all CHDs to be
