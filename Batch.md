@@ -42,3 +42,20 @@ Read a file in, set an output directory, filter to games with Europe in the name
 
 	REM Reset the internal state (unnecessary since this is the last step)
 	reset();
+
+Read a file in, set the output filename, filter to games without the cloneof tag, and then write out
+
+	REM Set output filename
+	set (header.filename, "NewFilename.xml");
+
+	REM Add input
+	input("path\to\dat.xml");
+
+	REM Set output dir
+	output("path\to\output");
+
+	REM Filter out anything that includes a cloneof tag
+	filter("machine.cloneof", ".+", true);
+
+	REM Write out the file
+	write();
