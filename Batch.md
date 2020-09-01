@@ -11,13 +11,13 @@ The following commands are currently implemented:
 | Set a header field (if default) | `set(header.field, value);` |
 | Parse new file(s) | `input(datpath, ...);` |
 | Perform a dir2dat | `d2d(path, ...);` |
-| Filter on a field and value | `filter(machine.field|item.field, value, [negate = false]);` |
+| Filter on a field and value | `filter(machine.field or item.field, value, [negate = false]);` |
 | Apply a MAME Extra INI for a field | `extra(field, inipath);` |
-| Perform a split/merge | `merge(split|merged|nonmerged|full|device);` |
+| Perform a split/merge | `merge(split or merged or nonmerged or full or device);` |
 | Set game names from description | `descname();` |
 | Run 1G1R on the items | `1g1r(region, ...);` |
 | Split into one rom per game | `orpg();` |
-| Remove fields from games/items | `remove(machine.field|item.field, ...);` |
+| Remove fields from games/items | `remove(machine.field or item.field, ...);` |
 | Remove scene dates from names | `sds();` |
 | Add new output format(s) | `format(datformat, ...);` |
 | Set the output directory | `output(outdir);` |
