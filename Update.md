@@ -6,39 +6,11 @@ This is the multitool part of the program, allowing for almost every manipulatio
 
 ## Options
 
-	  -ot=, --output-type=		Output DATs to a specified format
-		  Add outputting the created DAT to known format. Multiple instances of
-		  this flag are allowed.
-		  
-		  Possible values are:
-		  all				- All available DAT types
-		  am, attractmode	- AttractMode XML
-		  cmp, clrmamepro	- ClrMamePro
-		  csv				- Standardized Comma-Separated Value
-		  dc, doscenter		- DOSCenter
-		  json				- JSON
-		  lr, listrom		- MAME Listrom
-		  lx, listxml		- MAME Listxml
-		  miss, missfile	- GoodTools Missfile
-		  md5				- MD5
-		  msx, openmsx		- openMSX Software List
-		  ol, offlinelist	- OfflineList XML
-		  rc, romcenter		- RomCenter
-		  ripemd160			- RIPEMD160 (.NET Framework 4.8 only)
-		  sd, sabredat		- SabreDat XML
-		  sfv				- SFV
-		  sha1				- SHA1
-		  sha256			- SHA256
-		  sha384			- SHA384
-		  sha512			- SHA512
-		  smdb, everdrive	- Everdrive SMDB
-		  sl, softwarelist	- MAME Software List XML
-		  ssv				- Standardized Semicolon-Separated Value
-		  tsv				- Standardized Tab-Separated Value
-		  xml, logiqx		- Logiqx XML
+| Flags | Short Description | Long Description |
+| ----- | ----------------- | ---------------- |
+| `-ot=, --output-type=` | Output DATs to a specified format | Add outputting the created DAT to known format. Multiple instances of this flag are allowed. See [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/Universal#datfile-formats) for more details about supported values. |
+| `-pre=, --prefix=` | Set prefix for all lines | Set a generic prefix to be prepended to all outputted lines. |
 
-		  -pre=, --prefix=			Set prefix for all lines
-			  Set a generic prefix to be prepended to all outputted lines.
 
 		  -post=, --postfix=		  Set postfix for all lines
 			  Set a generic postfix to be appended to all outputted lines.
