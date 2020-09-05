@@ -87,6 +87,29 @@ Below is a list of merging modes and a brief description of each:
 
 Please note that both `full` and `device` are not common and may not be supported as header flags in all programs.
 
+### Nodump Modes
+
+Below is a list of nodump modes and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `obsolete` | There is no information available at this time. |
+| `required` | There is no information available at this time. |
+| `ignore` | There is no information available at this time. |
+
+### Packing Modes
+
+Below is a list of packing modes and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `zip` | This mode instructs the program to rebuild all sets to named archives. |
+| `unzip` | This mode instructs the program to rebuild all sets to named folders. |
+| `partial` | This mode instructs the program to rebuild all sets that have more than one item to named folders, with the rest rebuilt to the output folder without named subfolders. |
+| `flat` | This mode instructs the program to rebuild all sets to the output folder without named subfolders. |
+
+Please note that both `partial` and `flat` are not common and may not be supported as header flags in all programs.
+
 ### Statistics Report Formats
 
 Below are the list of possible Statistics output types and a brief description of each:
