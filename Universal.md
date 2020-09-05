@@ -19,6 +19,7 @@ Enables "script execution mode". This ensures that the screen doesn't attempt to
 ### Copier Headers
 
 The following systems have headers that this program can work with:
+
 - Atari 7800
 - Atari Lynx
 - Commodore PSID Music
@@ -34,3 +35,18 @@ For any command that includes a `field` of any sort, the name of the fields are 
 - If the field is in the header (such as filename, author, date), the format will be `header.name`
 - If the field is in the game/machine (such as game name, publisher, manufacturer), the format will be `game.name`
 - If the field is in the dat items (such as CRC, size, or optional flag), the format will be `item.name`
+
+**Below WILL BE a list of all currently available fields**
+
+### Statistics Report Formats
+
+Below are the list of possible Statistics output types:
+
+| Value | Description |
+| ----- | ----------- |
+| `all` | All available report types |
+| `csv` | Standardized Comma-Separated Value |
+| `html` | HTML webpage |
+| `ssv` | Standardized Semicolon-Separated Value |
+| `text` | Generic textfile |
+| `tsv` | Standardized Tab-Separated Value |
