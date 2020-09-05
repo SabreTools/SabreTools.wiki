@@ -216,7 +216,7 @@ One final note: As far as I am aware, SabreTools is the only program that can re
 
 ## MAME List XML Format
 
-Due to the need to document an exceedingly high number of different pieces of data, [MAME](http://mamedev.org/) uses their own version of an XML DAT format to store their information. Nearly every version supports outputting this by running `mame.exe -listxml` or by looking at the software list DATs included in the **hash** folder. There are some parts that are similar and compatible with the Logiqx XML format, but overall, they should not be considered 100% interchangeable. Please note that software list DATs contain some other special features such as the `dataarea` and `diskarea` tags.
+Due to the need to document an exceedingly high number of different pieces of data, [MAME](http://mamedev.org/) uses their own version of an XML DAT format to store their information. Nearly every version supports outputting this by running `mame.exe -listxml`. There are some parts that are similar and compatible with the Logiqx XML format, but overall, they should not be considered 100% interchangeable.
 
 	<!-- DTD normally goes here, see next section for more details -->
 	<mame build="0.189 (mame0189)" debug="no" mameconfig="10">
@@ -411,7 +411,64 @@ Below is the DTD as included at the top of every Listxml generated DAT including
 				<!ATTLIST ramoption default CDATA #IMPLIED>
 	]>
 
-The absolutely incredible number of options that any given item can have shows just how many different machine types this DAT format supports. Only MAME and similar projects currently create this DAT format due to most of the fields and options being unnecessary for other applications
+The absolutely incredible number of options that any given item can have shows just how many different machine types this DAT format supports. Only MAME and similar projects currently create this DAT format due to most of the fields and options being unnecessary for other applications.
+
+## MAME Software List XML Format
+
+Alongsize the ListXML format above, MAME and MESS both include software list DATs included in the `hash` folder. These have a semi-distinct set of features compared to ListXML and are not considered interchangable. Below is the DTD provided in each `hash` folder.
+
+	<!ELEMENT softwarelist (software+)>
+		<!ATTLIST softwarelist name CDATA #REQUIRED>
+		<!ATTLIST softwarelist description CDATA #IMPLIED>
+		<!ELEMENT software (description, year, publisher, info*, sharedfeat*, part*)>
+			<!ATTLIST software name CDATA #REQUIRED>
+			<!ATTLIST software cloneof CDATA #IMPLIED>
+			<!ATTLIST software supported (yes|partial|no) "yes">
+			<!ELEMENT description (#PCDATA)>
+			<!ELEMENT year (#PCDATA)>
+			<!ELEMENT publisher (#PCDATA)>
+			<!ELEMENT info EMPTY>
+				<!ATTLIST info name CDATA #REQUIRED>
+				<!ATTLIST info value CDATA #IMPLIED>
+			<!ELEMENT sharedfeat EMPTY>
+				<!ATTLIST sharedfeat name CDATA #REQUIRED>
+				<!ATTLIST sharedfeat value CDATA #IMPLIED>
+			<!ELEMENT part (feature*, dataarea*, diskarea*, dipswitch*)>
+				<!ATTLIST part name CDATA #REQUIRED>
+				<!ATTLIST part interface CDATA #REQUIRED>
+				<!-- feature is used to store things like pcb-type, mapper type, etc. Specific values depend on the system. -->
+				<!ELEMENT feature EMPTY>
+					<!ATTLIST feature name CDATA #REQUIRED>
+					<!ATTLIST feature value CDATA #IMPLIED>
+				<!ELEMENT dataarea (rom*)>
+					<!ATTLIST dataarea name CDATA #REQUIRED>
+					<!ATTLIST dataarea size CDATA #REQUIRED>
+					<!ATTLIST dataarea width (8|16|32|64) "8">
+					<!ATTLIST dataarea endianness (big|little) "little">
+					<!ELEMENT rom EMPTY>
+						<!ATTLIST rom name CDATA #IMPLIED>
+						<!ATTLIST rom size CDATA #IMPLIED>
+						<!ATTLIST rom crc CDATA #IMPLIED>
+						<!ATTLIST rom sha1 CDATA #IMPLIED>
+						<!ATTLIST rom offset CDATA #IMPLIED>
+						<!ATTLIST rom value CDATA #IMPLIED>
+						<!ATTLIST rom status (baddump|nodump|good) "good">
+						<!ATTLIST rom loadflag (load16_byte|load16_word|load16_word_swap|load32_byte|load32_word|load32_word_swap|load32_dword|load64_word|load64_word_swap|reload|fill|continue|reload_plain|ignore) #IMPLIED>
+				<!ELEMENT diskarea (disk*)>
+					<!ATTLIST diskarea name CDATA #REQUIRED>
+					<!ELEMENT disk EMPTY>
+						<!ATTLIST disk name CDATA #REQUIRED>
+						<!ATTLIST disk sha1 CDATA #IMPLIED>
+						<!ATTLIST disk status (baddump|nodump|good) "good">
+						<!ATTLIST disk writeable (yes|no) "no">
+				<!ELEMENT dipswitch (dipvalue*)>
+					<!ATTLIST dipswitch name CDATA #REQUIRED>
+					<!ATTLIST dipswitch tag CDATA #REQUIRED>
+					<!ATTLIST dipswitch mask CDATA #REQUIRED>
+					<!ELEMENT dipvalue EMPTY>
+						<!ATTLIST dipvalue name CDATA #REQUIRED>
+						<!ATTLIST dipvalue value CDATA #REQUIRED>
+						<!ATTLIST dipvalue default (yes|no) "no">
 
 ## Missfile Format
 
@@ -715,7 +772,7 @@ This format was created due to perceived inefficiencies in existing formats thou
 	
 ## SFV Hashing Formats
 
-SFV files are commonly used with scene releases and include the name of the file and a simple CRC hash to compare against. Since SFV files were introduced, there have been other variants for higher-order hashes, such as MD5, RIPEMD160, SHA-1, SHA-256, SHA-384, and SHA-512. These provide a better, more secure hash to compare against, but generally does not take into account size.
+SFV files are commonly used with scene releases and include the name of the file and a simple CRC hash to compare against. Since SFV files were introduced, there have been other variants for higher-order hashes, such as MD5, RIPEMD160, SHA-1, SHA-256, SHA-384, SHA-512, and SpamSum. These provide a better, more secure hash to compare against, but generally does not take into account size.
 
 These simple hashing files have an extension mirroring the hash that is being used inside, with the exception of SFV which uses CRC32. This means that an MD5 hash file would have the extension .md5, and so forth.
 
@@ -731,12 +788,16 @@ Below is a sample of an MD5 (and other higher order hashes):
 	d41d8cd98f00b204e9800998ecf8427e file.part2
 	d41d8cd98f00b204e9800998ecf8427e file.part3
 
-## Standardized CSV and TSV Formats
+## Standardized CSV, SSV, and TSV Formats
 
-Comma-Separated Value (CSV) and Tab-Separated Value (TSV) files are typically used in generic data storage for numerous fields. Storing DAT data is one of the least common uses, but there is a "standardized" format that is used to convert rom data to a usable DAT. The only difference between how the data is stored in a CSV compared to a TSV is that, true to their names, commas are used to deliminate columns in a CSV while tabs are used to deliminate in a TSV. Below is a list of recognized columns in the most common order:
+Comma-Separated Value (CSV), Semicolon-Separated Value (SSV), and Tab-Separated Value (TSV) files are typically used in generic data storage for numerous fields. Storing DAT data is one of the least common uses, but there is a "standardized" format that is used to convert rom data to a usable DAT. The only difference between how the data is stored is the delimiter between each of the pieces of data. Below is a list of recognized columns in the most common order:
 
 	file / filename / file name`, internal-name, description / dat description, game name / game / machine, game description, type, rom / romname / rom name / name, disk / diskname / disk name, size, crc / crc hash, md5 / md5 hash, sha1 / sha-1 / sha1 hash / sha-1 hash, sha256 / sha-256 / sha256 hash / sha-256 hash, sha384 / sha-384 / sha384 hash / sha-384 hash, sha512 / sha-512 / sha512 hash / sha-512 hash, nodump / no dump / status / item status
 
 Any columns that have a '/' in the name mean that these are alternate titles for that column, so only one version is required. Please note that almost any reasonable selection of columns from those below in any order will be detected by SabreTools, but in general, the order that is shown is the one that is most standard.
 
 It is also strongly recommended that this is only used as an input format, since there are no known managers outside of SabreTools that can use this format natively.
+
+## Standardized JSON Format
+
+JSON is a standard object notation that is commonly used in a lot of applications. For the puproses of SabreTools, the JSON format is a near-direct serialization of all possible fields and types, resulting in a middle format that loses as little information as possible. No known managers outside of SabreTools can use this format natively.
