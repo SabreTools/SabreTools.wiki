@@ -31,7 +31,7 @@ The following systems have headers that this program can work with:
 
 ### DatFile Formats
 
-Below is a list of possible DatFile output types:
+Below is a list of possible DatFile output types and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
@@ -73,9 +73,23 @@ For any command that includes a `field` of any sort, the name of the fields are 
 
 **Below WILL BE a list of all currently available fields**
 
+### Merging Modes
+
+Below is a list of merging modes and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `split` | Split means that child sets (those that contain `romof` and `cloneof` tags) are processed so that they have all items that are in the parent sets removed. This reduces the size of any individual set. |
+| `merged` | Merged means that child sets (those that contain `romof` and `cloneof` tags) are processed so that they are included as subfolders of the parent `cloneof` set. This reduces the number of individual sets that are in the output folder. This also removes any items that are marked as merged between the parent and child. |
+| `nonmerged` | Nonmerged means that child sets (those that contain `romof` and `cloneof` tags) are processed so that they have all items from the parent `cloneof` and `romof` sets. This makes it so that each individual set is more likely to be self-contained. This also removes any items that are marked as merged between the parent and child. |
+| `full` | Fully nonmerged is similar to `nonmerged` but also includes items from device references and slot options, if available. This makes it so that each individual set is fully self-contained, including optional addons. This also removes any items that are marked as merged between the parent and child. |
+| `device` | Device nonmerged is a hybrid mode that **only** includes items from device references and slot options but not `cloneof` or `romof` parents. This is most useful for reducing the amount of individual sets while maintaining something that resembles a `split` setup. |
+
+Please note that both `full` and `device` are not common and may not be supported as header flags in all programs.
+
 ### Statistics Report Formats
 
-Below are the list of possible Statistics output types:
+Below are the list of possible Statistics output types and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
