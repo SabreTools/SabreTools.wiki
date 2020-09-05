@@ -43,7 +43,7 @@ Read a file in, set an output directory, filter to games with Europe in the name
 	REM Reset the internal state (unnecessary since this is the last step)
 	reset();
 
-Read a file in, set the output filename, filter to games without the cloneof tag, and then write out
+Filter out games with the `cloneof` tag and write to a new filename
 
 	REM Set output filename
 	set (header.filename, "NewFilename.xml");
@@ -56,6 +56,23 @@ Read a file in, set the output filename, filter to games without the cloneof tag
 
 	REM Filter out anything that includes a cloneof tag
 	filter("machine.cloneof", ".+", true);
+
+	REM Write out the file
+	write();
+
+Filter to games that only support 4 players and only write out Roms
+
+	REM Add input
+	input("path\to\dat.xml");
+
+	REM Set output dir
+	output("path\to\output");
+
+	REM Filter out anything that isn't set to 4 players at the game level
+	filter("item.players", "4", false, true);
+
+	REM Filter out anything but Roms
+	filter("item.type", "rom");
 
 	REM Write out the file
 	write();
