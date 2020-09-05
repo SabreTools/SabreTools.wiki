@@ -20,16 +20,16 @@ The following systems have headers that this program can work with:
 
 ### Options
 
-	  -out=, --output-dir=		Output directory
-		  This sets an output folder to be used when the files are created. If
-		  a path is not defined, the runtime directory is used instead.
-
-	  -nsh, --no-store-header	 Don't store the extracted header
-		  By default, all headers that are removed from files are backed up in
-		  the database. This flag allows users to skip that step entirely,
-		  avoiding caching the headers at all.
+| Flags | Short Description | Long Description |
+| ----- | ----------------- | ---------------- |
+| `-out=, --output-dir=` | Set output directory | This sets an output folder to be used when the files are created. If a path is not defined, the runtime directory is used instead. |
+| `-nsh, --no-store-header` | Don't store extracted headers | By default, all headers that are removed from files are backed up in the database. This flag allows users to skip that step entirely, avoiding caching the headers at all. |
 
 ### Examples
+
+Remove all headers from a headered set and store them in an "unheadered" folder
+
+	--extract --output-dir=path\to\unheadered path\to\headered
 
 ## Restore
 
@@ -49,8 +49,12 @@ The following systems have headers that this program can work with:
 
 ### Options
 
-	  -out=, --output-dir=		Output directory
-		  This sets an output folder to be used when the files are created. If
-		  a path is not defined, the runtime directory is used instead.
+| Flags | Short Description | Long Description |
+| ----- | ----------------- | ---------------- |
+| `-out=, --output-dir=` | Set output directory | This sets an output folder to be used when the files are created. If a path is not defined, the runtime directory is used instead. |
 
 ### Examples
+
+Restore extracted headers from a headered set and store the result in the headered folder
+
+	--restore --output-dir=path\to\headered path\to\unheadered
