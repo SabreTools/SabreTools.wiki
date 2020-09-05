@@ -16,6 +16,20 @@ Enables "script execution mode". This ensures that the screen doesn't attempt to
 
 ## Notes
 
+### Copier Headers
+
+The following systems have headers that this program can work with:
+- Atari 7800
+- Atari Lynx
+- Commodore PSID Music
+- NEC PC - Engine / TurboGrafx 16
+- Nintendo Famicom / Nintendo Entertainment System
+- Nintendo Famicom Disk System
+- Nintendo Super Famicom / Super Nintendo Entertainment System
+- Nintendo Super Famicom / Super Nintendo Entertainment System SPC
+
+### Fields
+
 For any command that includes a `field` of any sort, the name of the fields are standardized:
 - If the field is in the header (such as filename, author, date), the format will be `header.name`
 - If the field is in the game/machine (such as game name, publisher, manufacturer), the format will be `game.name`
