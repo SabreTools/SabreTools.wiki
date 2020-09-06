@@ -16,7 +16,7 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
     * [Sort/Rebuild from DAT](https://github.com/SabreTools/SabreTools/wiki/Sort)
     * [Specialized DAT Splitting](https://github.com/SabreTools/SabreTools/wiki/Split)
     * [Statistics Output](https://github.com/SabreTools/SabreTools/wiki/Stats)
-    * [Update/Merge/Diff/Replace DATs](https://github.com/SabreTools/SabreTools/wiki/Update)
+    * [Manipulate DATs](https://github.com/SabreTools/SabreTools/wiki/Update)
     * [Verify from DAT](https://github.com/SabreTools/SabreTools/wiki/Verify)
 * Development Information
     * [Coding Practices](https://github.com/SabreTools/SabreTools/wiki/Coding-Practices)
