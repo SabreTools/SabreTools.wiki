@@ -68,7 +68,7 @@ More formats may be supported in the future if they contain hash information. Pl
 
 For any command that includes a `field` of any sort, the name of the fields are standardized:
 - If the field is in the header (such as filename, author, date), the format will be `header.name`
-- If the field is in the game/machine (such as game name, publisher, manufacturer), the format will be `game.name`
+- If the field is in the game/machine (such as game name, publisher, manufacturer), the format will be `game.name` or `machine.name`
 - If the field is in the dat items (such as CRC, size, or optional flag), the format will be `item.name`
 
 Below is a full list of currently supported header fields. Please note that not all header fields are currently accounted for, especially for OfflineList. This is a known issue and is actively being worked on.
@@ -112,17 +112,51 @@ Below is a full list of currently supported header fields. Please note that not 
 | `header.romtitle` | Rom title pattern | `string` | OfflineList only |
 | `header.rcversion` | RomCenter format version | `string` (should be numeric) | RomCenter only |
 
-Below is a full list of currently supported game/machine fields:
+Below is a full list of currently supported game/machine fields. Please note that even though the examples below all use `machine` as the prefix, `game` is accepted as well:
 
-| Value | Description | Applies To |
-| ----- | ----------- | ---------- |
-| place | holder | values |
+| Value | Description | Type | Applies To |
+| ----- | ----------- | ---- | ---------- |
+| `machine.name` | Machine name | `string` | Common Machine field |
+| `machine.comment` or `machine.extra` | Machine comment | `string` | Common Machine field |
+| `machine.description` | Machine description | `string` | Common Machine field |
+| `machine.year` | Machine year | `string` | Common Machine field |
+| `machine.manufacturer` | Machine manufacturer | `string` | Common Machine field |
+| `machine.publisher` | Machine publisher | `string` | Common Machine field |
+| `machine.category` | Machine category | `string` | Common Machine field |
+| `machine.romof` | Machine romof parent | `string` | Common Machine field |
+| `machine.cloneof` | Machine cloneof parent | `string` | Common Machine field |
+| `machine.sampleof` | Machine sampleof parent | `string` | Common Machine field |
+| `machine.type` | Machine type | `enum` | Common Machine field, see [Machine Types](https://github.com/SabreTools/SabreTools/wiki/Universal#machine-types) for more details about supported values. |
+| `machine.players` | Player count | `string` (might be numeric?) | AttractMode and Logiqx TruRip extension only |
+| `machine.rotation` | Display rotation | `string` (might be numeric?) | AttractMode only |
+| `machine.control` | Control method | `string` (might be enum?) | AttractMode only |
+| `machine.amstatus` | AttractMode status flag | `string` (might be enum?) | AttractMode only |
+| `machine.displaycount` | MDisplay count | `string` (might be numeric?) | AttractMode only |
+| `machine.displaytype` | Display type | `string` (might be enum?) | AttractMode only |
+| `machine.buttons` | Button count | `string` (might be numeric?) | AttractMode only |
+| `machine.sourcefile` | Source file | `string` | ListXML and Logiqx only |
+| `machine.runnable` | Runnability | `bool?` | ListXML and Logiqx only |
+| `machine.board` | Board name | `string` | Logiqx only |
+| `machine.rebuildto` | Machine rebuild location | `string` | Logiqx only |
+| `machine.titleid` | Title ID | `string` | Logiqx TruRip extension only |
+| `machine.developer` | Developer | `string` | Logiqx TruRip extension only |
+| `machine.genre` | Primary game genre | `string` (might be enum?) | Logiqx TruRip extension only |
+| `machine.subgenre` | Secondary game genre | `string` (might be enum?) | Logiqx TruRip extension only |
+| `machine.ratings` | Game rating | `string` (might be numeric?) | Logiqx TruRip extension only |
+| `machine.score` | Game score | `string` (might be numeric?) | Logiqx TruRip extension only |
+| `machine.enabled` | Enabled status | `string` (might be bool?) | Logiqx TruRip extension only |
+| `machine.crc` | CRC status(?) | `string` (might be bool?) | Logiqx TruRip extension only |
+| `machine.relatedto` | Related game name | `string` | Logiqx TruRip extension only |
+| `machine.genmsxid` | Generation MSX game ID | `string` (might be numeric?) | openMSX only |
+| `machine.system` | MSX system the game is for | `string` (might be enum?) | openMSX only |
+| `machine.country` | Country of origin | `string` | openMSX only |
+| `machine.supported` | Support status | `enum` | SoftwareList only, see [Support Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#support-statuses) for more details about supported values. |
 
 Below is a full list of currently supported item fields:
 
-| Value | Description | Applies To |
-| ----- | ----------- | ---------- |
-| place | holder | values |
+| Value | Description | Type | Applies To |
+| ----- | ----------- | ---- | ---------- |
+| place | holder | values | for now |
 
 ### Filtering
 
@@ -134,6 +168,16 @@ In general, filters are flexible tools that can be used to narrow down the set o
 - Filters on `double?` and `long?` fields are still of the form `key:value` or `!key:value`, with the exception that the `value` can be prefixed by `<`, `>`, or `=`. By default, values passed in for one of these fields will be treated the same as the `=` case. Please note that negation still applies, so a filter of the form `!key:>value` would mean values that are less than or equal would pass.
 - Filters on `enum` fields usually have a set number of inputs that are accepted and will usually default to an invalid state if the input doesn't match. Please check each [Field](https://github.com/SabreTools/SabreTools/wiki/Universal#fields) for a list of acceptable input values.
 - Filters on `string` fields may use either a direct string match (useful for very specific values) or even C#-Regex statements. For more information about Regex, please see [.NET Regular Expressions](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expressions).
+
+### Machine Types
+
+Below is a list of machine types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `bios` | BIOS set, usually something like original hardware that other software ran on but is useless by itself |
+| `device` | Device set, usually a peripheral or other "device" that could be attached to another machine |
+| `mechanical` | Mechanical set, usually a machine with no screen or otherwise logic only. Sometimes applied to pinball machines |
 
 ### Merging Modes
 
@@ -207,3 +251,13 @@ Below are the list of possible Statistics output types and a brief description o
 | `ssv` | Standardized Semicolon-Separated Value |
 | `text` | Generic textfile |
 | `tsv` | Standardized Tab-Separated Value |
+
+### Support Statuses
+
+Below is a list of support statuses and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `no` | Machine is not supported currently. |
+| `partial` | Machine is in partially runnable state. |
+| `yes` | Machine should be fully supported. |
