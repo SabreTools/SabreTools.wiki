@@ -16,6 +16,6 @@
     * [Manipulate DATs](https://github.com/SabreTools/SabreTools/wiki/Update)
     * [Verify from DAT](https://github.com/SabreTools/SabreTools/wiki/Verify)
 * Auxiliary Information
-    * [DAT File Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats)
+    * [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats)
 * Development Information
     * [Coding Practices](https://github.com/SabreTools/SabreTools/wiki/Coding-Practices)
