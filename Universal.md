@@ -152,7 +152,7 @@ Below is a full list of currently supported game/machine fields. Please note tha
 | `machine.genmsxid` | Generation MSX game ID | `string` (might be numeric?) | openMSX only |
 | `machine.system` | MSX system the game is for | `string` (might be enum?) | openMSX only |
 | `machine.country` | Country of origin | `string` | openMSX only |
-| `machine.supported` | Support status | `enum` | SoftwareList only, see [Support Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#support-statuses) for more details about supported values. |
+| `machine.supported` | Support status | `enum` | SoftwareList only, see [Supported](https://github.com/SabreTools/SabreTools/wiki/Universal#supported) for more details about supported values. |
 
 Below is a full list of currently supported item fields:
 
@@ -215,171 +215,56 @@ Below is a full list of currently supported item fields:
 | `item.area.name` | Name of the item area | `string` | `dataarea` and `diskarea` only |
 | `item.area.size` | Size of the item area | `long?` | `dataarea` only |
 | `item.area.width` | Byte width of the item area | `long?` | `dataarea` only |
-| `item.area.endianness` | Endianness of the item area | `enum` | `dataarea` only, see [Endianness](https://github.com/SabreTools/SabreTools/wiki/Universal#endianness) for more details about supported values.
+| `item.area.endianness` | Endianness of the item area | `enum` | `dataarea` only, see [Endianness](https://github.com/SabreTools/SabreTools/wiki/Universal#endianness) for more details about supported values. |
 | `item.devicetype` | Device type for the item | `string` (might be enum?) | `device` only |
 | `item.fixedimage` | Fixed image? | `string` | `device` only |
 | `item.mandatory` | Mandatory flag | `string` (Only value seen is `1` and seems to be used like `bool?`) | `device` only |
 | `item.interface` | Interface the item relates to | `string` | `device` only |
-
-                    // Display
-                    case "displaytype":
-                        return Field.DatItem_DisplayType;
-
-                    case "rotate":
-                        return Field.DatItem_Rotate;
-
-                    case "flipx":
-                        return Field.DatItem_FlipX;
-
-                    case "width":
-                        return Field.DatItem_Width;
-
-                    case "height":
-                        return Field.DatItem_Height;
-
-                    case "refresh":
-                        return Field.DatItem_Refresh;
-
-                    case "pixclock":
-                        return Field.DatItem_PixClock;
-
-                    case "htotal":
-                        return Field.DatItem_HTotal;
-
-                    case "hbend":
-                        return Field.DatItem_HBEnd;
-
-                    case "hbstart":
-                        return Field.DatItem_HBStart;
-
-                    case "vtotal":
-                        return Field.DatItem_VTotal;
-
-                    case "vbend":
-                        return Field.DatItem_VBEnd;
-
-                    case "vbstart":
-                        return Field.DatItem_VBStart;
-
-                    // Driver
-                    case "supportstatus":
-                        return Field.DatItem_SupportStatus;
-
-                    case "emulationstatus":
-                        return Field.DatItem_EmulationStatus;
-
-                    case "cocktailstatus":
-                        return Field.DatItem_CocktailStatus;
-
-                    case "savestatestatus":
-                        return Field.DatItem_SaveStateStatus;
-
-                    // Extension
-                    case "extension_name":
-                        return Field.DatItem_Extension_Name;
-
-                    // Feature
-                    case "featuretype":
-                        return Field.DatItem_FeatureType;
-
-                    case "featurestatus":
-                        return Field.DatItem_FeatureStatus;
-
-                    case "featureoverall":
-                        return Field.DatItem_FeatureOverall;
-
-                    // Input
-                    case "service":
-                        return Field.DatItem_Service;
-
-                    case "tilt":
-                        return Field.DatItem_Tilt;
-
-                    case "players":
-                        return Field.DatItem_Players;
-
-                    case "coins":
-                        return Field.DatItem_Coins;
-
-                    // Instance
-                    case "instance_name":
-                        return Field.DatItem_Instance_Name;
-
-                    case "instance_briefname":
-                        return Field.DatItem_Instance_BriefName;
-
-                    // Location
-                    case "location_name":
-                        return Field.DatItem_Location_Name;
-
-                    case "location_number":
-                        return Field.DatItem_Location_Number;
-
-                    case "location_inverted":
-                        return Field.DatItem_Location_Inverted;
-
-                    // Part
-                    case "partname":
-                    case "part_name":
-                        return Field.DatItem_Part_Name;
-
-                    case "partinterface":
-                    case "part_interface":
-                        return Field.DatItem_Part_Interface;
-
-                    // PartFeature
-                    case "part_feature_name":
-                        return Field.DatItem_Part_Feature_Name;
-
-                    case "part_feature_value":
-                        return Field.DatItem_Part_Feature_Value;
-
-                    // RamOption
-                    case "content":
-                        return Field.DatItem_Content;
-
-                    // Release
-                    case "language":
-                        return Field.DatItem_Language;
-
-                    // Setting
-                    case "setting_name":
-                    case "value_name":
-                        return Field.DatItem_Setting_Name;
-
-                    case "setting_value":
-                    case "value_value":
-                        return Field.DatItem_Setting_Value;
-
-                    case "setting_default":
-                    case "value_default":
-                        return Field.DatItem_Setting_Default;
-
-                    // SlotOption
-                    case "slotoption_name":
-                        return Field.DatItem_SlotOption_Name;
-
-                    case "slotoption_devicename":
-                        return Field.DatItem_SlotOption_DeviceName;
-
-                    case "slotoption_default":
-                        return Field.DatItem_SlotOption_Default;
-
-                    // SoftwareList
-                    case "softwareliststatus":
-                    case "softwarelist_status":
-                        return Field.DatItem_SoftwareListStatus;
-
-                    case "filter":
-                        return Field.DatItem_Filter;
-
-                    // Sound
-                    case "channels":
-                        return Field.DatItem_Channels;
-
-                    #endregion
-
-                    #endregion // Item-Specific
+| `item.displaytype` | Display type | `enum` | `display` only, see [Display Types](https://github.com/SabreTools/SabreTools/wiki/Universal#display-types) for more details about supported values. |
+| `item.rotate` | Display rotation | `long?` (Generally only 0, 90, 180, and 270) | `display` only |
+| `item.flipx` | Determines if display is flipped on X-axis | `bool?` | `display` only |
+| `item.width` | Display width | `long?` | `display` only |
+| `item.height` | Display height | `long?` | `display` only |
+| `item.refresh` | Display refresh rate | `double?` | `display` only |
+| `item.pixclock` | Display pixel clock | `long?` | `display` only |
+| `item.htotal` | Total horizontal lines | `long?` | `display` only |
+| `item.hbend` | Horizontal blank end | `long?` | `display` only |
+| `item.hbstart` | Horizontal blank start | `long?` | `display` only |
+| `item.vtotal` | Total vertical lines | `long?` | `display` only |
+| `item.vbend` | Vertical blank end | `long?` | `display` only |
+| `item.vbstart` | Vertical blank start | `long?` | `display` only |
+| `item.supportstatus` | Support status of item | `enum` | `driver` only, see [Support Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#support-statuses) for more details about supported values. |
+| `item.emulationstatus` | Emulation status of item | `enum` | `driver` only, see [Support Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#support-statuses) for more details about supported values. |
+| `item.cocktailstatus` | Cocktail mode status of item | `enum` | `driver` only, see [Support Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#support-statuses) for more details about supported values. |
+| `item.savestatestatus` | Save state status of item | `enum` | `driver` only, see [Supported](https://github.com/SabreTools/SabreTools/wiki/Universal#supported) for more details about supported values. |
+| `item.extension.name` | Extension represented by the item | `string` | `extension` only |
+| `item.featuretype` | Type of feature | `enum` | `feature` only, see [Feature Types](https://github.com/SabreTools/SabreTools/wiki/Universal#feature-types) for more details about supported values. |
+| `item.featurestatus` | Status of feature | `enum` | `feature` only, see [Feature Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#feature-statuses) for more details about supported values. |
+| `item.featureoverall` | Overall status of feature | `string` | `feature` only, see [Feature Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#feature-statuses) for more details about supported values. |
+| `item.service` | Service enabled for item | `bool?` | `input` only |
+| `item.tilt` | Tilt enabled for item | `bool?` | `input` only |
+| `item.players` | Number of players supported for item | `long?` | `input` only |
+| `item.coins` | Number of coins needed for item | `long?` | `input` only |
+| `item.instance.name` | Name of item instance | `string` | `instance` only |
+| `item.instance.briefname` | Short name for item instance? | `string` | `instance` only |
+| `item.location.name` | Location name | `string` | `location` only (`conflocation` and `diplocation`) |
+| `item.location.number` | Location ID | `string` (might be numeric?) | `location` only (`conflocation` and `diplocation`) |
+| `item.location.inverted` | Determines if state is inverted | `bool?` | `location` only (`conflocation` and `diplocation`) |
+| `item.part.name` | Name part of item | `string` | `part` only |
+| `item.part.interface` | Interface for part of item | `string` | `part` only |
+| `item.part.feature.name` | Name for the internal feature | `string` | `partfeature` only |
+| `item.part.feature.value` | Value for the internal feature | `string` | `partfeature` only |
+| `item.content` | Contents of the item | `string` | `ramoption` only (not a field, rather the contents of the XML tag) |
+| `item.language` | One language for the machine as an item | `string` | `release` only |
+| `item.setting.name` or `item.value.name` | Determines name of setting | `string` | `setting` only (`confsetting` or `dipvalue`) |
+| `item.setting.value` or `item.value.value` | Determines value of setting | `string` | `setting` only (`confsetting` or `dipvalue`) |
+| `item.setting.default` or `item.value.default` | Determines if setting is default or not | `bool?` | `setting` only (`confsetting` or `dipvalue`) |
+| `item.slotoption.name` | Represents the name of the option | `string` | `slotoption` only |
+| `item.slotoption.devicename` | Represents the device set related to the option | `string` | `slotoption` only |
+| `item.slotoption.default` | Determines if option is default or not | `bool?` | `slotoption` only |
+| `item.softwarelist.status` | Support status for the softawre list | `enum` | `softwarelist` only, see [SoftwareList Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#softwarelist-statuses) for more details about supported values. |
+| `item.filter` | Name or extension filter | `string` | `softwarelist` only |
+| `item.channels` | Number of audio channels | `long?` | `sound` only |
 
 ### Filtering
 
@@ -438,6 +323,18 @@ Below is a list of chip types and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
+| `raster` | Machine uses raster graphics |
+| `vector` | Machine uses vector graphics |
+| `lcd` | Machine uses an LCD display |
+| `svg` | Machine uses an SVG overlay |
+| `unknown` | Display type is unknown |
+
+### Display Types
+
+Below is a list of display types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
 | `cpu` | Represents a CPU chip on a machine |
 | `audio` | Represents an audio processing chip on a machines |
 
@@ -449,6 +346,38 @@ Below is a list of endianness values and a brief description of each:
 | ----- | ----------- |
 | `big` | Represents big-endian architecture |
 | `little` | Represents little-endian architecture |
+
+### Feature Statuses
+
+Below is a list of feature statuses and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `unemulated` | This feature is considered entirely unemulated. |
+| `imperfect` | This feature has issues with emulation. |
+
+### Feature Types
+
+Below is a list of feature types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `protection` | There is no information available at this time. |
+| `palette` | There is no information available at this time. |
+| `graphics` | There is no information available at this time. |
+| `sound` | There is no information available at this time. |
+| `controls` | There is no information available at this time. |
+| `keyboard` | There is no information available at this time. |
+| `mouse` | There is no information available at this time. |
+| `microphone` | There is no information available at this time. |
+| `camera` | There is no information available at this time. |
+| `disk` | There is no information available at this time. |
+| `printer` | There is no information available at this time. |
+| `lan` | There is no information available at this time. |
+| `wan` | There is no information available at this time. |
+| `timing` | There is no information available at this time. |
+
+If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
 ### Item Statuses
 
@@ -606,9 +535,28 @@ Below is a list of relations and a brief description of each:
 
 If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
+### SoftwareList Statuses
+
+Below is a list of softwarelist statuses and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `original` | This software list represents original media for a machine. |
+| `compatible` | This software list represents media that is compatible with the machine. |
+
 ### Support Statuses
 
 Below is a list of support statuses and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `good` | Item is properly supported. |
+| `imperfect` | Item is partially supported. |
+| `preliminary` | Item either has no support or a skeleton. |
+
+### Supported
+
+Below is a list of supported values and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
