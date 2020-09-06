@@ -216,19 +216,10 @@ Below is a full list of currently supported item fields:
 | `item.area.size` | Size of the item area | `long?` | `dataarea` only |
 | `item.area.width` | Byte width of the item area | `long?` | `dataarea` only |
 | `item.area.endianness` | Endianness of the item area | `enum` | `dataarea` only, see [Endianness](https://github.com/SabreTools/SabreTools/wiki/Universal#endianness) for more details about supported values.
-
-                    // Device
-                    case "devicetype":
-                        return Field.DatItem_DeviceType;
-
-                    case "fixedimage":
-                        return Field.DatItem_FixedImage;
-
-                    case "mandatory":
-                        return Field.DatItem_Mandatory;
-
-                    case "interface":
-                        return Field.DatItem_Interface;
+| `item.devicetype` | Device type for the item | `string` (might be enum?) | `device` only |
+| `item.fixedimage` | Fixed image? | `string` | `device` only |
+| `item.mandatory` | Mandatory flag | `string` (Only value seen is `1` and seems to be used like `bool?`) | `device` only |
+| `item.interface` | Interface the item relates to | `string` | `device` only |
 
                     // Display
                     case "displaytype":
