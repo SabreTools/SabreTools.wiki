@@ -20,6 +20,7 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
     * [Verify from DAT](https://github.com/SabreTools/SabreTools/wiki/Verify)
 * Auxiliary Information
     * [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats)
+    * [Fields and Filters](https://github.com/SabreTools/SabreTools/wiki/Fields-and-Filters)
 * Development Information
     * [Coding Practices](https://github.com/SabreTools/SabreTools/wiki/Coding-Practices)
 
