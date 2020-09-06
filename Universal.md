@@ -174,91 +174,18 @@ Below is a full list of currently supported item fields:
 | `item.date` | Date associated with an item | `string` | `release` and `rom` only |
 | `item.status` | Item status | `enum` | `disk` and `rom` only, see [Item Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#item-statuses) for more details about supported values. |
 | `item.optional` | Denotes if item is required in the set | `bool?` | `disk` and `rom` only |
-| `inverted` | Denotes that the included CRC32 value is inverted | `bool?` | `rom` only |
-
-                    // Rom (AttractMode)
-                    case "altname":
-                    case "alt name":
-                    case "alt-name":
-                    case "altromname":
-                    case "alt romname":
-                    case "alt-romname":
-                        return Field.DatItem_AltName;
-
-                    case "alttitle":
-                    case "alt title":
-                    case "alt-title":
-                    case "altromtitle":
-                    case "alt romtitle":
-                    case "alt-romtitle":
-                        return Field.DatItem_AltTitle;
-
-                    // Rom (OpenMSX)
-                    case "original":
-                        return Field.DatItem_Original;
-
-                    case "subtype":
-                    case "sub_type":
-                    case "openmsxsubtype":
-                    case "openmsx_subtype":
-                        return Field.DatItem_OpenMSXSubType;
-
-                    case "openmsxtype":
-                    case "openmsx_type":
-                        return Field.DatItem_OpenMSXType;
-
-                    case "remark":
-                        return Field.DatItem_Remark;
-
-                    case "boot":
-                        return Field.DatItem_Boot;
-
-                    // Rom (SoftwareList)
-                    case "areaname":
-                    case "area_name":
-                        return Field.DatItem_AreaName;
-
-                    case "areasize":
-                    case "area_size":
-                        return Field.DatItem_AreaSize;
-
-                    case "areawidth":
-                    case "area_width":
-                        return Field.DatItem_AreaWidth;
-
-                    case "areaendinanness":
-                    case "area_endianness":
-                        return Field.DatItem_AreaEndianness;
-
-                    case "loadflag":
-                    case "load_flag":
-                        return Field.DatItem_LoadFlag;
-
-                    case "partname":
-                    case "part_name":
-                        return Field.DatItem_Part_Name;
-
-                    case "partinterface":
-                    case "part_interface":
-                        return Field.DatItem_Part_Interface;
-
-                    case "part_feature_name":
-                        return Field.DatItem_Part_Feature_Name;
-
-                    case "part_feature_value":
-                        return Field.DatItem_Part_Feature_Value;
-
-                    case "value":
-                        return Field.DatItem_Value;
-
-                    // Disk
-                    case "index":
-                        return Field.DatItem_Index;
-
-                    case "writable":
-                        return Field.DatItem_Writable;
-
-                    #endregion
+| `item.inverted` | Denotes that the included CRC32 value is inverted | `bool?` | `rom` only |
+| `item.alt_romname` | Indicates an alternate name for this item | `string` | `rom` only, AttractMode only |
+| `item.alt_title` | Indicates an alternate title for this item | `string` | `rom` only, AttractMode only |
+| `item.original` | Original value for the item | `string` | `rom` only, openMSX only |
+| `item.subtype` | openMSX item subtype | `enum` | `rom` only, openMSX only, see [openMSX Subtypes](https://github.com/SabreTools/SabreTools/wiki/Universal#openmsx-subtypes) for more details about supported values. |
+| `item.openmsxtype` | Classified type of item | `string` (might e enum?) | `rom` only, openMSX only |
+| `item.remark` | Remark about item | `string` | `rom` only, openMSX only |
+| `item.boot` | Boot status? | `string` | `rom` only, openMSX only |
+| `item.loadflag` | Load instructions for item | `enum` | `rom` only, SoftwareList only, see [Loadflags](https://github.com/SabreTools/SabreTools/wiki/Universal#loadflags) for more details about supported values. |
+| `item.value` | Item value (changes with item type) | `string` | `condition`, `info`, `rom`, and `sharedfeat` only, SoftwareList only |
+| `item.index` | Indexed order of item | `string` (might be numeric?) | `disk` only, ListXML only |
+| `item.writable` | Writable flag of item | `bool?` | `disk` only, ListXML and SoftwareList only |
 
                     #region Auxiliary
 
@@ -342,6 +269,23 @@ Below is a full list of currently supported item fields:
 
                     case "control_ways3":
                         return Field.DatItem_Control_Ways3;
+
+                    // DataArea
+                    case "areaname":
+                    case "area_name":
+                        return Field.DatItem_AreaName;
+
+                    case "areasize":
+                    case "area_size":
+                        return Field.DatItem_AreaSize;
+
+                    case "areawidth":
+                    case "area_width":
+                        return Field.DatItem_AreaWidth;
+
+                    case "areaendinanness":
+                    case "area_endianness":
+                        return Field.DatItem_AreaEndianness;
 
                     // Device
                     case "devicetype":
@@ -452,6 +396,22 @@ Below is a full list of currently supported item fields:
 
                     case "location_inverted":
                         return Field.DatItem_Location_Inverted;
+
+                    // Part
+                    case "partname":
+                    case "part_name":
+                        return Field.DatItem_Part_Name;
+
+                    case "partinterface":
+                    case "part_interface":
+                        return Field.DatItem_Part_Interface;
+
+                    // PartFeature
+                    case "part_feature_name":
+                        return Field.DatItem_Part_Feature_Name;
+
+                    case "part_feature_value":
+                        return Field.DatItem_Part_Feature_Value;
 
                     // RamOption
                     case "content":
@@ -568,6 +528,29 @@ Below is a list of item types and a brief description of each:
 
 If you have more information on any of the above types, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
+### Loadflags
+
+Below is a list of loadflags and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `load16_byte` | There is no information available at this time. |
+| `load16_word` | There is no information available at this time. |
+| `load16_word_swap` | There is no information available at this time. |
+| `load32_byte` | There is no information available at this time. |
+| `load32_word` | There is no information available at this time. |
+| `load32_word_swap` | There is no information available at this time. |
+| `load32_dword` | There is no information available at this time. |
+| `load64_word` | There is no information available at this time. |
+| `load64_word_swap` | There is no information available at this time. |
+| `reload` | There is no information available at this time. |
+| `fill` | There is no information available at this time. |
+| `continue` | There is no information available at this time. |
+| `reload_plain` | There is no information available at this time. |
+| `ignore` | There is no information available at this time. |
+
+If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
+
 ### Machine Types
 
 Below is a list of machine types and a brief description of each:
@@ -601,6 +584,20 @@ Below is a list of nodump modes and a brief description of each:
 | `obsolete` | There is no information available at this time. |
 | `required` | There is no information available at this time. |
 | `ignore` | There is no information available at this time. |
+
+If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
+
+### openMSX Subtypes
+
+Below is a list of openMSX subtypes and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `rom` | There is no information available at this time. |
+| `megarom` | There is no information available at this time. |
+| `sccpluscart` | There is no information available at this time. |
+
+If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
 ### Packing Modes
 
