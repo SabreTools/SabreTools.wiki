@@ -1,6 +1,6 @@
 # DatFile Formats
 
-This page contains information about the various DatFile formats that are available. Currently, the AttractMode, ClrMamePro, Logiqx, MAME Listroms, MAME Listxml, OfflineList, RomCenter, SabreDAT, SFV (and related), and Standarized CSV/TSV formats are fully supported in SabreTools.
+This page contains information about the various DatFile formats that are available.
 
 For features that allow for writing out to a DatFile, see the following table for values and the DatFile formats they related to:
 
@@ -9,7 +9,7 @@ For features that allow for writing out to a DatFile, see the following table fo
 | `all` | All available DatFile types |
 | `am, attractmode` | [AttractMode](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#attractmode-format) |
 | `cmp, clrmamepro` | [ClrMamePro](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#clrmamepro-format) |
-| `csv` | [Standardized CSV](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#standardized-csv-and-tsv-formats) |
+| `csv` | [Standardized CSV](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#standardized-csv-ssv-and-tsv-formats) |
 | `dc, doscenter` | [DOSCenter](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#doscenter-format) |
 | `everdrive, smdb` | [Everdrive SMDB](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#everdrive-smdb-format) |
 | `json` | [Standardized JSON](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#standardized-json-format) |
@@ -29,8 +29,8 @@ For features that allow for writing out to a DatFile, see the following table fo
 | `sha512` | [SHA-512 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
 | `sl, softwarelist` | [SoftwareList](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#mame-software-list-xml-format) |
 | `spamsum` | [SpamSum Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
-| `ssv` | [Standardized SSV](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#standardized-csv-and-tsv-formats) |
-| `tsv` | [Standardized TSV](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#standardized-csv-and-tsv-formats) |
+| `ssv` | [Standardized SSV](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#standardized-csv-ssv-and-tsv-formats) |
+| `tsv` | [Standardized TSV](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#standardized-csv-ssv-and-tsv-formats) |
 | `xml, logiqx` | [Logiqx](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#logiqx-xml-format) |
 
 More formats may be supported in the future if they contain hash information. Please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls) to add more support.

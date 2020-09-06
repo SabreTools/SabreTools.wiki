@@ -21,7 +21,7 @@ The stats that are outputted are as follows:
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-srt=, --report-type=` | Output statistics to a specified format | Add outputting the created DAT to known format. Multiple instances of this flag are allowed. See [Statistics Report Formats](https://github.com/SabreTools/SabreTools/wiki/Universal#statistics-report-formats) for more details about supported values. |
+| `-srt=, --report-type=` | Output statistics to a specified format | Add outputting the created DAT to known format. Multiple instances of this flag are allowed. See [Statistics Report Formats](https://github.com/SabreTools/SabreTools/wiki/Report-Formats) for more details about supported values. |
 | `-f=, --filename=` | Set the filename for the report | Set the filename for the output report(s) |
 | `-out=, --output-dir=` | Set output directory | This sets an output folder to be used when the files are created. If a path is not defined, the runtime directory is used instead. |
 | `-bc, --baddump-column` | Add baddump stats to output | Add a new column or field for counting the number of baddumps in the DAT. |

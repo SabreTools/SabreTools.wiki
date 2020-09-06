@@ -13,20 +13,3 @@ Shows the list of available features if no additional parameters are supplied. S
 **Flags**: `--script`
 
 Enables "script execution mode". This ensures that the screen doesn't attempt to get cleared at the start or end of runs and produces a friendlier output for running inside of scripts.
-
-## Common Feature Information
-
-This section is for information that is common among one or more features or requires more explanation than should be included on a single feature page. Many of the pieces of information here are derived from the original help text for individual flags or from source code (and comments within the code).
-
-### Statistics Report Formats
-
-Below are the list of possible Statistics output types and a brief description of each:
-
-| Value | Description |
-| ----- | ----------- |
-| `all` | All available report types |
-| `csv` | Standardized Comma-Separated Value |
-| `html` | HTML webpage |
-| `ssv` | Standardized Semicolon-Separated Value |
-| `text` | Generic textfile |
-| `tsv` | Standardized Tab-Separated Value |

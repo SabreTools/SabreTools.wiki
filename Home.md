@@ -8,7 +8,6 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
 * [Build a Local Copy](https://github.com/SabreTools/SabreTools/wiki/Build-a-Local-Copy)
 * Feature Overviews
     * [Universal Features](https://github.com/SabreTools/SabreTools/wiki/Universal)
-        * [Common Feature Information](https://github.com/SabreTools/SabreTools/wiki/Universal#common-feature-information)
     * [Batch Running](https://github.com/SabreTools/SabreTools/wiki/Batch)
     * [DAT From Dir (DFD/D2D)](https://github.com/SabreTools/SabreTools/wiki/DAT-From-Dir)
     * [Extract and Restore Headers](https://github.com/SabreTools/SabreTools/wiki/Extract-Restore)
@@ -21,6 +20,7 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
     * [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Copier-Headers)
     * [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats)
     * [Fields and Filters](https://github.com/SabreTools/SabreTools/wiki/Fields-and-Filters)
+    * [Report Formats](https://github.com/SabreTools/SabreTools/wiki/Report-Formats)
     * [Special Values](https://github.com/SabreTools/SabreTools/wiki/Special-Values)
 * Development Information
     * [Coding Practices](https://github.com/SabreTools/SabreTools/wiki/Coding-Practices)
