@@ -200,43 +200,18 @@ Below is a full list of currently supported item fields:
 | `item.condition.mask` | Mask for conditions that are under other items | `string` | `condition` only |
 | `item.condition.relation` | Relation for conditions that are under other items | `enum` | `condition` only, see [Relations](https://github.com/SabreTools/SabreTools/wiki/Universal#relations) for more details about supported values. |
 | `item.condition.value` | Value for conditions that are under other items | `string` | `condition` only |
-
-                    // Control
-                    case "control_type":
-                        return Field.DatItem_Control_Type;
-
-                    case "control_player":
-                        return Field.DatItem_Control_Player;
-
-                    case "control_buttons":
-                        return Field.DatItem_Control_Buttons;
-
-                    case "control_regbuttons":
-                        return Field.DatItem_Control_RegButtons;
-
-                    case "control_minimum":
-                        return Field.DatItem_Control_Minimum;
-
-                    case "control_maximum":
-                        return Field.DatItem_Control_Maximum;
-
-                    case "control_sensitivity":
-                        return Field.DatItem_Control_Sensitivity;
-
-                    case "control_keydelta":
-                        return Field.DatItem_Control_KeyDelta;
-
-                    case "control_reverse":
-                        return Field.DatItem_Control_Reverse;
-
-                    case "control_ways":
-                        return Field.DatItem_Control_Ways;
-
-                    case "control_ways2":
-                        return Field.DatItem_Control_Ways2;
-
-                    case "control_ways3":
-                        return Field.DatItem_Control_Ways3;
+| `item.control.type` | Control type | `string` (might be enum?) | `control` only |
+| `item.control.player` | Player ID | `long?` | `control` only | 
+| `item.control.buttons` | Button count | `long?` | `control` only |
+| `item.control.regbuttons` | Regular button count? | `string` (might be numeric?) | `control` only, not used in latest ListXML so relatively unknown |
+| `item.control.minimum` | Minimum value for control | `long?` | `control` only |
+| `item.control.maximum` | Maximum value for control | `long?` | `control` only |
+| `item.control.sensitivity` | Control sensitivity | `long?` | `control` only |
+| `item.control.keydelta` | Control keydelta? | `long?` | `control` only |
+| `item.control.reverse` | Whether values are in reverse order | `bool?` | `control` only |
+| `item.control.ways` | Number of primary ways for input | `string` | `control` only |
+| `item.control.ways2` | Number of secondary ways for input | `string` | `control` only |
+| `item.control.ways3` | Number of tertiary ways for input | `string` | `control` only |
 
                     // DataArea
                     case "areaname":
