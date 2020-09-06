@@ -36,7 +36,7 @@ Below is a full list of currently supported header fields. Please note that not 
 | `header.homepage` | DatFile homepage | `string` | Common DatFile header |
 | `header.url` | DatFile URL | `string` | Common DatFile header |
 | `header.comment` | DatFile comment | `string` | Common DatFile header |
-| `header.skipper` | Header skipper | `string` | Common DatFile header |
+| `header.skipper` | Header skipper | `string` | Common DatFile header, see [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Copier-Headers) for more details about supported values. |
 | `header.type` | DatFile type field | `string` | Common DatFile header (SuperDAT only) |
 | `header.forcemerging` | Force merging | `enum` | Common DatFile header, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#merging-modes) for more details about supported values. |
 | `header.forcenodump` | Force nodump | `enum` | Common DatFile header, see [Nodump Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#nodump-modes) for more details about supported values. |

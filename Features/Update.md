@@ -31,7 +31,7 @@ This is the multitool part of the program, allowing for almost every manipulatio
 | `-hp=, --homepage=` | Set a new homepage of the DAT | Set the homepage header field for the output DAT(s). |
 | `-u=, --url=` | Set a new URL of the DAT | Set the URL header field for the output DAT(s). |
 | `-co=, --comment=` | Set a new comment of the DAT | Set the comment header field for the output DAT(s). |
-| `-h=, --header=` | Set a header skipper to use, blank means all | Set the header special field for the output DAT(s). In file rebuilding, this flag allows for either all copier headers (using "") or specific copier headers by name (such as "fds.xml") to determine if a file matches or not. |
+| `-h=, --header=` | Set a header skipper to use, blank means all | Set the header special field for the output DAT(s). In file rebuilding, this flag allows for either all copier headers (using "") or specific copier headers by name (such as "fds.xml") to determine if a file matches or not. See [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Copier-Headers) for more information. |
 | `-sd, --superdat` | Enable SuperDAT creation | Set the type flag to "SuperDAT" for the output DAT as well as preserving the directory structure of the inputted folder, if applicable. |
 | `-fm=, --forcemerging=` | Set force merging | Set the `forcemerging` tag to the given value. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#merging-modes) for more details about supported values. |
 | `-fn=, --forcenodump=` | Set force nodump | Set the `forcenodump` tag to the given value. See [Nodump Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#nodump-modes) for more details about supported values. |
