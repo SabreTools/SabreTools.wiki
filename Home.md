@@ -8,6 +8,8 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
 * [Build a Local Copy](https://github.com/SabreTools/SabreTools/wiki/Build-a-Local-Copy)
 * Feature Overviews
     * [Universal Features](https://github.com/SabreTools/SabreTools/wiki/Universal)
+        * [Common Feature Information](https://github.com/SabreTools/SabreTools/wiki/Universal#common-feature-information)
+        * [Enumerations and Values](https://github.com/SabreTools/SabreTools/wiki/Universal#enumerations-and-values)
     * [Batch Running](https://github.com/SabreTools/SabreTools/wiki/Batch)
     * [DAT From Dir (DFD/D2D)](https://github.com/SabreTools/SabreTools/wiki/DAT-From-Dir)
     * [Extract and Restore Headers](https://github.com/SabreTools/SabreTools/wiki/Extract-Restore)
