@@ -16,7 +16,7 @@ Enables "script execution mode". This ensures that the screen doesn't attempt to
 
 ## Common Feature Information
 
-This section is for information that is common among one or more features or requires more explanation than should be included on a single feature page. Many of the pieces of information here are derived from the original help text for individual flags or from codes (or comments within the code). This section is a work in progress.
+This section is for information that is common among one or more features or requires more explanation than should be included on a single feature page. Many of the pieces of information here are derived from the original help text for individual flags or from source code (and comments within the code).
 
 ### Copier Headers
 
@@ -315,7 +315,7 @@ Below are the list of possible Statistics output types and a brief description o
 
 ## Enumerations and Values
 
-This section is for (mostly) Field-related values that have a concrete list of possible inputs. This section is a work in progress.
+This section is for (mostly) Field-related values that have a concrete list of possible inputs.
 
 ### Chip Types
 
