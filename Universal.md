@@ -156,7 +156,349 @@ Below is a full list of currently supported item fields:
 
 | Value | Description | Type | Applies To |
 | ----- | ----------- | ---- | ---------- |
-| place | holder | values | for now |
+| `item.type` | Item type | `enum` | Common DatItem field, see [Item Types](https://github.com/SabreTools/SabreTools/wiki/Universal#item-types) for more details about supported values. |
+| `item.name` | Name | `string` | `adjuster`, `archive`, `biosset`, `chip`, `configuration`, `device_ref`, `dipswitch`, `disk`, `info`, `media`, `ramoption`, `release`, `rom`, `sample`, `sharedfeat`, `slot`, and `softwarelist` only |
+| `item.bios` | BIOS value | `string` | `rom` only |
+| `item.size` | Size | `long?` | `rom` only |
+| `item.crc` | CRC32 hash | `string` | `rom` only |
+| `item.md5` | MD5 hash | `string` | `disk`, `media`, and `rom` only |
+| `item.ripemd160` | RIPEMD160 hash | `string` | `rom` only (Only available in .NET Framework 4.8 builds) |
+| `item.sha1` | SHA-1 hash | `string` | `disk`, `media`, and `rom` only |
+| `item.sha256` | SHA-256 hash | `string` | `media` and `rom` only |
+| `item.sha384` | SHA-384 hash | `string` | `rom` only |
+| `item.sha512` | SHA-512 hash | `string` | `rom` only |
+| `item.spamsum` | SpamSum fuzzy hash | `string` | `media` and `rom` only |
+| `item.merge` | Name of item in parent set to merge with | `string` | `disk` and `rom` only |
+| `item.region` | Item region, usually referring to in the machine | `string` | `disk`, `release`, and `rom` only |
+| `item.offset` | Offset within item to start at | `string` (might be numeric?) | `rom` only |
+| `item.date` | Date associated with an item | `string` | `release` and `rom` only |
+| `item.status` | Item status | `enum` | `disk` and `rom` only, see [Item Statuses](https://github.com/SabreTools/SabreTools/wiki/Universal#item-statuses) for more details about supported values. |
+| `item.optional` | Denotes if item is required in the set | `bool?` | `disk` and `rom` only |
+| `inverted` | Denotes that the included CRC32 value is inverted | `bool?` | `rom` only |
+
+                    // Rom (AttractMode)
+                    case "altname":
+                    case "alt name":
+                    case "alt-name":
+                    case "altromname":
+                    case "alt romname":
+                    case "alt-romname":
+                        return Field.DatItem_AltName;
+
+                    case "alttitle":
+                    case "alt title":
+                    case "alt-title":
+                    case "altromtitle":
+                    case "alt romtitle":
+                    case "alt-romtitle":
+                        return Field.DatItem_AltTitle;
+
+                    // Rom (OpenMSX)
+                    case "original":
+                        return Field.DatItem_Original;
+
+                    case "subtype":
+                    case "sub_type":
+                    case "openmsxsubtype":
+                    case "openmsx_subtype":
+                        return Field.DatItem_OpenMSXSubType;
+
+                    case "openmsxtype":
+                    case "openmsx_type":
+                        return Field.DatItem_OpenMSXType;
+
+                    case "remark":
+                        return Field.DatItem_Remark;
+
+                    case "boot":
+                        return Field.DatItem_Boot;
+
+                    // Rom (SoftwareList)
+                    case "areaname":
+                    case "area_name":
+                        return Field.DatItem_AreaName;
+
+                    case "areasize":
+                    case "area_size":
+                        return Field.DatItem_AreaSize;
+
+                    case "areawidth":
+                    case "area_width":
+                        return Field.DatItem_AreaWidth;
+
+                    case "areaendinanness":
+                    case "area_endianness":
+                        return Field.DatItem_AreaEndianness;
+
+                    case "loadflag":
+                    case "load_flag":
+                        return Field.DatItem_LoadFlag;
+
+                    case "partname":
+                    case "part_name":
+                        return Field.DatItem_Part_Name;
+
+                    case "partinterface":
+                    case "part_interface":
+                        return Field.DatItem_Part_Interface;
+
+                    case "part_feature_name":
+                        return Field.DatItem_Part_Feature_Name;
+
+                    case "part_feature_value":
+                        return Field.DatItem_Part_Feature_Value;
+
+                    case "value":
+                        return Field.DatItem_Value;
+
+                    // Disk
+                    case "index":
+                        return Field.DatItem_Index;
+
+                    case "writable":
+                        return Field.DatItem_Writable;
+
+                    #endregion
+
+                    #region Auxiliary
+
+                    // Adjuster
+                    case "default":
+                        return Field.DatItem_Default;
+
+                    // Analog
+                    case "analog_mask":
+                        return Field.DatItem_Analog_Mask;
+
+                    // BiosSet
+                    case "description":
+                    case "biosdescription":
+                    case "bios_description":
+                        return Field.DatItem_Description;
+
+                    // Chip
+                    case "tag":
+                        return Field.DatItem_Tag;
+
+                    case "chiptype":
+                    case "chip_type":
+                        return Field.DatItem_ChipType;
+
+                    case "clock":
+                        return Field.DatItem_Clock;
+
+                    // Condition
+                    case "mask":
+                        return Field.DatItem_Mask;
+
+                    case "relation":
+                        return Field.DatItem_Relation;
+
+                    case "condition_tag":
+                        return Field.DatItem_Condition_Tag;
+
+                    case "condition_mask":
+                        return Field.DatItem_Condition_Mask;
+
+                    case "condition_relation":
+                        return Field.DatItem_Condition_Relation;
+
+                    case "condition_value":
+                        return Field.DatItem_Condition_Value;
+
+                    // Control
+                    case "control_type":
+                        return Field.DatItem_Control_Type;
+
+                    case "control_player":
+                        return Field.DatItem_Control_Player;
+
+                    case "control_buttons":
+                        return Field.DatItem_Control_Buttons;
+
+                    case "control_regbuttons":
+                        return Field.DatItem_Control_RegButtons;
+
+                    case "control_minimum":
+                        return Field.DatItem_Control_Minimum;
+
+                    case "control_maximum":
+                        return Field.DatItem_Control_Maximum;
+
+                    case "control_sensitivity":
+                        return Field.DatItem_Control_Sensitivity;
+
+                    case "control_keydelta":
+                        return Field.DatItem_Control_KeyDelta;
+
+                    case "control_reverse":
+                        return Field.DatItem_Control_Reverse;
+
+                    case "control_ways":
+                        return Field.DatItem_Control_Ways;
+
+                    case "control_ways2":
+                        return Field.DatItem_Control_Ways2;
+
+                    case "control_ways3":
+                        return Field.DatItem_Control_Ways3;
+
+                    // Device
+                    case "devicetype":
+                        return Field.DatItem_DeviceType;
+
+                    case "fixedimage":
+                        return Field.DatItem_FixedImage;
+
+                    case "mandatory":
+                        return Field.DatItem_Mandatory;
+
+                    case "interface":
+                        return Field.DatItem_Interface;
+
+                    // Display
+                    case "displaytype":
+                        return Field.DatItem_DisplayType;
+
+                    case "rotate":
+                        return Field.DatItem_Rotate;
+
+                    case "flipx":
+                        return Field.DatItem_FlipX;
+
+                    case "width":
+                        return Field.DatItem_Width;
+
+                    case "height":
+                        return Field.DatItem_Height;
+
+                    case "refresh":
+                        return Field.DatItem_Refresh;
+
+                    case "pixclock":
+                        return Field.DatItem_PixClock;
+
+                    case "htotal":
+                        return Field.DatItem_HTotal;
+
+                    case "hbend":
+                        return Field.DatItem_HBEnd;
+
+                    case "hbstart":
+                        return Field.DatItem_HBStart;
+
+                    case "vtotal":
+                        return Field.DatItem_VTotal;
+
+                    case "vbend":
+                        return Field.DatItem_VBEnd;
+
+                    case "vbstart":
+                        return Field.DatItem_VBStart;
+
+                    // Driver
+                    case "supportstatus":
+                        return Field.DatItem_SupportStatus;
+
+                    case "emulationstatus":
+                        return Field.DatItem_EmulationStatus;
+
+                    case "cocktailstatus":
+                        return Field.DatItem_CocktailStatus;
+
+                    case "savestatestatus":
+                        return Field.DatItem_SaveStateStatus;
+
+                    // Extension
+                    case "extension_name":
+                        return Field.DatItem_Extension_Name;
+
+                    // Feature
+                    case "featuretype":
+                        return Field.DatItem_FeatureType;
+
+                    case "featurestatus":
+                        return Field.DatItem_FeatureStatus;
+
+                    case "featureoverall":
+                        return Field.DatItem_FeatureOverall;
+
+                    // Input
+                    case "service":
+                        return Field.DatItem_Service;
+
+                    case "tilt":
+                        return Field.DatItem_Tilt;
+
+                    case "players":
+                        return Field.DatItem_Players;
+
+                    case "coins":
+                        return Field.DatItem_Coins;
+
+                    // Instance
+                    case "instance_name":
+                        return Field.DatItem_Instance_Name;
+
+                    case "instance_briefname":
+                        return Field.DatItem_Instance_BriefName;
+
+                    // Location
+                    case "location_name":
+                        return Field.DatItem_Location_Name;
+
+                    case "location_number":
+                        return Field.DatItem_Location_Number;
+
+                    case "location_inverted":
+                        return Field.DatItem_Location_Inverted;
+
+                    // RamOption
+                    case "content":
+                        return Field.DatItem_Content;
+
+                    // Release
+                    case "language":
+                        return Field.DatItem_Language;
+
+                    // Setting
+                    case "setting_name":
+                    case "value_name":
+                        return Field.DatItem_Setting_Name;
+
+                    case "setting_value":
+                    case "value_value":
+                        return Field.DatItem_Setting_Value;
+
+                    case "setting_default":
+                    case "value_default":
+                        return Field.DatItem_Setting_Default;
+
+                    // SlotOption
+                    case "slotoption_name":
+                        return Field.DatItem_SlotOption_Name;
+
+                    case "slotoption_devicename":
+                        return Field.DatItem_SlotOption_DeviceName;
+
+                    case "slotoption_default":
+                        return Field.DatItem_SlotOption_Default;
+
+                    // SoftwareList
+                    case "softwareliststatus":
+                    case "softwarelist_status":
+                        return Field.DatItem_SoftwareListStatus;
+
+                    case "filter":
+                        return Field.DatItem_Filter;
+
+                    // Sound
+                    case "channels":
+                        return Field.DatItem_Channels;
+
+                    #endregion
+
+                    #endregion // Item-Specific
 
 ### Filtering
 
@@ -168,6 +510,63 @@ In general, filters are flexible tools that can be used to narrow down the set o
 - Filters on `double?` and `long?` fields are still of the form `key:value` or `!key:value`, with the exception that the `value` can be prefixed by `<`, `>`, or `=`. By default, values passed in for one of these fields will be treated the same as the `=` case. Please note that negation still applies, so a filter of the form `!key:>value` would mean values that are less than or equal would pass.
 - Filters on `enum` fields usually have a set number of inputs that are accepted and will usually default to an invalid state if the input doesn't match. Please check each [Field](https://github.com/SabreTools/SabreTools/wiki/Universal#fields) for a list of acceptable input values.
 - Filters on `string` fields may use either a direct string match (useful for very specific values) or even C#-Regex statements. For more information about Regex, please see [.NET Regular Expressions](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expressions).
+
+### Item Statuses
+
+Below is a list of item statuses and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `good` | Item is considered to be a good dump of the original media |
+| `baddump` | Item is considered to be a bad dump of the original media |
+| `nodump` | Item has not been dumped (or properly dumped) from the original media |
+| `verified` | Item is considered to be a good dump and verified against other dumps of the same media |
+
+### Item Types
+
+Below is a list of item types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `adjuster` | There is no information available at this time. |
+| `analog` | There is no information available at this time. |
+| `archive` | Archive name as a separate item |
+| `biosset` | BIOS to be used with a machine |
+| `blank` | Internal type used as a placeholder |
+| `chip` | There is no information available at this time. |
+| `condition` | There is no information available at this time. |
+| `configuration` | There is no information available at this time. |
+| `control` | Controller information for a machine, usually contains `input` items |
+| `dataarea` | There is no information available at this time. |
+| `device` | There is no information available at this time. |
+| `device_ref` | Contains name of another set representing a device |
+| `dipswitch` | There is no information available at this time. |
+| `disk` | CHD file information |
+| `diskarea` | There is no information available at this time. |
+| `display` | Machine display information as a separate item |
+| `driver` | There is no information available at this time. |
+| `extension` | Extension value as a separate item for filtering |
+| `feature` | There is no information available at this time. |
+| `info` | There is no information available at this time. |
+| `input` | Represents a single input for a machine |
+| `instance` | There is no information available at this time. |
+| `location` | There is no information available at this time. |
+| `media` | Aaruformat file information |
+| `part` | There is no information available at this time. |
+| `partfeature` | There is no information available at this time. |
+| `port` | There is no information available at this time. |
+| `ramoption` | There is no information available at this time. |
+| `release` | There is no information available at this time. |
+| `rom` | Represents generic file information |
+| `sample` | Reference to a specific (usually WAV-formatted) sample file |
+| `setting` | There is no information available at this time. |
+| `sharedfeat` | There is no information available at this time. |
+| `slot` | Represents a single slot on a machine, such as a cartridge or controller slot |
+| `slotoption` | Represents a single option for a given slot, contains name of another set representing the option |
+| `softwarelist` | Name of a software list associated with the machine |
+| `sound` | There is no information available at this time. |
+
+If you have more information on any of the above types, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
 ### Machine Types
 
