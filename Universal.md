@@ -16,6 +16,15 @@ Enables "script execution mode". This ensures that the screen doesn't attempt to
 
 ## Notes
 
+### Chip Types
+
+Below is a list of chip types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `cpu` | Represents a CPU chip on a machine |
+| `audio` | Represents an audio processing chip on a machines |
+
 ### Copier Headers
 
 The following systems have headers that this program can work with:
@@ -186,33 +195,12 @@ Below is a full list of currently supported item fields:
 | `item.value` | Item value (changes with item type) | `string` | `condition`, `info`, `rom`, and `sharedfeat` only, SoftwareList only |
 | `item.index` | Indexed order of item | `string` (might be numeric?) | `disk` only, ListXML only |
 | `item.writable` | Writable flag of item | `bool?` | `disk` only, ListXML and SoftwareList only |
-
-                    #region Auxiliary
-
-                    // Adjuster
-                    case "default":
-                        return Field.DatItem_Default;
-
-                    // Analog
-                    case "analog_mask":
-                        return Field.DatItem_Analog_Mask;
-
-                    // BiosSet
-                    case "description":
-                    case "biosdescription":
-                    case "bios_description":
-                        return Field.DatItem_Description;
-
-                    // Chip
-                    case "tag":
-                        return Field.DatItem_Tag;
-
-                    case "chiptype":
-                    case "chip_type":
-                        return Field.DatItem_ChipType;
-
-                    case "clock":
-                        return Field.DatItem_Clock;
+| `item.default` | Default status of item | `bool?` | `adjuster`, `biosset`, `ramoption`, and `release` only |
+| `item.analog.mask` | Mask value for an item | `string` | `analog` only |
+| `item.description` | Item description | `string` | `biosset` only |
+| `item.tag` | Tag value for the item | `string` | `chip`, `condition`, `configuration`, `device`, `dipswitch`, `display`, and `port` only |
+| `item.chiptype` | Chip type | `enum` | `chip` only, see [Chip Types](https://github.com/SabreTools/SabreTools/wiki/Universal#chip-types) for more details about supported values.
+| `item.clock` | Clock speed for the item | `long?` | `chip` only |
 
                     // Condition
                     case "mask":
