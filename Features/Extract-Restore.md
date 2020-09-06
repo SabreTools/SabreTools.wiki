@@ -2,7 +2,7 @@
 
 These two features are paired up because Restore does not work properly unless Extract has been run first. If you're not aware of what copier headers are, please take a look at No-Intro or something similar that uses these extensively. The basic premise is that there's additional data *somewhere* in the file that is not part of the original game data and these headers can be added or removed without harming that data.
 
-Please see [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Universal#copier-headers) for more information about supported formats.
+Please see [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Copier-Headers) for more information about supported formats.
 
 ## Extract
 

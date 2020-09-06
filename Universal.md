@@ -18,21 +18,6 @@ Enables "script execution mode". This ensures that the screen doesn't attempt to
 
 This section is for information that is common among one or more features or requires more explanation than should be included on a single feature page. Many of the pieces of information here are derived from the original help text for individual flags or from source code (and comments within the code).
 
-### Copier Headers
-
-The following systems have headers that this program can work with:
-
-- Atari 7800
-- Atari Lynx
-- Commodore PSID Music
-- NEC PC - Engine / TurboGrafx 16
-- Nintendo Famicom / Nintendo Entertainment System
-- Nintendo Famicom Disk System
-- Nintendo Super Famicom / Super Nintendo Entertainment System
-- Nintendo Super Famicom / Super Nintendo Entertainment System SPC
-
-For more information about how any of these are detected, see [Skipper source code](https://github.com/SabreTools/SabreTools/tree/main/SabreTools.Library/Skippers) and look at the `.xml` files.
-
 ### Prefix and Postfix Replacement Strings
 
  Below is a list of strings that can be used to act as placeholders for prefix and postfix additions. If the field in question does not exist, it will replace it with an empty string instead:

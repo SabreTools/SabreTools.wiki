@@ -15,6 +15,7 @@
     * [Manipulate DATs](https://github.com/SabreTools/SabreTools/wiki/Update)
     * [Verify from DAT](https://github.com/SabreTools/SabreTools/wiki/Verify)
 * Auxiliary Information
+    * [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Copier-Headers)
     * [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats)
     * [Fields and Filters](https://github.com/SabreTools/SabreTools/wiki/Fields-and-Filters)
     * [Special Values](https://github.com/SabreTools/SabreTools/wiki/Special-Values)
