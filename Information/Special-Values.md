@@ -205,6 +205,29 @@ Below is a list of packing modes and a brief description of each:
 
 Please note that both `partial` and `flat` are not common and may not be supported as header flags in all programs.
 
+### Prefix and Postfix Replacement Strings
+
+ Below is a list of strings that can be used to act as placeholders for prefix and postfix additions. If the field in question does not exist, it will replace it with an empty string instead:
+
+| Value | Description |
+| ----- | ----------- |
+| `%game%, %machine%` | Replaced with the game/machine name |
+| `%name%` | Replaced with the item name |
+| `%manufacturer%` | Replaced with game/machine manufacturer |
+| `%publisher%` | Replaced with game/machine publisher |
+| `%category%` | Replaced with game/machine category |
+| `%crc%` | Replaced with item CRC32 hash |
+| `%md5%` | Replaced with item MD5 hash |
+| `%ripemd160%` | Replaced with item RIPEMD160 hash (Only available in .NET Framework 4.8 builds) |
+| `%sha1%` | Replaced with item SHA-1 hash |
+| `%sha256%` | Replaced with item SHA-256 hash |
+| `%sha384%` | Replaced with item SHA-384 hash |
+| `%sha512%` | Replaced with item SHA-512 hash |
+| `%size%` | Replaced with item size |
+| `%spamsum%` | Replaced with item SpamSum fuzzy hash |
+
+More fields may be supported in the future. Please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls) to add them.
+
 ## Relations
 
 Below is a list of relations and a brief description of each:
