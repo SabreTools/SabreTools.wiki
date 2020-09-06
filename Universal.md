@@ -71,7 +71,69 @@ For any command that includes a `field` of any sort, the name of the fields are 
 - If the field is in the game/machine (such as game name, publisher, manufacturer), the format will be `game.name`
 - If the field is in the dat items (such as CRC, size, or optional flag), the format will be `item.name`
 
-**Below WILL BE a list of all currently available fields**
+Below is a full list of currently supported header fields. Please note that not all header fields are currently accounted for, especially for OfflineList. This is a known issue and is actively being worked on.
+
+| Value | Description | Type | Applies To |
+| ----- | ----------- | ---- | ---------- |
+| `header.filename` | External DatFile filename | `string` | Common DatFile header |
+| `header.datname` | Internal DatFile name | `string` | Common DatFile header |
+| `header.description` | DatFile description | `string` | Common DatFile header |
+| `header.rootdir` | DatFile root directory | `string` | Common DatFile header (SuperDAT only) |
+| `header.category` | DatFile category | `string` | Common DatFile header |
+| `header.version` | DatFile version | `string` | Common DatFile header |
+| `header.date` | DatFile date | `string` | Common DatFile header |
+| `header.author` | DatFile author | `string` | Common DatFile header |
+| `header.email` | DatFile email | `string` | Common DatFile header |
+| `header.homepage` | DatFile homepage | `string` | Common DatFile header |
+| `header.url` | DatFile URL | `string` | Common DatFile header |
+| `header.comment` | DatFile comment | `string` | Common DatFile header |
+| `header.skipper` | Header skipper | `string` | Common DatFile header |
+| `header.type` | DatFile type field | `string` | Common DatFile header (SuperDAT only) |
+| `header.forcemerging` | Force merging | `enum` | Common DatFile header, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Universal#merging-modes) for more details about supported values. |
+| `header.forcenodump` | Force nodump | `enum` | Common DatFile header, see [Nodump Modes](https://github.com/SabreTools/SabreTools/wiki/Universal#nodump-modes) for more details about supported values. |
+| `header.forcepacking` | Force packing | `enum` | Common DatFile header, see [Packing Modes](https://github.com/SabreTools/SabreTools/wiki/Universal#packing-modes) for more details about supported values. |
+| `header.debug` | Debug status | `bool?` | ListXML and Logiqx only |
+| `header.mameconfig` | MAME configuration name | `string` | ListXML only |
+| `header.build` | Build version | `string` | Logiqx only |
+| `header.system` or `header.plugin` | System or plugin name | `string` | Logiqx, OfflineList, and RomCenter only |
+| `header.rommode` | Rom handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Universal#merging-modes) for more details about supported values. |
+| `header.biosmode` | BIOS handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Universal#merging-modes) for more details about supported values. |
+| `header.samplemode` | Sample handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Universal#merging-modes) for more details about supported values. |
+| `header.lockrommode` | Lock Rom handling mode | `bool?` | Logiqx only |
+| `header.lockbiosmode` | Lock BIOS handling mode | `bool?` | Logiqx only |
+| `header.locksamplemode` | Lock Sample handling mode | `bool?` | Logiqx only |
+| `header.screenshotswidth` | Screenshots width | `string` (should be numeric) | OfflineList only |
+| `header.screenshotsheight` | Screenshots height | `string` (should be numeric) | OfflineList only |
+| `header.info.name` | Infos list item name | `string` | OfflineList only |
+| `header.info.visible` | Infos list item visiblity | `bool?` | OfflineList only |
+| `header.info.inNamingOption` | Infos list item naming option flag | `bool?` | OfflineList only |
+| `header.info.default` | Infos list item default status | `bool?` | OfflineList only |
+| `header.canopen` | List of extensions that can be opened | `string` | OfflineList only |
+| `header.romtitle` | Rom title pattern | `string` | OfflineList only |
+| `header.rcversion` | RomCenter format version | `string` (should be numeric) | RomCenter only |
+
+Below is a full list of currently supported game/machine fields:
+
+| Value | Description | Applies To |
+| ----- | ----------- | ---------- |
+| place | holder | values |
+
+Below is a full list of currently supported item fields:
+
+| Value | Description | Applies To |
+| ----- | ----------- | ---------- |
+| place | holder | values |
+
+### Filtering
+
+In general, filters are flexible tools that can be used to narrow down the set of items in a DatFile to an impressive degree. However, without the knowledge of how these filters work, it can be difficult to create a set that do what you intend. Here are a few pointers about filtering that may help you along:
+- Filter expressions will look like `--filter=key:value` or `--filter=!key:value` most of the time. Each `key` is a [Field name](https://github.com/SabreTools/SabreTools/wiki/Universal#fields). Each value will vary on the type of field you are applying the filter to.
+- Filters of the form `key:value` mean that only items that match this filter will be included in the output
+- Filters of the form `!key:value` mean that only items that don't match this filter will be included in the output
+- Filters on `bool?` fields may use `true` or `false` as values. The `?` just denotes that the value is considered optional internally
+- Filters on `double?` and `long?` fields are still of the form `key:value` or `!key:value`, with the exception that the `value` can be prefixed by `<`, `>`, or `=`. By default, values passed in for one of these fields will be treated the same as the `=` case. Please note that negation still applies, so a filter of the form `!key:>value` would mean values that are less than or equal would pass.
+- Filters on `enum` fields usually have a set number of inputs that are accepted and will usually default to an invalid state if the input doesn't match. Please check each [Field](https://github.com/SabreTools/SabreTools/wiki/Universal#fields) for a list of acceptable input values.
+- Filters on `string` fields may use either a direct string match (useful for very specific values) or even C#-Regex statements. For more information about Regex, please see [.NET Regular Expressions](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expressions).
 
 ### Merging Modes
 
