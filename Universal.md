@@ -194,25 +194,12 @@ Below is a full list of currently supported item fields:
 | `item.tag` | Tag value for the item | `string` | `chip`, `condition`, `configuration`, `device`, `dipswitch`, `display`, and `port` only |
 | `item.chiptype` | Chip type | `enum` | `chip` only, see [Chip Types](https://github.com/SabreTools/SabreTools/wiki/Universal#chip-types) for more details about supported values.
 | `item.clock` | Clock speed for the item | `long?` | `chip` only |
-
-                    // Condition
-                    case "mask":
-                        return Field.DatItem_Mask;
-
-                    case "relation":
-                        return Field.DatItem_Relation;
-
-                    case "condition_tag":
-                        return Field.DatItem_Condition_Tag;
-
-                    case "condition_mask":
-                        return Field.DatItem_Condition_Mask;
-
-                    case "condition_relation":
-                        return Field.DatItem_Condition_Relation;
-
-                    case "condition_value":
-                        return Field.DatItem_Condition_Value;
+| `item.mask` | Mask value? | `string` | `condition`, `configuration`, and `dipswitch` only |
+| `item.relation` | Relationship between values | `enum` | `condition` only, see [Relations](https://github.com/SabreTools/SabreTools/wiki/Universal#relations) for more details about supported values. |
+| `item.condition.tag` | Tag for conditions that are under other items | `string` | `condition` only |
+| `item.condition.mask` | Mask for conditions that are under other items | `string` | `condition` only |
+| `item.condition.relation` | Relation for conditions that are under other items | `enum` | `condition` only, see [Relations](https://github.com/SabreTools/SabreTools/wiki/Universal#relations) for more details about supported values. |
+| `item.condition.value` | Value for conditions that are under other items | `string` | `condition` only |
 
                     // Control
                     case "control_type":
@@ -641,6 +628,21 @@ Below is a list of packing modes and a brief description of each:
 | `flat` | This mode instructs the program to rebuild all sets to the output folder without named subfolders. |
 
 Please note that both `partial` and `flat` are not common and may not be supported as header flags in all programs.
+
+### Relations
+
+Below is a list of relations and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `eq` | There is no information available at this time. |
+| `ne` | There is no information available at this time. |
+| `gt` | There is no information available at this time. |
+| `le` | There is no information available at this time. |
+| `lt` | There is no information available at this time. |
+| `ge` | There is no information available at this time. |
+
+If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
 ### Support Statuses
 
