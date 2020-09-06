@@ -14,16 +14,9 @@ Shows the list of available features if no additional parameters are supplied. S
 
 Enables "script execution mode". This ensures that the screen doesn't attempt to get cleared at the start or end of runs and produces a friendlier output for running inside of scripts.
 
-## Notes
+## Common Feature Information
 
-### Chip Types
-
-Below is a list of chip types and a brief description of each:
-
-| Value | Description |
-| ----- | ----------- |
-| `cpu` | Represents a CPU chip on a machine |
-| `audio` | Represents an audio processing chip on a machines |
+This section is for information that is common among one or more features or requires more explanation than should be included on a single feature page. Many of the pieces of information here are derived from the original help text for individual flags or from codes (or comments within the code). This section is a work in progress.
 
 ### Copier Headers
 
@@ -459,6 +452,55 @@ In general, filters are flexible tools that can be used to narrow down the set o
 - Filters on `enum` fields usually have a set number of inputs that are accepted and will usually default to an invalid state if the input doesn't match. Please check each [Field](https://github.com/SabreTools/SabreTools/wiki/Universal#fields) for a list of acceptable input values.
 - Filters on `string` fields may use either a direct string match (useful for very specific values) or even C#-Regex statements. For more information about Regex, please see [.NET Regular Expressions](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expressions).
 
+### Prefix and Postfix Replacement Strings
+
+ Below is a list of strings that can be used to act as placeholders for prefix and postfix additions. If the field in question does not exist, it will replace it with an empty string instead:
+
+| Value | Description |
+| ----- | ----------- |
+| `%game%, %machine%` | Replaced with the game/machine name |
+| `%name%` | Replaced with the item name |
+| `%manufacturer%` | Replaced with game/machine manufacturer |
+| `%publisher%` | Replaced with game/machine publisher |
+| `%category%` | Replaced with game/machine category |
+| `%crc%` | Replaced with item CRC32 hash |
+| `%md5%` | Replaced with item MD5 hash |
+| `%ripemd160%` | Replaced with item RIPEMD160 hash (Only available in .NET Framework 4.8 builds) |
+| `%sha1%` | Replaced with item SHA-1 hash |
+| `%sha256%` | Replaced with item SHA-256 hash |
+| `%sha384%` | Replaced with item SHA-384 hash |
+| `%sha512%` | Replaced with item SHA-512 hash |
+| `%size%` | Replaced with item size |
+| `%spamsum%` | Replaced with item SpamSum fuzzy hash |
+
+More fields may be supported in the future. Please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls) to add them.
+
+### Statistics Report Formats
+
+Below are the list of possible Statistics output types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `all` | All available report types |
+| `csv` | Standardized Comma-Separated Value |
+| `html` | HTML webpage |
+| `ssv` | Standardized Semicolon-Separated Value |
+| `text` | Generic textfile |
+| `tsv` | Standardized Tab-Separated Value |
+
+## Enumerations and Values
+
+This section is for (mostly) Field-related values that have a concrete list of possible inputs. This section is a work in progress.
+
+### Chip Types
+
+Below is a list of chip types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `cpu` | Represents a CPU chip on a machine |
+| `audio` | Represents an audio processing chip on a machines |
+
 ### Item Statuses
 
 Below is a list of item statuses and a brief description of each:
@@ -599,42 +641,6 @@ Below is a list of packing modes and a brief description of each:
 | `flat` | This mode instructs the program to rebuild all sets to the output folder without named subfolders. |
 
 Please note that both `partial` and `flat` are not common and may not be supported as header flags in all programs.
-
-### Prefix and Postfix Replacement Strings
-
- Below is a list of strings that can be used to act as placeholders for prefix and postfix additions. If the field in question does not exist, it will replace it with an empty string instead:
-
-| Value | Description |
-| ----- | ----------- |
-| `%game%, %machine%` | Replaced with the game/machine name |
-| `%name%` | Replaced with the item name |
-| `%manufacturer%` | Replaced with game/machine manufacturer |
-| `%publisher%` | Replaced with game/machine publisher |
-| `%category%` | Replaced with game/machine category |
-| `%crc%` | Replaced with item CRC32 hash |
-| `%md5%` | Replaced with item MD5 hash |
-| `%ripemd160%` | Replaced with item RIPEMD160 hash (Only available in .NET Framework 4.8 builds) |
-| `%sha1%` | Replaced with item SHA-1 hash |
-| `%sha256%` | Replaced with item SHA-256 hash |
-| `%sha384%` | Replaced with item SHA-384 hash |
-| `%sha512%` | Replaced with item SHA-512 hash |
-| `%size%` | Replaced with item size |
-| `%spamsum%` | Replaced with item SpamSum fuzzy hash |
-
-More fields may be supported in the future. Please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls) to add them.
-
-### Statistics Report Formats
-
-Below are the list of possible Statistics output types and a brief description of each:
-
-| Value | Description |
-| ----- | ----------- |
-| `all` | All available report types |
-| `csv` | Standardized Comma-Separated Value |
-| `html` | HTML webpage |
-| `ssv` | Standardized Semicolon-Separated Value |
-| `text` | Generic textfile |
-| `tsv` | Standardized Tab-Separated Value |
 
 ### Support Statuses
 
