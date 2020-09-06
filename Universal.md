@@ -212,23 +212,10 @@ Below is a full list of currently supported item fields:
 | `item.control.ways` | Number of primary ways for input | `string` | `control` only |
 | `item.control.ways2` | Number of secondary ways for input | `string` | `control` only |
 | `item.control.ways3` | Number of tertiary ways for input | `string` | `control` only |
-
-                    // DataArea
-                    case "areaname":
-                    case "area_name":
-                        return Field.DatItem_AreaName;
-
-                    case "areasize":
-                    case "area_size":
-                        return Field.DatItem_AreaSize;
-
-                    case "areawidth":
-                    case "area_width":
-                        return Field.DatItem_AreaWidth;
-
-                    case "areaendinanness":
-                    case "area_endianness":
-                        return Field.DatItem_AreaEndianness;
+| `item.area.name` | Name of the item area | `string` | `dataarea` and `diskarea` only |
+| `item.area.size` | Size of the item area | `long?` | `dataarea` only |
+| `item.area.width` | Byte width of the item area | `long?` | `dataarea` only |
+| `item.area.endianness` | Endianness of the item area | `enum` | `dataarea` only, see [Endianness](https://github.com/SabreTools/SabreTools/wiki/Universal#endianness) for more details about supported values.
 
                     // Device
                     case "devicetype":
@@ -462,6 +449,15 @@ Below is a list of chip types and a brief description of each:
 | ----- | ----------- |
 | `cpu` | Represents a CPU chip on a machine |
 | `audio` | Represents an audio processing chip on a machines |
+
+### Endianness
+
+Below is a list of endianness values and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `big` | Represents big-endian architecture |
+| `little` | Represents little-endian architecture |
 
 ### Item Statuses
 
