@@ -62,142 +62,22 @@ This is the multitool part of the program, allowing for almost every manipulatio
 | `-dii, --diff-individuals` | Create diffdats for individual DATs | All files that have no duplicates outside of the original DATs are put into DATs that are named after the source DAT. |
 | `-din, --diff-no-duplicates` | Create diffdat containing no duplicates | All files that have no duplicates outside of the original DATs are included. |
 | `-b, --no-automatic-date` | Don't include date in file name | **Requires `-m, --merge`, `-di, --diff-all`, `-did, --diff-duplicates`, `-dii, --diff-individuals`, or `-din, --diff-no-duplicates`.** Normally, the DAT will be created with the date in the file name in brackets. This flag removes that instead of the default. |
-
-	  -dag, --diff-against		Diff all inputs against a set of base DATs
-		  This flag will enable a special type of diffing in which a set of
-		  base DATs are used as a comparison point for each of the input DATs.
-		  This allows users to get a slightly different output to cascaded
-		  diffing, which may be more useful in some cases. This is heavily
-		  influenced by the diffing model used by Romba.
-
-		  -bd=, --base-dat=		   Add a base DAT for processing
-			  Add a DAT or folder of DATs to the base set to be used for all
-			  operations. Multiple instances of this flag are allowed.
-
-		  -bg, --by-game		   Diff against by game instead of hashes
-			  By default, diffing against uses hashes to determine similar files.
-			  This flag enables using using each game as a comparision point
-			  instead.
-
-	  -br, --base-replace		 Replace from base DATs in order
-		  By default, no item names are changed except when there is a merge
-		  occurring. This flag enables users to define a DAT or set of base
-		  DATs to use as "replacements" for all input DATs. Note that the first
-		  found instance of an item in the base DAT(s) will be used and all
-		  others will be discarded. If no additional flag is given, it will
-		  default to updating names.
-
-	  -rbr, --reverse-base-replace Replace item names from base DATs in reverse
-		  By default, no item names are changed except when there is a merge
-		  occurring. This flag enables users to define a DAT or set of base
-		  DATs to use as "replacements" for all input DATs. Note that the first
-		  found instance of an item in the last base DAT(s) will be used and
-		  all others will be discarded. If no additional flag is given, it will
-		  default to updating names.
-
-		  -bd=, --base-dat=		   Add a base DAT for processing
-			  Add a DAT or folder of DATs to the base set to be used for all
-			  operations. Multiple instances of this flag are allowed.
-			  [Both base-replace and reverse-base-replace]
-
-		  -uf, --update-field	   Update a game/rom field from base DATs
-			  Update any valid item or machine field from base DAT(s). Examples
-			  include: romof, publisher, and offset.
-			  [Both base-replace and reverse-base-replace]
-
-			  -ons, --only-same		   Only update description if machine name matches description
-				  Normally, updating the description will always overwrite if
-				  the machine names are the same. With this flag, descriptions
-				  will only be overwritten if they are the same as the machine
-				  names.
-
-		  -un, --update-names		 Update item names from base DATs
-			  This flag enables updating of item names from base DATs.
-			  [Both base-replace and reverse-base-replace]
-
-		  -uh, --update-hashes		Update hashes from base DATs
-			  This flag enables updating of hashes from base DATs.
-			  [Both base-replace and reverse-base-replace]
-
-		  -udd, --update-description  Update machine descriptions from base DATs
-			  This flag enables updating of machine descriptions from base
-			  DATs. [Both base-replace and reverse-base-replace]
-
-			  -ons, --only-same		   Only update description if machine name matches description
-				  Normally, updating the description will always overwrite if
-				  the machine names are the same. With this flag, descriptions
-				  will only be overwritten if they are the same as the machine
-				  names.
-
-		  -ugt, --update-game-type	Update machine type from base DATs
-			  This flag enables updating of machine type from base DATs.
-			  [Both base-replace and reverse-base-replace]
-
-		  -uy, --update-year		  Update machine years from base DATs
-			  This flag enables updating of machine years from base DATs.
-			  [Both base-replace and reverse-base-replace]
-
-		  -um, --update-manufacturer  Update machine manufacturers from base DATs
-			  This flag enables updating of machine manufacturers from base
-			  DATs. [Both base-replace and reverse-base-replace]
-
-		  -up, --update-parents	   Update machine parents from base DATs
-			  This flag enables updating of machine parents (romof, cloneof,
-			  sampleof) from base DATs. [Both base-replace and
-			  reverse-base-replace]
-
-	  -dc, --diff-cascade		 Enable cascaded diffing
-		  This flag allows for a special type of diffing in which the first DAT
-		  is considered a base, and for each additional input DAT, it only
-		  leaves the files that are not in one of the previous DATs. This can
-		  allow for the creation of rollback sets or even just reduce the
-		  amount of duplicates across multiple sets.
-
-	  -drc, --diff-reverse-cascade Enable reverse cascaded diffing
-		  This flag allows for a special type of diffing in which the last DAT
-		  is considered a base, and for each additional input DAT, it only
-		  leaves the files that are not in one of the previous DATs. This can
-		  allow for the creation of rollback sets or even just reduce the
-		  amount of duplicates across multiple sets.
-
-		  -sf, --skip-first-output	Skip output of first DAT
-			  In times where the first DAT does not need to be written out a
-			  second time, this will skip writing it. This can often speed up
-			  the output process. [Both diff-cascade and diff-reverse-cascade]
-
-	  -ini=, --extra-ini=       Apply a MAME INI for given field(s)
-		  Apply any valid MAME INI for any valid field in the DatFile. Inputs are
-		  of the form 'Field:path\to\ini'. Multiple instances of this flag are
-		  allowed.
-
-	  -fi=, --filter=             Filter a game/rom field with the given value(s)
-		  Filter any valid item or machine field from inputs. Filters are input
-		  in the form 'key:value' or '!key:value', where the '!' signifies 'not'
-		  matching. Numeric values may also prefix the 'value' with '>', '<', or
-		  '=' accordingly. Key examples include: romof, category, and game.
-		  Additionally, the user can specify an exact match or full C#-style
-		  regex for pattern matching. Multiple instances of this flag are
-		  allowed.
-
-	  -ofg, --match-of-tags	   Allow cloneof and romof tags to match game name filters
-		  If filter or exclude by game name is used, this flag will allow those
-		  filters to be checked against the romof and cloneof tags as well.
-		  This can allow for more advanced set-building, especially in
-		  arcade-based sets.
-
-	  -out=, --output-dir=		Output directory
-		  This sets an output folder to be used when the files are created. If
-		  a path is not defined, the runtime directory is used instead.
-
-	  -ip, --inplace			  Write to the input directories, where possible
-		  By default, files are written to the runtime directory (or the output
-		  directory, if set). This flag enables users to write out to the
-		  directory that the DATs originated from.
-
-	  -mt=, --threads=			Amount of threads to use (default = # cores)
-		  Optionally, set the number of threads to use for the multithreaded
-		  operations. The default is the number of available machine threads;
-		  -1 means unlimited threads created.
+| `-dag, --diff-against` | Diff all inputs against a set of base DATs | This flag will enable a special type of diffing in which a set of base DATs are used as a comparison point for each of the input DATs. This allows users to get a slightly different output to cascaded diffing, which may be more useful in some cases. This is heavily influenced by the diffing model used by Romba. |
+| `-bg, --by-game` | **Requires `-dag, --diff-against`.** Diff against by game instead of hashes | By default, diffing against uses hashes to determine similar files. This flag enables using using each game as a comparision point instead. |
+| `-br, --base-replace` | Replace from base DATs in order | By default, no item names are changed except when there is a merge occurring. This flag enables users to define a DAT or set of base DATs to use as "replacements" for all input DATs. Note that the first found instance of an item in the base DAT(s) will be used and all others will be discarded. If no additional flag is given, it will default to updating names. |
+| `-rbr, --reverse-base-replace` | Replace item names from base DATs in reverse | By default, no item names are changed except when there is a merge occurring. This flag enables users to define a DAT or set of base DATs to use as "replacements" for all input DATs. Note that the first found instance of an item in the last base DAT(s) will be used and all others will be discarded. If no additional flag is given, it will default to updating names. |
+| `-bd=, --base-dat=` | Add a base DAT for processing | **Requires `-dag, --diff-against`, `-br, --base-replace`, or `-rbr, --reverse-base-replace`.** Add a DAT or folder of DATs to the base set to be used for all operations. Multiple instances of this flag are allowed. |
+| `-uf, --update-field` | Update a game/rom field from base DATs | **Requires `-br, --base-replace` or `-rbr, --reverse-base-replace`.** Update any valid item or machine field from base DAT(s). See [Fields](https://github.com/SabreTools/SabreTools/wiki/Universal#fields) for more information. |
+| `-ons, --only-same` | Only update description if machine name matches description | **Requires `-uf, --update-field`.** Normally, updating the description will always overwrite if the machine names are the same. With this flag, descriptions will only be overwritten if they are the same as the machine names. |
+| `-dc, --diff-cascade` | Enable cascaded diffing | This flag allows for a special type of diffing in which the first DAT is considered a base, and for each additional input DAT, it only leaves the files that are not in one of the previous DATs. This can allow for the creation of rollback sets or even just reduce the amount of duplicates across multiple sets. |
+| `-drc, --diff-reverse-cascade` | Enable reverse cascaded diffing | This flag allows for a special type of diffing in which the last DAT is considered a base, and for each additional input DAT, it only leaves the files that are not in one of the previous DATs. This can allow for the creation of rollback sets or even just reduce the amount of duplicates across multiple sets. |
+| `-sf, --skip-first-output` | Skip output of first DAT | **Requires `-dc, --diff-cascade` or `-drc, --diff-reverse-cascade`.** In times where the first DAT does not need to be written out a second time, this will skip writing it. This can often speed up the output process. |
+| `-ini=, --extra-ini=` | Apply a MAME INI for given field | Apply any valid MAME INI for any valid field in the DatFile. Inputs are of the form `Field:path\to\ini`. Multiple instances of this flag are allowed. See [Fields](https://github.com/SabreTools/SabreTools/wiki/Universal#fields) for more information. |
+| `-fi=, --filter=` | Filter a game/rom field with the given value(s) | Filter any valid item or machine field from inputs. Filters are input in the form `key:value` or `!key:value`, where the `!` signifies `not matching`. Numeric values may also prefix the 'value' with '>', '<', or '=' accordingly. Key examples include: romof, category, and game. Additionally, the user can specify an exact match or full C#-style regex for pattern matching. Multiple instances of this flag are allowed. See [Fields](https://github.com/SabreTools/SabreTools/wiki/Universal#fields) for more information. |
+| `-ofg, --match-of-tags` | Allow `cloneof` and `romof` tags to match game name filters | **Requires `-fi=, --filter=`.** If filter or exclude by game name is used, this flag will allow those filters to be checked against the `romof` and `cloneof` tags as well. This can allow for more advanced set-building, especially in arcade-based sets. |
+| `-out=, --output-dir=` | Set output directory | This sets an output folder to be used when the files are created. If a path is not defined, the runtime directory is used instead. |
+| `-ip, --inplace` | Write to the input directories, where possible | By default, files are written to the runtime directory (or the output directory, if set). This flag enables users to write out to the directory that the DATs originated from. |
+| `-mt=, --threads=` | Amount of threads to use (default = # cores) | Optionally, set the number of threads to use for the multithreaded operations. The default is the number of available machine threads; `-1` means unlimited threads created. |
 
 ## Examples
 
