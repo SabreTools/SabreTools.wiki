@@ -8,7 +8,7 @@ This feature allows the user to split input DATs by a number of different possib
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-ot=, --output-type=` | Output DATs to a specified format | Add outputting the created DAT to known format. Multiple instances of this flag are allowed. See [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/Universal#datfile-formats) for more details about supported values. |
+| `-ot=, --output-type=` | Output DATs to a specified format | Add outputting the created DAT to known format. Multiple instances of this flag are allowed. See [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats) for more details about supported values. |
 | `-dpc, --deprecated` | Output `game` instead of `machine` | **Requires `--output-type=xml`.** By default, Logiqx XML DATs output with the more modern `machine` tag for each set. This flag allows users to output the older `game` tag instead, for compatibility reasons. |
 | `-out=, --output-dir=` | Set output directory | This sets an output folder to be used when the files are created. If a path is not defined, the runtime directory is used instead. |
 | `-ip, --inplace` | Write to the input directories, where possible | By default, files are written to the runtime directory (or the output directory, if set). This flag enables users to write out to the directory that the DATs originated from. |

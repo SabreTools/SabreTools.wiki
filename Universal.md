@@ -31,40 +31,7 @@ The following systems have headers that this program can work with:
 - Nintendo Super Famicom / Super Nintendo Entertainment System
 - Nintendo Super Famicom / Super Nintendo Entertainment System SPC
 
-### DatFile Formats
-
-Below is a list of possible DatFile output types and a brief description of each:
-
-| Value | Description |
-| ----- | ----------- |
-| `all` | All available DatFile types |
-| `am, attractmode` | [AttractMode](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#attractmode-format) |
-| `cmp, clrmamepro` | [ClrMamePro](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#clrmamepro-format) |
-| `csv` | [Standardized CSV](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#standardized-csv-and-tsv-formats) |
-| `dc, doscenter` | [DOSCenter](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#doscenter-format) |
-| `everdrive, smdb` | [Everdrive SMDB](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#everdrive-smdb-format) |
-| `json` | [Standardized JSON](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#standardized-json-format) |
-| `lr, listrom` | [MAME Listrom](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#mame-listroms-format) |
-| `lx, listxml` | [MAME ListXML](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#mame-list-xml-format) |
-| `md5` | [MD5 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
-| `miss, missfile` | [Missfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#missfile-format) |
-| `msx, openmsx` | [openMSX](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#openmsx-xml-format) |
-| `ol, offlinelist` | [OfflineList](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#offlinelist-xml-format) |
-| `rc, romcenter` | [RomCenter](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#romcenter-format) |
-| `ripemd160` | [RIPEMD160 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) (Only available in .NET Framework 4.8 builds) |
-| `sd, sabredat` | [SabreDAT](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sabredat-format) |
-| `sfv` | [SFV Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
-| `sha1` | [SHA-1 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
-| `sha256` | [SHA-256 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
-| `sha384` | [SHA-384 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
-| `sha512` | [SHA-512 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
-| `sl, softwarelist` | [SoftwareList](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#mame-software-list-xml-format) |
-| `spamsum` | [SpamSum Hashfile](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#sfv-hashing-formats) |
-| `ssv` | [Standardized SSV](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#standardized-csv-and-tsv-formats) |
-| `tsv` | [Standardized TSV](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#standardized-csv-and-tsv-formats) |
-| `xml, logiqx` | [Logiqx](https://github.com/SabreTools/SabreTools/wiki/DAT-File-Formats#logiqx-xml-format) |
-
-More formats may be supported in the future if they contain hash information. Please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls) to add more support.
+For more information about how any of these are detected, see [Skipper source code](https://github.com/SabreTools/SabreTools/tree/main/SabreTools.Library/Skippers) and look at the `.xml` files.
 
 ### Fields
 

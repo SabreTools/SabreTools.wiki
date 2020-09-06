@@ -8,7 +8,7 @@ This is the multitool part of the program, allowing for almost every manipulatio
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-ot=, --output-type=` | Output DATs to a specified format | Add outputting the created DAT to known format. Multiple instances of this flag are allowed. See [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/Universal#datfile-formats) for more details about supported values. |
+| `-ot=, --output-type=` | Output DATs to a specified format | Add outputting the created DAT to known format. Multiple instances of this flag are allowed. See [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats) for more details about supported values. |
 | `-pre=, --prefix=` | Set prefix for all lines | **Requires `-ot=, --output-type=`.** Set a generic prefix to be prepended to all outputted lines. See [Prefix and Postfix Replacement](https://github.com/SabreTools/SabreTools/wiki/Universal#prefix-and-postfix-replacement-strings) for more details about supported values. |
 | `-post=, --postfix=` | Set postfix for all lines | **Requires `-ot=, --output-type=`.** Set a generic postfix to be appended to all outputted lines. See [Prefix and Postfix Replacement](https://github.com/SabreTools/SabreTools/wiki/Universal#prefix-and-postfix-replacement-strings) for more details about supported values. |
 | `-q, --quotes` | Double-quote each item | **Requires `--output-type=miss`.** This flag surrounds the item by double-quotes, not including the prefix or postfix. |
