@@ -220,12 +220,12 @@ Below is a list of relations and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
-| `eq` | There is no information available at this time. |
-| `ne` | There is no information available at this time. |
-| `gt` | There is no information available at this time. |
-| `le` | There is no information available at this time. |
-| `lt` | There is no information available at this time. |
-| `ge` | There is no information available at this time. |
+| `eq` | Equal to? |
+| `ne` | Not equal to? |
+| `gt` | Greater than? |
+| `le` | Less than or equal? |
+| `lt` | Less than? |
+| `ge` | Greater than or equal? |
 
 If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
