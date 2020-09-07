@@ -1,4 +1,4 @@
-## Filters
+# Filters
 
 In general, filters are flexible tools that can be used to narrow down the set of items in a DatFile to an impressive degree. However, without the knowledge of how these filters work, it can be difficult to create a set that do what you intend. Here are a few pointers about filtering that may help you along:
 - Filter expressions will look like `--filter=key:value` or `--filter=!key:value` most of the time. Each `key` is a [Field name](https://github.com/SabreTools/SabreTools/wiki/Fields). Each value will vary on the type of field you are applying the filter to.

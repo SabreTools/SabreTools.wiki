@@ -18,6 +18,7 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
 * Auxiliary Information
     * [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Copier-Headers)
     * [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats)
+    * [Extras](https://github.com/SabreTools/SabreTools/wiki/Extras)
     * [Fields](https://github.com/SabreTools/SabreTools/wiki/Fields)
     * [Filters](https://github.com/SabreTools/SabreTools/wiki/Filters)
     * [Merging](https://github.com/SabreTools/SabreTools/wiki/Merging)
