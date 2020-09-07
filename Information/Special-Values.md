@@ -8,11 +8,8 @@ Below is a list of chip types and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
-| `raster` | Machine uses raster graphics |
-| `vector` | Machine uses vector graphics |
-| `lcd` | Machine uses an LCD display |
-| `svg` | Machine uses an SVG overlay |
-| `unknown` | Display type is unknown |
+| `cpu` | Represents a CPU chip on a machine |
+| `audio` | Represents an audio processing chip on a machines |
 
 ## Display Types
 
@@ -20,8 +17,11 @@ Below is a list of display types and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
-| `cpu` | Represents a CPU chip on a machine |
-| `audio` | Represents an audio processing chip on a machines |
+| `raster` | Machine uses raster graphics |
+| `vector` | Machine uses vector graphics |
+| `lcd` | Machine uses an LCD display |
+| `svg` | Machine uses an SVG overlay |
+| `unknown` | Display type is unknown |
 
 ## Endianness
 
