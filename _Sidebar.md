@@ -2,7 +2,6 @@
     * [History of the Project](https://github.com/SabreTools/SabreTools/wiki/Introduction#history-of-the-project)
     * [Current Development](https://github.com/SabreTools/SabreTools/wiki/Introduction#current-development)
     * [Future Development](https://github.com/SabreTools/SabreTools/wiki/Introduction#future-development)
-* [Build a Local Copy](https://github.com/SabreTools/SabreTools/wiki/Build-a-Local-Copy)
 * Feature Overviews
     * [Universal Features](https://github.com/SabreTools/SabreTools/wiki/Universal)
     * [Batch Running](https://github.com/SabreTools/SabreTools/wiki/Batch)
@@ -20,4 +19,5 @@
     * [Report Formats](https://github.com/SabreTools/SabreTools/wiki/Report-Formats)
     * [Special Values](https://github.com/SabreTools/SabreTools/wiki/Special-Values)
 * Development Information
+    * [Build a Local Copy](https://github.com/SabreTools/SabreTools/wiki/Build-a-Local-Copy)
     * [Coding Practices](https://github.com/SabreTools/SabreTools/wiki/Coding-Practices)
