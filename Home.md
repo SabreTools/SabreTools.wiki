@@ -10,10 +10,10 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
     * [Batch Running](https://github.com/SabreTools/SabreTools/wiki/Batch)
     * [DAT From Dir (DFD/D2D)](https://github.com/SabreTools/SabreTools/wiki/DAT-From-Dir)
     * [Extract and Restore Headers](https://github.com/SabreTools/SabreTools/wiki/Extract-Restore)
-    * [Manipulate DATs](https://github.com/SabreTools/SabreTools/wiki/Update)
     * [Sort/Rebuild from DAT](https://github.com/SabreTools/SabreTools/wiki/Sort)
     * [Specialized DAT Splitting](https://github.com/SabreTools/SabreTools/wiki/Split)
     * [Statistics Output](https://github.com/SabreTools/SabreTools/wiki/Stats)
+    * [Update and Manipulate DATs](https://github.com/SabreTools/SabreTools/wiki/Update)
     * [Verify from DAT](https://github.com/SabreTools/SabreTools/wiki/Verify)
 * Auxiliary Information
     * [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Copier-Headers)

@@ -1,4 +1,4 @@
-# Update/Merge/Diff/Replace DATs
+# Update and Manipulate DATs
 
 **Flags:** `-ud, --update`
 
