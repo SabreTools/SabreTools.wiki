@@ -81,43 +81,43 @@ Below is a list of item types and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
-| `adjuster` | There is no information available at this time. |
-| `analog` | There is no information available at this time. |
-| `archive` | Archive name as a separate item |
-| `biosset` | BIOS to be used with a machine |
-| `blank` | Internal type used as a placeholder |
-| `chip` | There is no information available at this time. |
-| `condition` | There is no information available at this time. |
-| `configuration` | There is no information available at this time. |
-| `control` | Controller information for a machine, usually contains `input` items |
+| `adjuster` | Analog Adjusters for a game. |
+| `analog` | Analog mask of a port. |
+| `archive` | Archive name. |
+| `biosset` | BIOS sets for a device. |
+| `blank` | Internal type used as a placeholder. |
+| `chip` | CPU and Sound chips used by a game. |
+| `condition` | Condition required to use I/O port field/setting. |
+| `configuration` | Output configuration information. |
+| `control` | Single controller information for a machine. |
 | `dataarea` | There is no information available at this time. |
-| `device` | There is no information available at this time. |
-| `device_ref` | Contains name of another set representing a device |
-| `dipswitch` | There is no information available at this time. |
-| `disk` | CHD file information |
+| `device` | Single device for a machine. |
+| `device_ref` | Subdevice for a machine. |
+| `dipswitch` | Dipswitch configuration information. |
+| `disk` | CHD file information. |
 | `diskarea` | There is no information available at this time. |
-| `display` | Machine display information as a separate item |
-| `driver` | There is no information available at this time. |
-| `extension` | Extension value as a separate item for filtering |
-| `feature` | There is no information available at this time. |
+| `display` | Machine display information. |
+| `driver` | Driver status. |
+| `extension` | Extension value for filtering. |
+| `feature` | Emulation features of a machine. |
 | `info` | There is no information available at this time. |
-| `input` | Represents a single input for a machine |
-| `instance` | There is no information available at this time. |
-| `location` | There is no information available at this time. |
-| `media` | Aaruformat file information |
+| `input` | Represents a single input for a machine. |
+| `instance` | Image device instance. |
+| `location` | Location information for a dipswitch (`diplocation`) or configuration (`conflocation`). |
+| `media` | Aaruformat file information. |
 | `part` | There is no information available at this time. |
 | `partfeature` | There is no information available at this time. |
-| `port` | There is no information available at this time. |
-| `ramoption` | There is no information available at this time. |
+| `port` | Input ports in the driver. |
+| `ramoption` | RAM options for a system. |
 | `release` | There is no information available at this time. |
 | `rom` | Represents generic file information |
 | `sample` | Reference to a specific (usually WAV-formatted) sample file |
-| `setting` | There is no information available at this time. |
+| `setting` | Setting information for a dipswitch (`dipvalue`) or configuration (`confsetting`). |
 | `sharedfeat` | There is no information available at this time. |
 | `slot` | Represents a single slot on a machine, such as a cartridge or controller slot |
 | `slotoption` | Represents a single option for a given slot, contains name of another set representing the option |
-| `softwarelist` | Name of a software list associated with the machine |
-| `sound` | There is no information available at this time. |
+| `softwarelist` | Software list associated with the machine |
+| `sound` | Speakers for a machine |
 
 If you have more information on any of the above types, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
