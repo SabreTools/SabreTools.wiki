@@ -33,6 +33,38 @@ Below is a list of control types and a brief description of each:
 | `hanafuda` | There is no information available at this time. |
 | `gambling` | There is no information available at this time. |
 
+If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
+
+## Device Types
+
+Below is a list of device types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `unknown` | There is no information available at this time. |
+| `cartridge` | There is no information available at this time. |
+| `floppydisk` | There is no information available at this time. |
+| `harddisk` | There is no information available at this time. |
+| `cylinder` | There is no information available at this time. |
+| `cassette` | There is no information available at this time. |
+| `punchcard` | There is no information available at this time. |
+| `punchtape` | There is no information available at this time. |
+| `printout` | There is no information available at this time. |
+| `serial` | There is no information available at this time. |
+| `parallel` | There is no information available at this time. |
+| `snapshot` | There is no information available at this time. |
+| `quickload` | There is no information available at this time. |
+| `memcard` | There is no information available at this time. |
+| `cdrom` | There is no information available at this time. |
+| `magtape` | There is no information available at this time. |
+| `romimage` | There is no information available at this time. |
+| `midiin` | There is no information available at this time. |
+| `midiout` | There is no information available at this time. |
+| `picture` | There is no information available at this time. |
+| `vidfile` | There is no information available at this time. |
+
+If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
+
 ## Display Types
 
 Below is a list of display types and a brief description of each:

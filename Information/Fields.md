@@ -154,7 +154,7 @@ Below is a full list of currently supported item fields:
 | `item.area.size` | Size of the item area | `long?` | `dataarea` only |
 | `item.area.width` | Byte width of the item area | `long?` | `dataarea` only |
 | `item.area.endianness` | Endianness of the item area | `enum` | `dataarea` only, see [Endianness](https://github.com/SabreTools/SabreTools/wiki/Special-Values#endianness) for more details about supported values. |
-| `item.devicetype` | Device type for the item | `string` (might be enum?) | `device` only |
+| `item.devicetype` | Device type for the item | `enum` | `device` only, see [Device Types](https://github.com/SabreTools/SabreTools/wiki/Special-Values#device-types) for more details about supported values. |
 | `item.fixedimage` | Fixed image? | `string` | `device` only |
 | `item.mandatory` | Mandatory flag | `string` (Only value seen is `1` and seems to be used like `bool?`) | `device` only |
 | `item.interface` | Interface the item relates to | `string` | `device` only |
