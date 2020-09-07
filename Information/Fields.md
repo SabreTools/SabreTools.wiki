@@ -130,7 +130,7 @@ Below is a full list of currently supported item fields:
 | `item.analog.mask` | Mask value for an item | `string` | `analog` only |
 | `item.description` | Item description | `string` | `biosset` only |
 | `item.tag` | Tag value for the item | `string` | `chip`, `condition`, `configuration`, `device`, `dipswitch`, `display`, and `port` only |
-| `item.chiptype` | Chip type | `enum` | `chip` only, see [Chip Types](https://github.com/SabreTools/SabreTools/wiki/Special-Values#chip-types) for more details about supported values.
+| `item.chiptype` | Chip type | `enum` | `chip` only, see [Chip Types](https://github.com/SabreTools/SabreTools/wiki/Special-Values#chip-types) for more details about supported values. |
 | `item.clock` | Clock speed for the item | `long?` | `chip` only |
 | `item.mask` | Mask value? | `string` | `condition`, `configuration`, and `dipswitch` only |
 | `item.relation` | Relationship between values | `enum` | `condition` only, see [Relations](https://github.com/SabreTools/SabreTools/wiki/Special-Values#relations) for more details about supported values. |
@@ -138,15 +138,15 @@ Below is a full list of currently supported item fields:
 | `item.condition.mask` | Mask for conditions that are under other items | `string` | `condition` only |
 | `item.condition.relation` | Relation for conditions that are under other items | `enum` | `condition` only, see [Relations](https://github.com/SabreTools/SabreTools/wiki/Special-Values#relations) for more details about supported values. |
 | `item.condition.value` | Value for conditions that are under other items | `string` | `condition` only |
-| `item.control.type` | Control type | `string` (might be enum?) | `control` only |
-| `item.control.player` | Player ID | `long?` | `control` only | 
-| `item.control.buttons` | Button count | `long?` | `control` only |
-| `item.control.regbuttons` | Regular button count? | `string` (might be numeric?) | `control` only, not used in latest ListXML so relatively unknown |
-| `item.control.minimum` | Minimum value for control | `long?` | `control` only |
-| `item.control.maximum` | Maximum value for control | `long?` | `control` only |
-| `item.control.sensitivity` | Control sensitivity | `long?` | `control` only |
-| `item.control.keydelta` | Control keydelta? | `long?` | `control` only |
-| `item.control.reverse` | Whether values are in reverse order | `bool?` | `control` only |
+| `item.control.type` | General type of input | `enum` | `control` only, see [Control Types](https://github.com/SabreTools/SabreTools/wiki/Special-Values#control-types) for more details about supported values. |
+| `item.control.player` | Player which the input belongs to | `long?` | `control` only | 
+| `item.control.buttons` | Total number of buttons | `long?` | `control` only |
+| `item.control.reqbuttons` | Total number of non-optional buttons | `long?` | `control` only |
+| `item.control.minimum` | Analog minimum value | `long?` | `control` only |
+| `item.control.maximum` | Analog maximum value | `long?` | `control` only |
+| `item.control.sensitivity` | Default analog sensitivity | `long?` | `control` only |
+| `item.control.keydelta` | Default analog keydelta | `long?` | `control` only |
+| `item.control.reverse` | Default analog reverse setting | `bool?` | `control` only |
 | `item.control.ways` | Number of primary ways for input | `string` | `control` only |
 | `item.control.ways2` | Number of secondary ways for input | `string` | `control` only |
 | `item.control.ways3` | Number of tertiary ways for input | `string` | `control` only |

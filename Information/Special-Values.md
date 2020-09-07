@@ -11,6 +11,28 @@ Below is a list of chip types and a brief description of each:
 | `cpu` | Represents a CPU chip on a machine |
 | `audio` | Represents an audio processing chip on a machines |
 
+## Control Types
+
+Below is a list of control types and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `joy` | There is no information available at this time. |
+| `stick` | There is no information available at this time. |
+| `paddle` | There is no information available at this time. |
+| `pedal` | There is no information available at this time. |
+| `lightgun` | There is no information available at this time. |
+| `positional` | There is no information available at this time. |
+| `dial` | There is no information available at this time. |
+| `trackball` | There is no information available at this time. |
+| `mouse` | There is no information available at this time. |
+| `only_buttons` | There is no information available at this time. |
+| `keypad` | There is no information available at this time. |
+| `keyboard` | There is no information available at this time. |
+| `mahjong` | There is no information available at this time. |
+| `hanafuda` | There is no information available at this time. |
+| `gambling` | There is no information available at this time. |
+
 ## Display Types
 
 Below is a list of display types and a brief description of each:
@@ -220,14 +242,12 @@ Below is a list of relations and a brief description of each:
 
 | Value | Description |
 | ----- | ----------- |
-| `eq` | Equal to? |
-| `ne` | Not equal to? |
-| `gt` | Greater than? |
-| `le` | Less than or equal? |
-| `lt` | Less than? |
-| `ge` | Greater than or equal? |
-
-If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
+| `eq` | Equals |
+| `ne` | Not equals |
+| `gt` | Greater than |
+| `le` | Not greater than |
+| `lt` | Less than |
+| `ge` | Not less than |
 
 ## SoftwareList Statuses
 
