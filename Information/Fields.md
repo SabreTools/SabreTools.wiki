@@ -156,7 +156,7 @@ Below is a full list of currently supported item fields:
 | `item.area.endianness` | Endianness of the item area | `enum` | `dataarea` only, see [Endianness](https://github.com/SabreTools/SabreTools/wiki/Special-Values#endianness) for more details about supported values. |
 | `item.devicetype` | Device type for the item | `enum` | `device` only, see [Device Types](https://github.com/SabreTools/SabreTools/wiki/Special-Values#device-types) for more details about supported values. |
 | `item.fixedimage` | Fixed image? | `string` | `device` only |
-| `item.mandatory` | Mandatory flag | `string` (Only value seen is `1` and seems to be used like `bool?`) | `device` only |
+| `item.mandatory` | Mandatory flag | `long?` | `device` only, only value used is `1` and used like `bool?` |
 | `item.interface` | Interface the item relates to | `string` | `device` only |
 | `item.displaytype` | Display type | `enum` | `display` only, see [Display Types](https://github.com/SabreTools/SabreTools/wiki/Special-Values#display-types) for more details about supported values. |
 | `item.rotate` | Display rotation | `long?` (Generally only 0, 90, 180, and 270) | `display` only |
