@@ -37,7 +37,7 @@ Create a DAT file from an input directory or set of files. By default, this will
 | `-u=, --url=` | Set a new URL of the DAT | Set the URL header field for the output DAT(s). |
 | `-co=, --comment=` | Set a new comment of the DAT | Set the comment header field for the output DAT(s). |
 | `-sd, --superdat` | Enable SuperDAT creation | Set the type flag to "SuperDAT" for the output DAT as well as preserving the directory structure of the inputted folder, if applicable. |
-| `-fm=, --forcemerging=` | Set force merging | Set the `forcemerging` tag to the given value. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#merging-modes) for more details about supported values. |
+| `-fm=, --forcemerging=` | Set force merging | Set the `forcemerging` tag to the given value. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details about supported values. |
 | `-fn=, --forcenodump=` | Set force nodump | Set the `forcenodump` tag to the given value. See [Nodump Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#nodump-modes) for more details about supported values. |
 | `-fp=, --forcepacking=` | Set force packing | Set the `forcepacking` tag to the given value. See [Packing Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#packing-modes) for more details about supported values. |
 | `-ef=, --exclude-field=` | Exclude a game/rom field from outputs | Exclude any valid item or machine field from outputs. See [Fields](https://github.com/SabreTools/SabreTools/wiki/Fields) for more information. |

@@ -25,16 +25,16 @@ Below is a full list of currently supported header fields. Please note that not 
 | `header.comment` | DatFile comment | `string` | Common DatFile header |
 | `header.skipper` | Header skipper | `string` | Common DatFile header, see [Copier Headers](https://github.com/SabreTools/SabreTools/wiki/Copier-Headers) for more details about supported values. |
 | `header.type` | DatFile type field | `string` | Common DatFile header (SuperDAT only) |
-| `header.forcemerging` | Force merging | `enum` | Common DatFile header, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#merging-modes) for more details about supported values. |
+| `header.forcemerging` | Force merging | `enum` | Common DatFile header, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details about supported values. |
 | `header.forcenodump` | Force nodump | `enum` | Common DatFile header, see [Nodump Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#nodump-modes) for more details about supported values. |
 | `header.forcepacking` | Force packing | `enum` | Common DatFile header, see [Packing Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#packing-modes) for more details about supported values. |
 | `header.debug` | Debug status | `bool?` | ListXML and Logiqx only |
 | `header.mameconfig` | MAME configuration name | `string` | ListXML only |
 | `header.build` | Build version | `string` | Logiqx only |
 | `header.system` or `header.plugin` | System or plugin name | `string` | Logiqx, OfflineList, and RomCenter only |
-| `header.rommode` | Rom handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#merging-modes) for more details about supported values. |
-| `header.biosmode` | BIOS handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#merging-modes) for more details about supported values. |
-| `header.samplemode` | Sample handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#merging-modes) for more details about supported values. |
+| `header.rommode` | Rom handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details about supported values. |
+| `header.biosmode` | BIOS handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details about supported values. |
+| `header.samplemode` | Sample handling mode | `enum` | Logiqx only, see [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details about supported values. |
 | `header.lockrommode` | Lock Rom handling mode | `bool?` | Logiqx only |
 | `header.lockbiosmode` | Lock BIOS handling mode | `bool?` | Logiqx only |
 | `header.locksamplemode` | Lock Sample handling mode | `bool?` | Logiqx only |

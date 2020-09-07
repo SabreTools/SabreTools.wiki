@@ -2,7 +2,7 @@
 
 This page contains information about the various DatFile formats that are available.
 
-For features that allow for writing out to a DatFile, see the following table for values and the DatFile formats they related to:
+For features that allow for writing out to a DatFile, see the following table for values and the DatFile formats they relate to:
 
 | Value | Description |
 | ----- | ----------- |

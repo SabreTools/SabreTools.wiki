@@ -17,6 +17,7 @@
     * [DatFile Formats](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats)
     * [Fields](https://github.com/SabreTools/SabreTools/wiki/Fields)
     * [Filters](https://github.com/SabreTools/SabreTools/wiki/Filters)
+    * [Merging](https://github.com/SabreTools/SabreTools/wiki/Merging)
     * [Report Formats](https://github.com/SabreTools/SabreTools/wiki/Report-Formats)
     * [Special Values](https://github.com/SabreTools/SabreTools/wiki/Special-Values)
 * Development Information
