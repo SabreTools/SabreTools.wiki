@@ -37,9 +37,9 @@ More formats may be supported in the future if they contain hash information. Pl
 
 ## AttractMode Format
 
-[AttractMode](http://attractmode.org/) is an emulator frontend that allows an end user to set up multiple emulators for easy access. For some reason, AttractMode has its own DAT format that is CSV-derived, with fields that strongly mirror MAME listxml. Here is the current list of fields in the order that they are parsed:
+[AttractMode](http://attractmode.org/) is an emulator frontend that allows an end user to set up multiple emulators for easy access. For some reason, AttractMode has its own DAT format that is SSV-derived. Here is the current list of fields in the order that they are parsed:
 
-	game name, game description, emulator name / filename, cloneof, year, manufacturer, category, players, rotation, control, status, displaycount, displaytype, alt romname, alt title, extra, buttons
+	Name, Title, Emulator, CloneOf, Year, Manufacturer, Category, Players, Rotation, Control, Status, DisplayCount, DisplayType, AltRomname, AltTitle, Extra, Buttons
 
 All of these are the column names that should be the first line of the DAT, with the exception of "emulator name / filename" where EITHER "emulator name" or "filename" will be recognized, but not both.
 
