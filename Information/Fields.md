@@ -186,7 +186,7 @@ Below is a full list of currently supported item fields:
 | `item.instance.name` | Name of item instance | `string` | `instance` only |
 | `item.instance.briefname` | Short name for item instance? | `string` | `instance` only |
 | `item.location.name` | Location name | `string` | `location` only (`conflocation` and `diplocation`) |
-| `item.location.number` | Location ID | `string` (might be numeric?) | `location` only (`conflocation` and `diplocation`) |
+| `item.location.number` | Location ID | `long?` | `location` only (`conflocation` and `diplocation`) |
 | `item.location.inverted` | Determines if state is inverted | `bool?` | `location` only (`conflocation` and `diplocation`) |
 | `item.part.name` | Name part of item | `string` | `part` only |
 | `item.part.interface` | Interface for part of item | `string` | `part` only |
