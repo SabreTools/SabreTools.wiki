@@ -690,10 +690,14 @@ Every part matches to something else that would be found in the other standardiz
 	¬invaders¬Space Invaders¬sisv¬Space Invaders (SV Version)¬invaders.f¬0ccead96¬2048¬invaders¬invaders.f¬
 	¬invaders¬Space Invaders¬sisv¬Space Invaders (SV Version)¬tv04.m1¬cd2c67f6¬2048¬invaders¬¬
 
-## SabreDAT Format
+## SabreDAT JSON Format
+
+JSON is a standard object notation that is commonly used in a lot of applications. For the puproses of SabreTools, the SabreJSON format is a near-direct serialization of all possible fields and types, resulting in a middle format that loses as little information as possible. No known managers outside of SabreTools can use this format natively.
+
+## SabreDAT XML Format
 
 XML is a standard object notation that is commonly used in a lot of applications. For the puproses of SabreTools, the SabreDAT XML format is a near-direct serialization of all possible fields and types, resulting in a middle format that loses as little information as possible. No known managers outside of SabreTools can use this format natively.
-	
+
 ## SFV Hashing Formats
 
 SFV files are commonly used with scene releases and include the name of the file and a simple CRC hash to compare against. Since SFV files were introduced, there have been other variants for higher-order hashes, such as MD5, RIPEMD160, SHA-1, SHA-256, SHA-384, SHA-512, and SpamSum. These provide a better, more secure hash to compare against, but generally does not take into account size.
@@ -721,7 +725,3 @@ Comma-Separated Value (CSV), Semicolon-Separated Value (SSV), and Tab-Separated 
 Any columns that have a '/' in the name mean that these are alternate titles for that column, so only one version is required. Please note that almost any reasonable selection of columns from those below in any order will be detected by SabreTools, but in general, the order that is shown is the one that is most standard.
 
 It is also strongly recommended that this is only used as an input format, since there are no known managers outside of SabreTools that can use this format natively.
-
-## Standardized JSON Format
-
-JSON is a standard object notation that is commonly used in a lot of applications. For the puproses of SabreTools, the JSON format is a near-direct serialization of all possible fields and types, resulting in a middle format that loses as little information as possible. No known managers outside of SabreTools can use this format natively.
