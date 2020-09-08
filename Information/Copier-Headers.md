@@ -1,18 +1,6 @@
 # Copier Headers
 
-The following systems have header skipper files that this program can work with, both in terms of rebuilding and verifying:
-
-- Atari 7800
-- Atari Lynx
-- Commodore PSID Music
-- NEC PC-Engine / TurboGrafx 16
-- Nintendo 64
-- Nintendo Famicom / Nintendo Entertainment System
-- Nintendo Famicom Disk System
-- Nintendo Super Famicom / Super Nintendo Entertainment System
-- Nintendo Super Famicom / Super Nintendo Entertainment System SPC Music
-
-Below is a brief description of each copier header and how they are detected (this section is a work in progress):
+Copier headers are extra pieces of information that are included in some dumped ROM images, usually at the beginning. Sometimes, these are used to determine what hardware or program dumped them, but in other cases, they can be shorthand ways of determing original media information that isn't normally stored in the data. Header skippers are XML files that include information on how to detect these headers and other data transformations so that managers can compare only against the actual data. Below is a brief description of each supported skipper as well as links to their XML implementations.
 
 ## Atari 7800
 
