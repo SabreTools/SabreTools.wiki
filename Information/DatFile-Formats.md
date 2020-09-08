@@ -12,7 +12,6 @@ For features that allow for writing out to a DatFile, see the following table fo
 | `csv` | [Standardized CSV](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#standardized-csv-ssv-and-tsv-formats) |
 | `dc, doscenter` | [DOSCenter](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#doscenter-format) |
 | `everdrive, smdb` | [Everdrive SMDB](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#everdrive-smdb-format) |
-| `json` | [SabreDAT JSON Format](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sabredat-json-format) |
 | `lr, listrom` | [MAME Listrom](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#mame-listroms-format) |
 | `lx, listxml` | [MAME ListXML](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#mame-list-xml-format) |
 | `md5` | [MD5 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) |
@@ -21,7 +20,8 @@ For features that allow for writing out to a DatFile, see the following table fo
 | `ol, offlinelist` | [OfflineList](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#offlinelist-xml-format) |
 | `rc, romcenter` | [RomCenter](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#romcenter-format) |
 | `ripemd160` | [RIPEMD160 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) (Only available in .NET Framework 4.8 builds) |
-| `sd, sabredat` | [SabreDAT XML Format](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sabredat-xml-format) |
+| `sj, sabrejson` | [SabreDAT JSON Format](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sabredat-json-format) |
+| `sx, sabrexml` | [SabreDAT XML Format](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sabredat-xml-format) |
 | `sfv` | [SFV Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) |
 | `sha1` | [SHA-1 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) |
 | `sha256` | [SHA-256 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) |
