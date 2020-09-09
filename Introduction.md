@@ -1,6 +1,6 @@
 # Introduction
 
-Hello and welcome to the latest release of **SabreTools**! We are happy that you chose to use our software for your DAT management needs. But what exactly is **SabreTools**? How did it get started? Why is it named so weirdly? Why should we care? Well, the first two can be answered, though the last one is up to you.
+Hello and welcome to the latest info about **SabreTools**! We are happy that you chose to use our software for your DAT management needs. But what exactly is **SabreTools**? How did it get started? Why is it named so weirdly? Why should we care? Well, the first two can be answered, though the last one is up to you.
 
 ## History of the Project
 

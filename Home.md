@@ -3,7 +3,6 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
 ## Table of Contents
 * [Introduction](https://github.com/SabreTools/SabreTools/wiki/Introduction)
     * [History of the Project](https://github.com/SabreTools/SabreTools/wiki/Introduction#history-of-the-project)
-    * [Current Development](https://github.com/SabreTools/SabreTools/wiki/Introduction#current-development)
     * [Future Development](https://github.com/SabreTools/SabreTools/wiki/Introduction#future-development)
 * Feature Overviews
     * [Universal Features](https://github.com/SabreTools/SabreTools/wiki/Universal)
