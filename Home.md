@@ -27,4 +27,4 @@ Welcome to the Wiki for the SabreTools project! Here you will find information o
     * [Build a Local Copy](https://github.com/SabreTools/SabreTools/wiki/Build-a-Local-Copy)
     * [Coding Practices](https://github.com/SabreTools/SabreTools/wiki/Coding-Practices)
 
-**Note:** This Wiki is subject to change as the project progresses. Please check back periodically for new or updated information.
+**Note:** This Wiki is subject to change as the project progresses since it is kept up to date with `main` **NOT** the latest stable release. Please check back periodically for new or updated information.
