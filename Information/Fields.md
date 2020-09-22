@@ -64,7 +64,7 @@ Below is a full list of currently supported game/machine fields. Please note tha
 | `machine.romof` | Machine romof parent | `string` | Common Machine field |
 | `machine.cloneof` | Machine cloneof parent | `string` | Common Machine field |
 | `machine.sampleof` | Machine sampleof parent | `string` | Common Machine field |
-| `machine.type` | Machine type | `enum` | Common Machine field, see [Machine Types](https://github.com/SabreTools/SabreTools/wiki/Special-Valuesmachine-types) for more details about supported values. |
+| `machine.type` | Machine type | `enum` | Common Machine field, see [Machine Types](https://github.com/SabreTools/SabreTools/wiki/Special-Values#machine-types) for more details about supported values. Please note that `machine.type` encompasses the ListXML `isbios`, `isdevice`, and `ismechanical` flags. |
 | `machine.players` | Player count | `string` (might be numeric?) | AttractMode and Logiqx TruRip extension only |
 | `machine.rotation` | Display rotation | `string` (might be numeric?) | AttractMode only |
 | `machine.control` | Control method | `string` (might be enum?) | AttractMode only |
