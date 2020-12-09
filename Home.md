@@ -1,6 +1,7 @@
 Welcome to the Wiki for the SabreTools project! Here you will find information on the project, including its origins, how to build your own copy, and various pieces of behind-the-scenes information.
 
 ## Table of Contents
+
 * [Introduction](https://github.com/SabreTools/SabreTools/wiki/Introduction)
     * [History of the Project](https://github.com/SabreTools/SabreTools/wiki/Introduction#history-of-the-project)
     * [Future Development](https://github.com/SabreTools/SabreTools/wiki/Introduction#future-development)

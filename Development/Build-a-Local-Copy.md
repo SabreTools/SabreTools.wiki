@@ -5,8 +5,8 @@ Below is what is required to build the SabreTools repo from scratch
 ## Prerequisites
 
 * The latest source for the SabreTools GitHub page
-* C# / .NET IDE of your choice (Visual Studio 2019 Community Edition strongly recommended)
-* .NET Framework 4.8 and .NET Core 3.1 for development
+* C# / .NET IDE of your choice (Visual Studio 2019 Community Edition or Visual Studio Code strongly recommended)
+* .NET Framework 4.8, .NET Core 3.1, and .NET 5 SDKs for development
 * Working knowledge of C#, .NET, and SQLite
 * Working knowledge of XML files
 * (**Optional**) Git - for syncing with the latest release from source
