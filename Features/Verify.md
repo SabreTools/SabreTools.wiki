@@ -11,7 +11,6 @@ When used, this will use an input DAT or set of DATs to blindly check against an
 | `-dat=, --dat=` | Input DAT to be used | User-supplied DAT for use in all operations. Multiple instances of this flag are allowed. |
 | `-dep, --depot` | Assume directories are romba depots | Normally, input directories will be treated with no special format. If this flag is used, all input directories will be assumed to be romba-style depots. |
 | `--depd, --depot-depth` | Set depth of depot for inputs | **Requires `-dep, --depot`.** Optionally, set the depth of input depots. Defaults to 4 deep otherwise. |
-| `-t=, --temp=` | Set the temporary directory to use | Optionally, a temp folder can be supplied in the case the default temp directory is not preferred. |
 | `-out=, --output-dir=` | Set output directory | This sets an output folder to be used when the files are created. If a path is not defined, the runtime directory is used instead. |
 | `-ho, --hash-only` | Check files by hash only | This sets a mode where files are not checked based on name but rather hash alone. This allows verification of (possibly) incorrectly named folders and sets to be verified without worrying about the proper set structure to be there. |
 | `-qs, --quick` | Enable quick scanning of archives | For all archives, if this flag is enabled, it will only use the header information to get the archive entries' file information. The upside to this is that it is the fastest option. On the downside, it can only get the CRC and size from most archive formats, leading to possible issues. |
