@@ -72,6 +72,7 @@ Below is a full list of currently supported game/machine fields. Please note tha
 | `machine.displaycount` | MDisplay count | `string` (might be numeric?) | AttractMode only |
 | `machine.displaytype` | Display type | `string` (might be enum?) | AttractMode only |
 | `machine.buttons` | Button count | `string` (might be numeric?) | AttractMode only |
+| `machine.history` | History.dat entry | `string` | ListXML only |
 | `machine.sourcefile` | Source file | `string` | ListXML and Logiqx only |
 | `machine.runnable` | Runnability | `bool?` | ListXML and Logiqx only |
 | `machine.board` | Board name | `string` | Logiqx only |
