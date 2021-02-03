@@ -198,6 +198,17 @@ Below is a list of loadflags and a brief description of each:
 
 If you have more information on any of the above values, please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls).
 
+## Log Levels
+
+Below is a list of log levels and a brief description of each:
+
+| Value | Description |
+| ----- | ----------- |
+| `verbose` | All logs (default) |
+| `user` | No verbose logs |
+| `warning` | Only warnings and errors |
+| `error` | Only errors |
+
 ## Machine Types
 
 Below is a list of machine types and a brief description of each:

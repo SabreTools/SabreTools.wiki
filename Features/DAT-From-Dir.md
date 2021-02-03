@@ -53,7 +53,6 @@ Create a DAT file from an input directory or set of files. By default, this will
 | `-fi=, --filter=` | Filter a game/rom field with the given value(s) | Filter any valid item or machine field from inputs. See [Filters](https://github.com/SabreTools/SabreTools/wiki/Filters) for more information. |
 | `-ofg, --match-of-tags` | Allow `cloneof` and `romof` tags to match game name filters | **Requires `-fi=, --filter=`.** If filter or exclude by game name is used, this flag will allow those filters to be checked against the `romof` and `cloneof` tags as well. This can allow for more advanced set-building, especially in arcade-based sets. |
 | `-out=, --output-dir=` | Set output directory | This sets an output folder to be used when the files are created. If a path is not defined, the runtime directory is used instead. |
-| `-mt=, --threads=` | Amount of threads to use (default = # cores) | Optionally, set the number of threads to use for the multithreaded operations. The default is the number of available machine threads; `-1` means unlimited threads created. |
 
 ## Examples
 

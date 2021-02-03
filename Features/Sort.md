@@ -32,7 +32,6 @@ This feature allows the user to quickly rebuild based on a supplied DAT file(s).
 | `-dnm, --dat-non-merged` | Force creating non-merged sets | Preprocess the DAT to have child sets contain all items from the parent set based on the `romof` and `cloneof` tags. This is incompatible with the other `--dat-X` flags. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details. |
 | `-df, --dat-full-non-merged` | Create fully non-merged sets | Preprocess the DAT to have child sets contain all items from the parent sets based on the `cloneof` and `romof` tags as well as device references. This is incompatible with the other `--dat-X` flags. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details. |
 | `-ud, --update-dat` | Output updated DAT to output directory | Once the files that were able to rebuilt are taken care of, a DAT of the files that could not be matched will be output to the output directory. |
-| `-mt=, --threads=` | Amount of threads to use (default = # cores) | Optionally, set the number of threads to use for the multithreaded operations. The default is the number of available machine threads; `-1` means unlimited threads created. |
 
 ## Examples
 
