@@ -21,6 +21,8 @@ This feature allows the user to split input DATs by a number of different possib
 | `-ba, --base` | Use source DAT as base name for outputs | **Requires `-ls, --level`.** If splitting an entire folder of DATs, some output files may be normally overwritten since the names would be the same. With this flag, the original DAT name is used in the output name, in the format of "Original Name(Dir - Name)". This can be used in conjunction with `--short` to output in the format of "Original Name (Name)" instead. |
 | `-szs, --size` | Split DAT(s) or folder by file sizes | For a DAT, or set of DATs, allow for splitting based on the sizes of the files, specifically if the type is a Rom (most item types don't have sizes). |
 | `-rad=, --radix=` | **Requires `-szs, --size`.** Set the midpoint to split at | Set the size at which all roms less than the size are put in the first DAT, and everything greater than or equal goes in the second. |
+| `-tis, --total-size` | Split DAT(s) or folder by total game sizes | For a DAT, or set of DATs, allow for splitting based on the combined sizes of the games, splitting into individual chunks. |
+| `-cs=, --chunk-size=` | **Requires `-tis, --total-size`.** Set the total game size to cut off at for each chunked DAT. It is recommended to use a sufficiently large size such as 1GB or else you may run into issues, especially if a single game could be larger than the size provided. |
 | `-ts, --type` | Split DAT(s) or folder by file types (rom/disk) | For a DAT, or set of DATs, allow for splitting based on the types of the files, specifically if the type is a rom or a disk. |
 
 ## Examples
