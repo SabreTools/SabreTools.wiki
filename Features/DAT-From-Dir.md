@@ -8,13 +8,13 @@ Create a DAT file from an input directory or set of files. By default, this will
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-nm, --skip-md5` | Don't include MD5 in output | This allows the user to skip calculating the MD5 for each of the files which will speed up the creation of the DAT. |
-| `-nr160, --skip-ripemd160` | Include RIPEMD160 in output | This allows the user to skip calculating the RIPEMD160 for each of the files. **The naming of this is intentionally wrong since this will be inverted at some point in the future.** (Only available in .NET Framework 4.8 builds) |
-| `-ns, --skip-sha1` | Don't include SHA-1 in output | This allows the user to skip calculating the SHA-1 for each of the files which will speed up the creation of the DAT. |
-| `-ns256, --skip-sha256` | Include SHA-256 in output | This allows the user to include calculating the SHA-256 for each of the files. **The naming of this is intentionally wrong since this will be inverted at some point in the future.** |
-| `-ns384, --skip-sha384` | Include SHA-384 in output | This allows the user to include calculating the SHA-384 for each of the files. **The naming of this is intentionally wrong since this will be inverted at some point in the future.** |
-| `-ns512, --skip-sha512` | Include SHA-512 in output | This allows the user to include calculating the SHA-512 for each of the files. **The naming of this is intentionally wrong since this will be inverted at some point in the future.** |
-| `--nss, --skip-spamsum` | Include SpamSum in output | This allows the user to include calculating the SpamSum for each of the files. **The naming of this is intentionally wrong since this will be inverted at some point in the future.** |
+| `-crc, --include-crc` | Include CRC32 in output | This enables CRC32 calculation for each of the files. Adding this flag overrides the default hashing behavior of including CRC32, MD5, and SHA-1 hashes. |
+| `-md5, --include-md5` | Include MD5 in output | This enables MD5 calculation for each of the files. Adding this flag overrides the default hashing behavior of including CRC32, MD5, and SHA-1 hashes. |
+| `-sha1, --include-sha1` | Include SHA-1 in output | This enables SHA-1 calculation for each of the files. Adding this flag overrides the default hashing behavior of including CRC32, MD5, and SHA-1 hashes. |
+| `-sha256, --include-sha256` | Include SHA-256 in output | This enables SHA-256 calculation for each of the files. Adding this flag overrides the default hashing behavior of including CRC32, MD5, and SHA-1 hashes. |
+| `-sha384, --include-sha384` | Include SHA-384 in output | This enables SHA-384 calculation for each of the files. Adding this flag overrides the default hashing behavior of including CRC32, MD5, and SHA-1 hashes. |
+| `-sha512, --include-sha512` | Include SHA-512 in output | This enables SHA-512 calculation for each of the files. Adding this flag overrides the default hashing behavior of including CRC32, MD5, and SHA-1 hashes. |
+| `-spamsum, --include-spamsum` | Include SpamSum in output | This enables SpamSum calculation for each of the files. Adding this flag overrides the default hashing behavior of including CRC32, MD5, and SHA-1 hashes. |
 | `-b, --no-automatic-date` | Don't include date in file name | Normally, the DAT will be created with the date in the file name in brackets. This flag removes that instead of the default. |
 | `-caf, --aaruformats-as-files` | Treat AaruFormats as regular files | Normally, AaruFormats would be processed using their internal hash to compare against the input DATs. This flag forces all AaruFormats to be treated like regular files. |
 | `-aaf, --archives-as-files` | Treat archives as regular files | Instead of trying to enumerate the files within archives, treat the archives as files themselves. This is good for uncompressed sets that include archives that should be read as-is. |
