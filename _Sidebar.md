@@ -6,6 +6,7 @@
     * [Batch Running](https://github.com/SabreTools/SabreTools/wiki/Batch)
     * [DAT From Dir (DFD/D2D)](https://github.com/SabreTools/SabreTools/wiki/DAT-From-Dir)
     * [Extract and Restore Headers](https://github.com/SabreTools/SabreTools/wiki/Extract-Restore)
+    * [Print Program Version](https://github.com/SabreTools/SabreTools/wiki/Version)
     * [Sort/Rebuild from DAT](https://github.com/SabreTools/SabreTools/wiki/Sort)
     * [Specialized DAT Splitting](https://github.com/SabreTools/SabreTools/wiki/Split)
     * [Statistics Output](https://github.com/SabreTools/SabreTools/wiki/Stats)
