@@ -116,6 +116,11 @@ Below is a full list of currently supported item fields:
 | `item.status` | Item status | `enum` | `disk` and `rom` only, see [Item Statuses](https://github.com/SabreTools/SabreTools/wiki/Special-Valuesitem-statuses) for more details about supported values. |
 | `item.optional` | Denotes if item is required in the set | `bool?` | `disk` and `rom` only |
 | `item.inverted` | Denotes that the included CRC32 value is inverted | `bool?` | `rom` only |
+| `item.ado_source` | Indicates the source of the item | `string` | `rom` only, Archive.org only |
+| `item.ado_format` | Indicates the recognized file format of the item | `string` | `rom` only, Archive.org only |
+| `item.original_filename` | Indicates the original filename of this item | `string` | `rom` only, Archive.org only |
+| `item.rotation` | Indicates the rotation, if the item represents an image | `string` | `rom` only, Archive.org only |
+| `item.summation` | Archive.org summation | `string` | `rom` only, Archive.org only |
 | `item.alt_romname` | Indicates an alternate name for this item | `string` | `rom` only, AttractMode only |
 | `item.alt_title` | Indicates an alternate title for this item | `string` | `rom` only, AttractMode only |
 | `item.original` | Original value for the item | `string` | `rom` only, openMSX only |

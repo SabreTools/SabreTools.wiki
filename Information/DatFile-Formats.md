@@ -7,6 +7,7 @@ For features that allow for writing out to a DatFile, see the following table fo
 | Value | Description |
 | ----- | ----------- |
 | `all` | All available DatFile types |
+| `ado, archive` | [Archive.org](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#archive.org-format) |
 | `am, attractmode` | [AttractMode](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#attractmode-format) |
 | `cmp, clrmamepro` | [ClrMamePro](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#clrmamepro-format) |
 | `csv` | [Standardized CSV](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#standardized-csv-ssv-and-tsv-formats) |
@@ -35,11 +36,30 @@ For features that allow for writing out to a DatFile, see the following table fo
 
 More formats may be supported in the future if they contain hash information. Please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls) to add more support.
 
+## Archive.org Format
+
+[Archive.org](https://archive.org/) is a well-known and respected digital library for almost everything that you could possibly think of. Each of the uploads includes an XML file list that has a lot of the same information that can be found in other DAT formats, including size and hashes.
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <files>
+        <file name="rom.bin" source="original">
+            <mtime>1621688177</mtime>
+            <size>1024</size>
+            <md5>c41d8cd98f00b204e9800998ecf8427e</md5>
+            <crc32>deadbeef</crc32>
+            <sha1>ca39a3ee5e6b4b0d3255bfef95601890afd80709</sha1>
+            <format>Unknown</format>
+            <original>rom2.bin</original>
+            <rotation>0</rotation>
+            <summation>md5</summation>
+        </file>
+    </files>
+
 ## AttractMode Format
 
 [AttractMode](http://attractmode.org/) is an emulator frontend that allows an end user to set up multiple emulators for easy access. For some reason, AttractMode has its own DAT format that is SSV-derived. Here is the current list of fields in the order that they are parsed:
 
-	Name, Title, Emulator, CloneOf, Year, Manufacturer, Category, Players, Rotation, Control, Status, DisplayCount, DisplayType, AltRomname, AltTitle, Extra, Buttons
+    Name, Title, Emulator, CloneOf, Year, Manufacturer, Category, Players, Rotation, Control, Status, DisplayCount, DisplayType, AltRomname, AltTitle, Extra, Buttons
 
 All of these are the column names that should be the first line of the DAT, with the exception of "emulator name / filename" where EITHER "emulator name" or "filename" will be recognized, but not both.
 
