@@ -7,7 +7,7 @@ For features that allow for writing out to a DatFile, see the following table fo
 | Value | Description |
 | ----- | ----------- |
 | `all` | All available DatFile types |
-| `ado, archive` | [Archive.org](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#archive.org-format) |
+| `ado, archive` | [Archive.org](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#archiveorg-format) |
 | `am, attractmode` | [AttractMode](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#attractmode-format) |
 | `cmp, clrmamepro` | [ClrMamePro](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#clrmamepro-format) |
 | `csv` | [Standardized CSV](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#standardized-csv-ssv-and-tsv-formats) |
