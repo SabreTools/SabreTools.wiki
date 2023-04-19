@@ -13,7 +13,7 @@ This is the multitool part of the program, allowing for almost every manipulatio
 | `-post=, --postfix=` | Set postfix for all lines | **Requires `-ot=, --output-type=`.** Set a generic postfix to be appended to all outputted lines. See [Prefix and Postfix Replacement](https://github.com/SabreTools/SabreTools/wiki/Special-Values#prefix-and-postfix-replacement-strings) for more details about supported values. |
 | `-q, --quotes` | Double-quote each item | **Requires `--output-type=miss`.** This flag surrounds the item by double-quotes, not including the prefix or postfix. |
 | `-r, --roms` | Output roms to miss instead of sets | **Requires `--output-type=miss`.** By default, the outputted file will include the name of the game so this flag allows for the name of the rom to be output instead. |
-| `-gp, --game-prefix` | Add game name as a prefix | **Requires `--output-type=miss`.** This flag allows for the name of the game to be used as a prefix to each file. | 
+| `-gp, --game-prefix` | Add game name as a prefix | **Requires `--output-type=miss`.** This flag allows for the name of the game to be used as a prefix to each file. |
 | `-ae=, --add-extension=` | Add an extension to each item | **Requires `-ot=, --output-type=`.** Add a postfix extension to each full item name. |
 | `-rep=, --replace-extension=` | Replace all extensions with specified | **Requires `-ot=, --output-type=`.** When an extension exists, replace it with the provided instead. |
 | `-rme, --remove-extensions` | Remove all extensions from all items | **Requires `-ot=, --output-type=`.** For each item, remove the extension. |
@@ -44,8 +44,9 @@ This is the multitool part of the program, allowing for almost every manipulatio
 | `-sds, --scene-date-strip` | Remove date from scene-named sets | If this flag is enabled, sets with "scene" names will have the date removed from the beginning. For example `01.01.01-Game_Name-GROUP` would become `Game_Name-Group`. |
 | `-clean, --clean` | Clean game names according to WoD standards | Game names will be sanitized to remove what the original WoD standards deemed as unneeded information, such as parenthesized or bracketed strings. |
 | `-ru, --remove-unicode` | Remove unicode characters from names | By default, the character set from the original file(s) will be used for item naming. This flag removes all Unicode characters from the item names, machine names, and machine descriptions. |
-| `-dan, --description-as-name` | Use description instead of machine name | By default, all DATs are converted exactly as they are input. Enabling this flag allows for the machine names in the DAT to be replaced by the machine description instead. In most cases, this will result in no change in the output DAT, but a notable example would be a software list DAT where the machine names are generally DOS-friendly while the description is more complete. | 
+| `-dan, --description-as-name` | Use description instead of machine name | By default, all DATs are converted exactly as they are input. Enabling this flag allows for the machine names in the DAT to be replaced by the machine description instead. In most cases, this will result in no change in the output DAT, but a notable example would be a software list DAT where the machine names are generally DOS-friendly while the description is more complete. |
 | `-dm, --dat-merged` | Force creating merged sets | Preprocess the DAT to have parent sets contain all items from the children based on the `cloneof` tag. This is incompatible with the other `--dat-X` flags. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details.  |
+| `-dfm, --dat-full-merged` | Force creating fully merged sets | Preprocess the DAT to have parent sets contain all items from the children based on the `cloneof` tag while also performing deduplication within a parent. This is incompatible with the other `--dat-X` flags. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details. |
 | `-ds, --dat-split` | Force creating split sets | Preprocess the DAT to remove redundant files between parents and children based on the `romof` and `cloneof` tags. This is incompatible with the other `--dat-X` flags. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details. |
 | `-dnd, --dat-device-non-merged` | Create device non-merged sets | Preprocess the DAT to have child sets contain all items from the device references. This is incompatible with the other `--dat-X` flags. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details. |
 | `-dnm, --dat-non-merged` | Force creating non-merged sets | Preprocess the DAT to have child sets contain all items from the parent set based on the `romof` and `cloneof` tags. This is incompatible with the other `--dat-X` flags. See [Merging Modes](https://github.com/SabreTools/SabreTools/wiki/Merging) for more details. |
@@ -81,12 +82,12 @@ This is the multitool part of the program, allowing for almost every manipulatio
 
 Convert a DAT file to XML and put it in a new folder
 
-	--update --output-type=xml --output-dir=OutDir Path\To\DatFile.dat
+ --update --output-type=xml --output-dir=OutDir Path\To\DatFile.dat
 
 Convert a folder of DAT files to ClrMamePro and strip parent tags. *Note*: This would output the created files to the SabreTools folder
 
-	--update --output-type=cmp --exclude-of=romof --exclude-of=sampleof --exclude-of=cloneof Path\To\Dats
-		
+ --update --output-type=cmp --exclude-of=romof --exclude-of=sampleof --exclude-of=cloneof Path\To\Dats
+  
 Remove all files found in a base set of DATs from another set. This example is useful for getting ride of cross-set duplicates without touching similar files in the same set.
-	
-	--update --diff-against --base-dat="Path\To\Base" InDr
+ 
+ --update --diff-against --base-dat="Path\To\Base" InDr

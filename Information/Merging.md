@@ -8,11 +8,14 @@ For features that either allow for setting a merging flag (such as `forcemerging
 | ----- | ----------- |
 | `split` | Create [Split](https://github.com/SabreTools/SabreTools/wiki/Merging#split) sets |
 | `merged` | Create [Merged](https://github.com/SabreTools/SabreTools/wiki/Merging#merged) sets |
+| `fullmerged` | Create [Fully Merged](https://github.com/SabreTools/SabreTools/wiki/Merging#full-merged) sets |
 | `nonmerged` or `unmerged` | Create [Non-Merged](https://github.com/SabreTools/SabreTools/wiki/Merging#non-merged) sets |
-| `full` | Create [Fully Non-Merged](https://github.com/SabreTools/SabreTools/wiki/Merging#full-non-merged) sets |
-| `device` | Create [Device Non-Merged](https://github.com/SabreTools/SabreTools/wiki/Merging#device-non-merged) sets |
+| `full`, `fullnonmerged`, `fullunmerged` | Create [Fully Non-Merged](https://github.com/SabreTools/SabreTools/wiki/Merging#full-non-merged) sets |
+| `device`, `devicenonmerged`, `deviceunmerged` | Create [Device Non-Merged](https://github.com/SabreTools/SabreTools/wiki/Merging#device-non-merged) sets |
 
-Please note that both `full` and `device` are not common and may not be supported as header flags in all programs.
+Please note that `fullmerged`, `fullnonmerged`, and `devicenonmerged` are not common and may not be supported as header flags in all programs.
+
+For users of older versions of the program, the behavior of `merged` used to follow what is now `fullmerged`, so using the same flag may result in more files per parent set. To keep the same behavior, please use `fullmerged`.
 
 ## Definitions
 
@@ -28,7 +31,11 @@ Split means that child sets should be processed such that they contain no items 
 
 ## Merged
 
-Merged means that parent sets should be processed such that they contain all children as subfolders in the `cloneof` parent. Any items that are in common with the parent set or already exist in another child set that has been included are skipped. This is done both by the use of the `merge` tag (for `disk` and `rom` types), as well as comparison of names to the base. Using this merging mode reduces the number of sets and slightly reduces the amount of duplicate data stored. However, each individual set is larger.
+Merged means that parent sets should be processed such that they contain all children as subfolders in the `cloneof` parent. Any items that are in common with the parent set or already exist in another child set that has been included are skipped. This is done by the use of the `merge` tag (for `disk` and `rom` types). Using this merging mode reduces the number of sets and slightly reduces the amount of duplicate data stored. However, each individual set is larger.
+
+## Full Merged
+
+Full merged means that parent sets should be processed such that they contain all children as subfolders in the `cloneof` parent. Any items that are in common with the parent set or already exist in another child set that has been included are skipped. This is done both by the use of the `merge` tag (for `disk` and `rom` types), as well as comparison of names to the base. Using this merging mode reduces the number of sets and slightly reduces the amount of duplicate data stored. However, each individual set is larger.
 
 ## Non-Merged
 

@@ -77,6 +77,8 @@ Below is a full list of currently supported game/machine fields. Please note tha
 | `machine.runnable` | Runnability | `bool?` | ListXML and Logiqx only |
 | `machine.board` | Board name | `string` | Logiqx only |
 | `machine.rebuildto` | Machine rebuild location | `string` | Logiqx only |
+| `machine.id` | No-Intro ID | `string` | Logiqx only |
+| `machine.cloneofid` | No=Intro `cloneof` ID | `string` | Logiqx only |
 | `machine.titleid` | Title ID | `string` | Logiqx TruRip extension only |
 | `machine.developer` | Developer | `string` | Logiqx TruRip extension only |
 | `machine.genre` | Primary game genre | `string` (might be enum?) | Logiqx TruRip extension only |
@@ -110,7 +112,7 @@ Below is a full list of currently supported item fields:
 | `item.sha512` | SHA-512 hash | `string` | `rom` only |
 | `item.spamsum` | SpamSum fuzzy hash | `string` | `media` and `rom` only |
 | `item.merge` | Name of item in parent set to merge with | `string` | `disk` and `rom` only |
-| `item.region` | Item region, usually referring to in the machine | `string` | `disk`, `release`, and `rom` only |
+| `item.region` | Item region, usually referring to in the machine | `string` | `archive`, `disk`, `release`, and `rom` only |
 | `item.offset` | Offset within item to start at | `string` (might be numeric?) | `rom` only |
 | `item.date` | Date associated with an item | `string` | `release` and `rom` only |
 | `item.status` | Item status | `enum` | `disk` and `rom` only, see [Item Statuses](https://github.com/SabreTools/SabreTools/wiki/Special-Valuesitem-statuses) for more details about supported values. |
@@ -123,6 +125,7 @@ Below is a full list of currently supported item fields:
 | `item.summation` | Archive.org summation | `string` | `rom` only, Archive.org only |
 | `item.alt_romname` | Indicates an alternate name for this item | `string` | `rom` only, AttractMode only |
 | `item.alt_title` | Indicates an alternate title for this item | `string` | `rom` only, AttractMode only |
+| `item.mia` | Indicates if the item is considered MIA | `bool?` | `rom` only, Logiqx only |
 | `item.original` | Original value for the item | `string` | `rom` only, openMSX only |
 | `item.subtype` | openMSX item subtype | `enum` | `rom` only, openMSX only, see [openMSX Subtypes](https://github.com/SabreTools/SabreTools/wiki/Special-Values#openmsx-subtypes) for more details about supported values. |
 | `item.openmsxtype` | Classified type of item | `string` (might e enum?) | `rom` only, openMSX only |
@@ -134,6 +137,14 @@ Below is a full list of currently supported item fields:
 | `item.writable` | Writable flag of item | `bool?` | `disk` only, ListXML and SoftwareList only |
 | `item.default` | Default status of item | `bool?` | `adjuster`, `biosset`, `ramoption`, and `release` only |
 | `item.analog.mask` | Mask value for an item | `string` | `analog` only |
+| `item.number` | Item ID number | `string` | `archive` only |
+| `item.clone` | Clone ID number | `string` | `archive` only |
+| `item.regparent` | Regional parent | `string` | `archive` only |
+| `item.languages` | Comma-separated list of languages | `string` | `archive` only |
+| `item.devstatus` | Development status | `string` | `archive` only |
+| `item.physical` | Physical | `string` | `archive` only |
+| `item.complete` | Complete | `string` | `archive` only |
+| `item.categories` | Comma-separated list of categories | `string` | `archive` only |
 | `item.description` | Item description | `string` | `biosset` only |
 | `item.tag` | Tag value for the item | `string` | `chip`, `condition`, `configuration`, `device`, `dipswitch`, `display`, and `port` only |
 | `item.chiptype` | Chip type | `enum` | `chip` only, see [Chip Types](https://github.com/SabreTools/SabreTools/wiki/Special-Values#chip-types) for more details about supported values. |
