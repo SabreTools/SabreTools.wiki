@@ -845,7 +845,11 @@ The absolutely incredible number of options that any given item can have shows j
 
 ## MAME Software List XML Format
 
-Alongsize the ListXML format above, MAME and MESS both include software list DATs included in the `hash` folder. These have a semi-distinct set of features compared to ListXML and are not considered interchangable. Below is the DTD provided in each `hash` folder.
+Alongsize the ListXML format above, MAME and MESS both include software list DATs included in the `hash` folder. These have a semi-distinct set of features compared to ListXML and are not considered interchangable.
+
+### Document Type Definition (DTD)
+
+Below is the DTD provided in each `hash` folder.
 
     <!ELEMENT softwarelist (software+)>
         <!ATTLIST softwarelist name CDATA #REQUIRED>
