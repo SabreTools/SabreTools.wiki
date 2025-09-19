@@ -64,8 +64,8 @@ Comment code as often as necessary to clarify what functions or code blocks do. 
         // If it doesn't, create the table
         ...
 
-		// TODO: Extract this later
-		...
+        // TODO: Extract this later
+        ...
     }
 
 ## Organization

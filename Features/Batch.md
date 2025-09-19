@@ -28,51 +28,51 @@ The following commands are currently implemented:
 
 Read a file in, set an output directory, filter to games with Europe in the name, and then write out.
 
-	REM Add input
-	input("path\to\dat.xml");
+    REM Add input
+    input("path\to\dat.xml");
 
-	REM Set output dir
-	output("path\to\output");
+    REM Set output dir
+    output("path\to\output");
 
-	REM Filter out anything that has a game name with "Europe"
-	filter(machine.name, "^.*?\(.*Europe.*\)$", true);
+    REM Filter out anything that has a game name with "Europe"
+    filter(machine.name, "^.*?\(.*Europe.*\)$", true);
 
-	REM Write out the file
-	write();
+    REM Write out the file
+    write();
 
-	REM Reset the internal state (unnecessary since this is the last step)
-	reset();
+    REM Reset the internal state (unnecessary since this is the last step)
+    reset();
 
 Filter out games with the `cloneof` tag and write to a new filename
 
-	REM Set output filename
-	set (header.filename, "NewFilename.xml");
+    REM Set output filename
+    set (header.filename, "NewFilename.xml");
 
-	REM Add input
-	input("path\to\dat.xml");
+    REM Add input
+    input("path\to\dat.xml");
 
-	REM Set output dir
-	output("path\to\output");
+    REM Set output dir
+    output("path\to\output");
 
-	REM Filter out anything that includes a cloneof tag
-	filter("machine.cloneof", ".+", true);
+    REM Filter out anything that includes a cloneof tag
+    filter("machine.cloneof", ".+", true);
 
-	REM Write out the file
-	write();
+    REM Write out the file
+    write();
 
 Filter to games that only support 4 players and only write out Roms
 
-	REM Add input
-	input("path\to\dat.xml");
+    REM Add input
+    input("path\to\dat.xml");
 
-	REM Set output dir
-	output("path\to\output");
+    REM Set output dir
+    output("path\to\output");
 
-	REM Filter out anything that isn't set to 4 players at the game level
-	filter("item.players", "4", false, true);
+    REM Filter out anything that isn't set to 4 players at the game level
+    filter("item.players", "4", false, true);
 
-	REM Filter out anything but Roms
-	filter("item.type", "rom");
+    REM Filter out anything but Roms
+    filter("item.type", "rom");
 
-	REM Write out the file
-	write();
+    REM Write out the file
+    write();

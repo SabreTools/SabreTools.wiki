@@ -21,7 +21,7 @@ This will detect, store, and remove copier headers from a file or folder of file
 
 Remove all headers from a headered set and store them in an "unheadered" folder
 
-	--extract --output-dir=path\to\unheadered path\to\headered
+    --extract --output-dir=path\to\unheadered path\to\headered
 
 ## Restore
 
@@ -39,4 +39,4 @@ This will make use of stored copier headers and reapply them to files if they ma
 
 Restore extracted headers from a headered set and store the result in the headered folder
 
-	--restore --output-dir=path\to\headered path\to\unheadered
+    --restore --output-dir=path\to\headered path\to\unheadered

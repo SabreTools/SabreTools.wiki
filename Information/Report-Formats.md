@@ -23,21 +23,21 @@ HTML webpage format is a table-based format based on the ClrMamePro report. It i
 
 Generic textfile reports are formatted to be human readable. In general, each DatFile, directory, or total statistics are written out with the following format:
 
-	<Section Name>
-	--------------------------------------------------
-	Uncompressed size:       <Total Size>
-	Games found:             <Game count>
-	Roms found:              <Rom item count>
-	Disks found:             <Disk item count>
-	Roms with CRC:           <CRC hash count>
-	Roms with MD5:           <MD5 hash count>
-	Roms with RIPEMD160:     <RIPEMD160 hash count> (.NET Framework 4.8 only)
-	Roms with SHA-1:         <SHA-1 hash count>
-	Roms with SHA-256:       <SHA-256 hash count>
-	Roms with SHA-384:       <SHA-384 hash count>
-	Roms with SHA-512:       <SHA-512 hash count>
-	Roms with BadDump status: <Bad dump count> (If flag enabled)
-	Roms with Nodump status: <Nodump count> (If flag enabled)
+    <Section Name>
+    --------------------------------------------------
+    Uncompressed size:       <Total Size>
+    Games found:             <Game count>
+    Roms found:              <Rom item count>
+    Disks found:             <Disk item count>
+    Roms with CRC:           <CRC hash count>
+    Roms with MD5:           <MD5 hash count>
+    Roms with RIPEMD160:     <RIPEMD160 hash count> (.NET Framework 4.8 only)
+    Roms with SHA-1:         <SHA-1 hash count>
+    Roms with SHA-256:       <SHA-256 hash count>
+    Roms with SHA-384:       <SHA-384 hash count>
+    Roms with SHA-512:       <SHA-512 hash count>
+    Roms with BadDump status: <Bad dump count> (If flag enabled)
+    Roms with Nodump status: <Nodump count> (If flag enabled)
 
 ## Standardized CSV, SSV, and TSV Formats
 

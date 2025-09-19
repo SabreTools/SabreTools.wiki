@@ -58,4 +58,4 @@ Create a DAT file from an input directory or set of files. By default, this will
 
 Create an XML DAT from a folder of zipped sets setting a custom name
 
-	--dfd --output-type=xml --name=DatName Path\To\Files
+    --dfd --output-type=xml --name=DatName Path\To\Files

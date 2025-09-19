@@ -38,4 +38,4 @@ This feature allows the user to quickly rebuild based on a supplied DAT file(s).
 
 Run a fixdat for a friend based on a couple folders the files can be in and outputting in TorrentZip format
 
-	--sort --dat=Fix.dat --torrent-zip --output-dir==FixDir InDir1 InDir2
+    --sort --dat=Fix.dat --torrent-zip --output-dir==FixDir InDir1 InDir2
