@@ -989,7 +989,7 @@ This is a fairly comprehensive example of an OfflineList DAT. Note that the meta
                 <extension>.dsk</extension>
             </canOpen>
             <newDat>
-                 <datVersionURL>URL_TO_VERSION_FILE</datVersionURL>
+                <datVersionURL>URL_TO_VERSION_FILE</datVersionURL>
                 <datURL fileName="FILENAME">URL_TO_NEWEST_VERSION</datURL>
                 <imURL>URL_TO_IMAGES</imURL>
             </newDat>
