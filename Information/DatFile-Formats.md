@@ -642,6 +642,10 @@ For the sake of being complete, here is an example of a properly created MAME Li
 
 Due to the need to document an exceedingly high number of different pieces of data, [MAME](http://mamedev.org/) uses their own version of an XML DAT format to store their information. Nearly every version supports outputting this by running `mame.exe -listxml`. There are some parts that are similar and compatible with the Logiqx XML format, but overall, they should not be considered 100% interchangeable.
 
+### Example
+
+This is a severely-trimmed output from an older version of MAME. Most of the unique item types are showcased here along with how nested and complicated it can all get.
+
     <!-- DTD normally goes here, see next section for more details -->
     <mame build="0.189 (mame0189)" debug="no" mameconfig="10">
         <machine name="005" sourcefile="segag80r.cpp" sampleof="005">
@@ -678,7 +682,9 @@ Due to the need to document an exceedingly high number of different pieces of da
         ...
     </mame>
 
-Below is the DTD as included at the top of every Listxml generated DAT including the one above
+### Document Type Definition (DTD)
+
+Below is the DTD as included at the top of every Listxml generated DAT including the one above. Please note that there are both `m1` and `mess` variants of this format as well. For the sake of compatibility, all should be assumed to have this same DTD layout.
 
     <!DOCTYPE mame [
     <!ELEMENT mame (machine+)>
