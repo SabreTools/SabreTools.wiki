@@ -608,7 +608,13 @@ The Logiqx XML format has been modified by so many projects and people that the 
 
 ## MAME Listroms Format
 
-In more recent builds of [MAME](http://mamedev.org/), it is possible to run the command `mame.exe -listroms` and have it output a human-readable format that shows what files are needed for a given game. This tends to be the only way that this type of file is generated and for good reason: it is probably the worst type of file to parse for a program even though it is well-structured. The only things included in this are the file names, their CRC and SHA-1 (if available) followed by some basic text for bad and missing dumps. For the sake of being complete, here is an example of a properly created MAME Listroms file. Note the complete absence of a header.
+In more recent builds of [MAME](http://mamedev.org/), it is possible to run the command `mame.exe -listroms` and have it output a human-readable format that shows what files are needed for a given game. This tends to be the only way that this type of file is generated and for good reason: it is probably the worst type of file to parse for a program even though it is well-structured. The only things included in this are the file names, their CRC and SHA-1 (if available) followed by some basic text for bad and missing dumps.
+
+One final note: As far as I am aware, SabreTools is the only program that can read from and convert to this DAT format. Not that many users will be taking advantage of this.
+
+### Example
+
+For the sake of being complete, here is an example of a properly created MAME Listroms file. Note the complete absence of a header.
 
     ROMs required for driver "GAMEWITHROMS".
     Name                                   Size Checksum
@@ -623,8 +629,6 @@ In more recent builds of [MAME](http://mamedev.org/), it is possible to run the 
     missingdisk                                 NO GOOD DUMP KNOWN
 
     No ROMs required for device "INTERNALDEVICE".
-
-One final note: As far as I am aware, SabreTools is the only program that can read from and convert to this DAT format. Not that many users will be taking advantage of this.
 
 ## MAME List XML Format
 
