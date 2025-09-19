@@ -23,6 +23,8 @@ For features that allow for writing out to a DatFile, see the following table fo
 | `msx, openmsx` | [openMSX](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#openmsx-xml-format) |
 | `ol, offlinelist` | [OfflineList](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#offlinelist-xml-format) |
 | `rc, romcenter` | [RomCenter](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#romcenter-format) |
+| `ripemd128` | **NOT CURRENTLY IMPLEMENTED** [RIPEMD128 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) |
+| `ripemd160` | **NOT CURRENTLY IMPLEMENTED** [RIPEMD160 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) |
 | `sd, sabredat, sx, sabrexml` | [SabreDAT XML Format](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sabredat-xml-format) |
 | `sfv` | [SFV Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) |
 | `sha1` | [SHA-1 Hashfile](https://github.com/SabreTools/SabreTools/wiki/DatFile-Formats#sfv-hashing-formats) |
@@ -244,86 +246,90 @@ Even though ClrMamePro is not an XML-based format, it is still useful to see a s
             <!ELEMENT romof (#CDATA)>
             <!ELEMENT sampleof (#CDATA)>
             <!ELEMENT release EMPTY>
-                <!ATTLIIST release name CDATA #REQUIRED>
-                <!ATTLIIST release region CDATA #REQUIRED>
-                <!ATTLIIST release language CDATA #IMPLIED>
-                <!ATTLIIST release date CDATA #IMPLIED>
-                <!ATTLIIST release default (yes|no) "no">
+                <!ATTLIST release name CDATA #REQUIRED>
+                <!ATTLIST release region CDATA #REQUIRED>
+                <!ATTLIST release language CDATA #IMPLIED>
+                <!ATTLIST release date CDATA #IMPLIED>
+                <!ATTLIST release default (yes|no) "no">
             <!ELEMENT biosset EMPTY>
-                <!ATTLIIST biosset name CDATA #REQUIRED>
-                <!ATTLIIST biosset description CDATA #REQUIRED>
-                <!ATTLIIST biosset default (yes|no) "no">
+                <!ATTLIST biosset name CDATA #REQUIRED>
+                <!ATTLIST biosset description CDATA #REQUIRED>
+                <!ATTLIST biosset default (yes|no) "no">
             <!ELEMENT rom EMPTY>
-                <!ATTLIIST rom name CDATA #REQUIRED>
-                <!ATTLIIST rom size CDATA #REQUIRED>
-                <!ATTLIIST rom crc CDATA #IMPLIED>
-                <!ATTLIIST rom md5 CDATA #IMPLIED>
-                <!ATTLIIST rom sha1 CDATA #IMPLIED>
-                <!ATTLIIST rom sha256 CDATA #IMPLIED>
-                <!ATTLIIST rom sha384 CDATA #IMPLIED>
-                <!ATTLIIST rom sha512 CDATA #IMPLIED>
-                <!ATTLIIST rom spamsum CDATA #IMPLIED>
-                <!ATTLIIST rom xxh3_64 CDATA #IMPLIED>
-                <!ATTLIIST rom xxh3_128 CDATA #IMPLIED>
-                <!ATTLIIST rom merge CDATA #IMPLIED>
-                <!ATTLIIST rom status (none|good|baddump|nodump|verified) "good">
-                <!ATTLIIST rom region CDATA #IMPLIED>
-                <!ATTLIIST rom flags CDATA #IMPLIED>
-                <!ATTLIIST rom offs CDATA #IMPLIED>
-                <!ATTLIIST rom serial CDATA #IMPLIED>
-                <!ATTLIIST rom header CDATA #IMPLIED>
-                <!ATTLIIST rom date CDATA #IMPLIED>
-                <!ATTLIIST rom inverted (yes|no) "no">
-                <!ATTLIIST rom mia (yes|no) "no">
+                <!ATTLIST rom name CDATA #REQUIRED>
+                <!ATTLIST rom size CDATA #REQUIRED>
+                <!ATTLIST rom crc CDATA #IMPLIED>
+                <!ATTLIST rom md2 CDATA #IMPLIED>
+                <!ATTLIST rom md4 CDATA #IMPLIED>
+                <!ATTLIST rom md5 CDATA #IMPLIED>
+                <!ATTLIST rom ripemd128 CDATA #IMPLIED>
+                <!ATTLIST rom ripemd160 CDATA #IMPLIED>
+                <!ATTLIST rom sha1 CDATA #IMPLIED>
+                <!ATTLIST rom sha256 CDATA #IMPLIED>
+                <!ATTLIST rom sha384 CDATA #IMPLIED>
+                <!ATTLIST rom sha512 CDATA #IMPLIED>
+                <!ATTLIST rom spamsum CDATA #IMPLIED>
+                <!ATTLIST rom xxh3_64 CDATA #IMPLIED>
+                <!ATTLIST rom xxh3_128 CDATA #IMPLIED>
+                <!ATTLIST rom merge CDATA #IMPLIED>
+                <!ATTLIST rom status (none|good|baddump|nodump|verified) "good">
+                <!ATTLIST rom region CDATA #IMPLIED>
+                <!ATTLIST rom flags CDATA #IMPLIED>
+                <!ATTLIST rom offs CDATA #IMPLIED>
+                <!ATTLIST rom serial CDATA #IMPLIED>
+                <!ATTLIST rom header CDATA #IMPLIED>
+                <!ATTLIST rom date CDATA #IMPLIED>
+                <!ATTLIST rom inverted (yes|no) "no">
+                <!ATTLIST rom mia (yes|no) "no">
             <!ELEMENT disk EMPTY>
-                <!ATTLIIST disk name CDATA #REQUIRED>
-                <!ATTLIIST disk md5 CDATA #IMPLIED>
-                <!ATTLIIST disk sha1 CDATA #IMPLIED>
-                <!ATTLIIST disk merge CDATA #IMPLIED>
-                <!ATTLIIST disk status (none|good|baddump|nodump|verified) "good">
-                <!ATTLIIST disk flags CDATA #IMPLIED>
+                <!ATTLIST disk name CDATA #REQUIRED>
+                <!ATTLIST disk md5 CDATA #IMPLIED>
+                <!ATTLIST disk sha1 CDATA #IMPLIED>
+                <!ATTLIST disk merge CDATA #IMPLIED>
+                <!ATTLIST disk status (none|good|baddump|nodump|verified) "good">
+                <!ATTLIST disk flags CDATA #IMPLIED>
             <!ELEMENT media EMPTY>
-                <!ATTLIIST media name CDATA #REQUIRED>
-                <!ATTLIIST media md5 CDATA #IMPLIED>
-                <!ATTLIIST media sha1 CDATA #IMPLIED>
-                <!ATTLIIST media sha256 CDATA #IMPLIED>
-                <!ATTLIIST media spamsum CDATA #IMPLIED>
+                <!ATTLIST media name CDATA #REQUIRED>
+                <!ATTLIST media md5 CDATA #IMPLIED>
+                <!ATTLIST media sha1 CDATA #IMPLIED>
+                <!ATTLIST media sha256 CDATA #IMPLIED>
+                <!ATTLIST media spamsum CDATA #IMPLIED>
             <!ELEMENT sample EMPTY>
-                <!ATTLIIST sample name CDATA #REQUIRED>
+                <!ATTLIST sample name CDATA #REQUIRED>
             <!ELEMENT archive EMPTY>
-                <!ATTLIIST archive name CDATA #REQUIRED>
+                <!ATTLIST archive name CDATA #REQUIRED>
             <!ELEMENT chip EMPTY>
-                <!ATTLIIST chip type (cpu|audio) #REQUIRED>
-                <!ATTLIIST chip name CDATA #REQUIRED>
-                <!ATTLIIST chip flags CDATA #IMPLIED>
-                <!ATTLIIST chip clock CDATA #IMPLIED>
+                <!ATTLIST chip type (cpu|audio) #REQUIRED>
+                <!ATTLIST chip name CDATA #REQUIRED>
+                <!ATTLIST chip flags CDATA #IMPLIED>
+                <!ATTLIST chip clock CDATA #IMPLIED>
             <!ELEMENT video EMPTY>
-                <!ATTLIIST video screen (raster|vector) #REQUIRED>
-                <!ATTLIIST video orientation (vertical|horizontal) #REQUIRED>
-                <!ATTLIIST video x CDATA #IMPLIED>
-                <!ATTLIIST video y CDATA #IMPLIED>
-                <!ATTLIIST video aspectx CDATA #IMPLIED>
-                <!ATTLIIST video aspecty CDATA #IMPLIED>
-                <!ATTLIIST video freq CDATA #IMPLIED>
+                <!ATTLIST video screen (raster|vector) #REQUIRED>
+                <!ATTLIST video orientation (vertical|horizontal) #REQUIRED>
+                <!ATTLIST video x CDATA #IMPLIED>
+                <!ATTLIST video y CDATA #IMPLIED>
+                <!ATTLIST video aspectx CDATA #IMPLIED>
+                <!ATTLIST video aspecty CDATA #IMPLIED>
+                <!ATTLIST video freq CDATA #IMPLIED>
             <!ELEMENT sound EMPTY>
-                <!ATTLIIST sound channels CDATA #REQUIRED>
+                <!ATTLIST sound channels CDATA #REQUIRED>
             <!ELEMENT input EMPTY>
-                <!ATTLIIST input players CDATA #REQUIRED>
-                <!ATTLIIST input control CDATA #IMPLIED>
-                <!ATTLIIST input buttons CDATA #REQUIRED>
-                <!ATTLIIST input coins CDATA #IMPLIED>
-                <!ATTLIIST input tilt (yes|no) "no">
-                <!ATTLIIST input service (yes|no) "no">
+                <!ATTLIST input players CDATA #REQUIRED>
+                <!ATTLIST input control CDATA #IMPLIED>
+                <!ATTLIST input buttons CDATA #REQUIRED>
+                <!ATTLIST input coins CDATA #IMPLIED>
+                <!ATTLIST input tilt (yes|no) "no">
+                <!ATTLIST input service (yes|no) "no">
             <!ELEMENT dipswitch EMPTY>
-                <!ATTLIIST dipswitch name CDATA #REQUIRED>
-                <!ATTLIIST dipswitch entry ENTITIES #IMPLIED>
-                <!ATTLIIST dipswitch default (yes|no) "no">
+                <!ATTLIST dipswitch name CDATA #REQUIRED>
+                <!ATTLIST dipswitch entry ENTITIES #IMPLIED>
+                <!ATTLIST dipswitch default (yes|no) "no">
             <!ELEMENT driver EMPTY>
-                <!ATTLIIST driver status (good|imperfect|preliminary) #REQUIRED>
-                <!ATTLIIST driver color (good|imperfect|preliminary) #IMPLIED>
-                <!ATTLIIST driver sound (good|imperfect|preliminary) #IMPLIED>
-                <!ATTLIIST driver palettesize CDATA #IMPLIED>
-                <!ATTLIIST driver blit (plain|dirty) #IMPLIED>
+                <!ATTLIST driver status (good|imperfect|preliminary) #REQUIRED>
+                <!ATTLIST driver color (good|imperfect|preliminary) #IMPLIED>
+                <!ATTLIST driver sound (good|imperfect|preliminary) #IMPLIED>
+                <!ATTLIST driver palettesize CDATA #IMPLIED>
+                <!ATTLIST driver blit (plain|dirty) #IMPLIED>
     ]>
 
 ## DOSCenter Format
@@ -366,11 +372,11 @@ Even though DOSCenter is not an XML-based format, it is still useful to see a st
         <!ELEMENT game (name, file*)>
             <!ELEMENT name (#CDATA)>
             <!ELEMENT file EMPTY>
-                <!ATTLIIST file name CDATA #REQUIRED>
-                <!ATTLIIST file size CDATA #REQUIRED>
-                <!ATTLIIST file crc CDATA #IMPLIED>
-                <!ATTLIIST file sha1 CDATA #IMPLIED>
-                <!ATTLIIST file date CDATA #IMPLIED>
+                <!ATTLIST file name CDATA #REQUIRED>
+                <!ATTLIST file size CDATA #REQUIRED>
+                <!ATTLIST file crc CDATA #IMPLIED>
+                <!ATTLIST file sha1 CDATA #IMPLIED>
+                <!ATTLIST file date CDATA #IMPLIED>
     ]>
 
 ## Everdrive SMDB Format
@@ -597,7 +603,11 @@ The Logiqx XML format has been modified by so many projects and people that the 
                 <!ATTLIST rom name CDATA #REQUIRED>
                 <!ATTLIST rom size CDATA #REQUIRED>
                 <!ATTLIST rom crc CDATA #IMPLIED>
+                <!ATTLIST rom md2 CDATA #IMPLIED>
+                <!ATTLIST rom md4 CDATA #IMPLIED>
                 <!ATTLIST rom md5 CDATA #IMPLIED>
+                <!ATTLIST rom ripemd128 CDATA #IMPLIED>
+                <!ATTLIST rom ripemd160 CDATA #IMPLIED>
                 <!ATTLIST rom sha1 CDATA #IMPLIED>
                 <!ATTLIST rom sha256 CDATA #IMPLIED>
                 <!ATTLIST rom sha384 CDATA #IMPLIED>
