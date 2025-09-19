@@ -1172,6 +1172,10 @@ I have been unable to locate an official DTD or XSD for this format, so one crea
 
 The [openMSX](https://raw.githubusercontent.com/openMSX/openMSX/master/share/softwaredb.xml) XML format is unique to the [openMSX emulator](http://openmsx.org/) and contains many distinctions between items that are not available in other formats. These DATs tend to be used to catalog the available pieces of MSX software and have been tailor-made for this purpose.
 
+### Example
+
+Below is an older, trimmed example taken from a real openMSX software database file.
+
     <?xml version="1.0" encoding="utf-8"?>
     <!DOCTYPE softwaredb SYSTEM "softwaredb1.dtd">
     <softwaredb timestamp="1590601761">
@@ -1209,6 +1213,52 @@ The [openMSX](https://raw.githubusercontent.com/openMSX/openMSX/master/share/sof
     </software>
     </softwarelist>
     <!-- Roms in this XML file:5821 - Created on Wed May 27 2020 - 9:49:32 AKDT-->
+
+### Original Document Type Definition (DTD)
+
+Implied by the header in the example, there is a DTD available directly from [the openMSX GitHub](https://github.com/openMSX/openMSX/blob/master/share/softwaredb1.dtd). It has been mirrored here for convenience.
+
+    <!ELEMENT softwaredb (person*)>
+    <!ELEMENT software (title, genmsxid?, system, company,year,country,dump)>
+    <!ELEMENT title (#PCDATA)>
+    <!ELEMENT genmsxid (#PCDATA)>
+    <!ELEMENT system (#PCDATA)>
+    <!ELEMENT company (#PCDATA)>
+    <!ELEMENT year (#PCDATA)>
+    <!ELEMENT country (#PCDATA)>
+    <!ELEMENT dump (#PCDATA)>
+
+### Document Type Definition (DTD)
+
+Notably, the official DTD appears to be missing a subset of elements. The DTD that SabreTools uses for parsing can be found here.
+
+    <!ELEMENT softwaredb (software*)>
+        <!ATTLIST softwaredb timestamp #IMPLIED>
+        <!ELEMENT software (title, genmsxid?, system, company, year, country, dump*)>
+            <!ELEMENT title (#PCDATA)>
+            <!ELEMENT genmsxid (#PCDATA)>
+            <!ELEMENT system (#PCDATA)>
+            <!ELEMENT company (#PCDATA)>
+            <!ELEMENT year (#PCDATA)>
+            <!ELEMENT country (#PCDATA)>
+            <!ELEMENT dump (original?, rom?, megarom?, sccpluscart?)>
+                <!ELEMENT original (#CDATA)>
+                    <!ATTLIST original value #IMPLIED>
+                <!ELEMENT rom (start?, type?, hash?, remark?)>
+                    <!ELEMENT start (#CDATA)>
+                    <!ELEMENT type (#CDATA)>
+                    <!ELEMENT hash (#CDATA)>
+                    <!ELEMENT remark (#CDATA)>
+                <!ELEMENT megarom (start?, type?, hash?, remark?)>
+                    <!ELEMENT start (#CDATA)>
+                    <!ELEMENT type (#CDATA)>
+                    <!ELEMENT hash (#CDATA)>
+                    <!ELEMENT remark (#CDATA)>
+                <!ELEMENT sccpluscart (start?, type?, hash?, remark?)>
+                    <!ELEMENT start (#CDATA)>
+                    <!ELEMENT type (#CDATA)>
+                    <!ELEMENT hash (#CDATA)>
+                    <!ELEMENT remark (#CDATA)>
 
 ## RomCenter Format
 
