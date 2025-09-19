@@ -63,6 +63,7 @@ This is an example file that contains one variant of the `file` element that act
 
 This is a full DTD based on research into the format. As far as I am aware, there is no official DTD or XSD available.
 
+    <!DOCTYPE archive [
     <!ELEMENT files (file+)>
         <!ELEMENT file (name?, source?, btih?, mtime?, size?, md5?, crc32?, sha1?, filecount?, format?, original?, summation?, matrix_number?, collection-catalog-number?, publisher?, comment?, asr_detected_lang?, asr_detected_lang_conf?, asr_transcribed_lang?, whisper_asr_module_version?, whisper_model_hash?, whisper_model_name?, whisper_version?, cloth_cover_detection_module_version?, hocr_char_to_word_hocr_version?, hocr_char_to_word_module_version?, hocr_fts_text_hocr_version?, hocr_fts_text_module_version?, hocr_pageindex_hocr_version?, hocr_pageindex_module_version?, ocr?, ocr_converted?, ocr_detected_lang?, ocr_detected_lang_conf?, ocr_detected_script?, ocr_detected_script_conf?, ocr_module_version?, ocr_parameters?, pdf_module_version?, word_conf_0_10?, word_conf_11_20?, word_conf_21_30?, word_conf_31_40?, word_conf_41_50?, word_conf_51_60?, word_conf_61_70?, word_conf_71_80?, word_conf_81_90?, word_conf_91_100?, album?, artist?, bitrate?, creator?, height?, length?, preview-image?, rotation?, title?, track?, width?)>
             <!ELEMENT name (#CDATA)>
@@ -125,6 +126,7 @@ This is a full DTD based on research into the format. As far as I am aware, ther
             <!ELEMENT title (#CDATA)>
             <!ELEMENT track (#CDATA)>
             <!ELEMENT width? (#CDATA)>
+    ]>
 
 ## AttractMode Format
 
@@ -177,6 +179,7 @@ This is a simple example of a ClrMamePro DAT, showcasing the unique way that it 
 
 Even though ClrMamePro is not an XML-based format, it is still useful to see a structural definition in this format. The types of `game`, `machine`, `resource`, and `set` had different meanings originally, but now are treated as aliases for the same type. In the DTD below, only `game` is defined to cut down on repetition. As far as I am aware, there is no official specification available.
 
+    <!DOCTYPE clrmamepro [
     <!ELEMENT (clrmamepro?, game*, machine*, resource*, set*)>
         <!ELEMENT clrmamepro (name?, description?, rootdir?, category?, version?, date?, author?, homepage?, url?, comment?, type?, forcemerging?, forcezipping?, forcepacking?)>
             <!ELEMENT name (#CDATA)>
@@ -284,6 +287,7 @@ Even though ClrMamePro is not an XML-based format, it is still useful to see a s
                 <!ATTLIIST driver sound (good|imperfect|preliminary) #IMPLIED>
                 <!ATTLIIST driver palettesize CDATA #IMPLIED>
                 <!ATTLIIST driver blit (plain|dirty) #IMPLIED>
+    ]>
 
 ## DOSCenter Format
 
@@ -312,6 +316,7 @@ This is a simple DOSCenter file with a single entry. This example includes the `
 
 Even though DOSCenter is not an XML-based format, it is still useful to see a structural definition in this format. As far as I am aware, there is no official specification available.
 
+    <!DOCTYPE doscenter [
     <!ELEMENT (doscenter?, game*)>
         <!ELEMENT doscenter (name?, description?, version?, date?, author?, homepage?, comment?)>
             <!ELEMENT name (#CDATA)>
@@ -329,6 +334,7 @@ Even though DOSCenter is not an XML-based format, it is still useful to see a st
                 <!ATTLIIST file crc CDATA #IMPLIED>
                 <!ATTLIIST file sha1 CDATA #IMPLIED>
                 <!ATTLIIST file date CDATA #IMPLIED>
+    ]>
 
 ## Everdrive SMDB Format
 
@@ -474,6 +480,7 @@ The official DTD for the Logiqx XML format is as follows.
 
 The Logiqx XML format has been modified by so many projects and people that the above DTD no longer represents the actual extent of the supported fields and types. Below is a modified version of the DTD that includes all currently-documented extensions to the format. The types of `game` and `machine` had different meanings originally, but now are treated as aliases for the same type. In the DTD below, only `game` is defined to cut down on repetition. As far as I know, this complete version of the DTD is not published anywhere else.
 
+    <!DOCTYPE logiqx [
     <!ELEMENT datafile (header?, game+, dir*)>
         <!ATTLIST datafile build CDATA #IMPLIED>
         <!ATTLIST datafile debug (yes|no) "no">
@@ -605,6 +612,7 @@ The Logiqx XML format has been modified by so many projects and people that the 
             <!ELEMENT hash (#PCDATA)>
         <!ELEMENT dir (dir*, game*)>
             <!ATTLIST dir name CDATA #REQUIRED>
+    ]>
 
 ## MAME Listroms Format
 
