@@ -1270,6 +1270,8 @@ Each individual game in the GAMES section are patterned off of the following for
 
     ¬parent name¬parent description¬game name¬game description¬rom name¬rom crc¬rom size¬romof name¬merge name¬
 
+### Example
+
 Every part matches to something else that would be found in the other standardized formats. Note the usage of the special character to deliminate. Also note that every line has to contain a reference to the parent set name, so be careful when editing by hand. See below for a complete example of a sample DAT in this format. All information below is sourced from [http://www.logiqx.com/DatFAQs/RomCenter.php](http://www.logiqx.com/DatFAQs/RomCenter.php).
 
     [CREDITS]
