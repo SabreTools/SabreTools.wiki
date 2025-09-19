@@ -40,6 +40,10 @@ More formats may be supported in the future if they contain hash information. Pl
 
 [Archive.org](https://archive.org/) is a well-known and respected digital library for almost everything that you could possibly think of. Each of the uploads includes an XML file list that has a lot of the same information that can be found in other DAT formats, including size and hashes.
 
+### Example
+
+This is an example file that contains one variant of the `file` element that actually includes hashes. Not all elements include hashes and not all tags are used in each `file` type. Unfortunately, there are no indicators of the "type" of `file` outside of the contents.
+
     <?xml version="1.0" encoding="utf-8"?>
     <files>
         <file name="rom.bin" source="original">
@@ -55,6 +59,73 @@ More formats may be supported in the future if they contain hash information. Pl
         </file>
     </files>
 
+### Document Type Definition (DTD)
+
+This is a full DTD based on research into the format. As far as I am aware, there is no official DTD or XSD available.
+
+    <!ELEMENT files (file+)>
+        <!ELEMENT file (name?, source?, btih?, mtime?, size?, md5?, crc32?, sha1?, filecount?, format?, original?, summation?, matrix_number?, collection-catalog-number?, publisher?, comment?, asr_detected_lang?, asr_detected_lang_conf?, asr_transcribed_lang?, whisper_asr_module_version?, whisper_model_hash?, whisper_model_name?, whisper_version?, cloth_cover_detection_module_version?, hocr_char_to_word_hocr_version?, hocr_char_to_word_module_version?, hocr_fts_text_hocr_version?, hocr_fts_text_module_version?, hocr_pageindex_hocr_version?, hocr_pageindex_module_version?, ocr?, ocr_converted?, ocr_detected_lang?, ocr_detected_lang_conf?, ocr_detected_script?, ocr_detected_script_conf?, ocr_module_version?, ocr_parameters?, pdf_module_version?, word_conf_0_10?, word_conf_11_20?, word_conf_21_30?, word_conf_31_40?, word_conf_41_50?, word_conf_51_60?, word_conf_61_70?, word_conf_71_80?, word_conf_81_90?, word_conf_91_100?, album?, artist?, bitrate?, creator?, height?, length?, preview-image?, rotation?, title?, track?, width?)>
+            <!ELEMENT name (#CDATA)>
+            <!ELEMENT source (#CDATA)>
+            <!ELEMENT btih (#CDATA)>
+            <!ELEMENT mtime (#CDATA)>
+            <!ELEMENT size (#CDATA)>
+            <!ELEMENT md5 (#CDATA)>
+            <!ELEMENT crc32 (#CDATA)>
+            <!ELEMENT sha1 (#CDATA)>
+            <!ELEMENT filecount (#CDATA)>
+            <!ELEMENT format (#CDATA)>
+            <!ELEMENT original (#CDATA)>
+            <!ELEMENT summation (#CDATA)>
+            <!ELEMENT matrix_number (#CDATA)>
+            <!ELEMENT collection-catalog-number (#CDATA)>
+            <!ELEMENT publisher (#CDATA)>
+            <!ELEMENT comment (#CDATA)>
+            <!ELEMENT asr_detected_lang (#CDATA)>
+            <!ELEMENT asr_detected_lang_conf (#CDATA)>
+            <!ELEMENT asr_transcribed_lang (#CDATA)>
+            <!ELEMENT whisper_asr_module_version (#CDATA)>
+            <!ELEMENT whisper_model_hash (#CDATA)>
+            <!ELEMENT whisper_model_name (#CDATA)>
+            <!ELEMENT whisper_version (#CDATA)>
+            <!ELEMENT cloth_cover_detection_module_version (#CDATA)>
+            <!ELEMENT hocr_char_to_word_hocr_version (#CDATA)>
+            <!ELEMENT hocr_char_to_word_module_version (#CDATA)>
+            <!ELEMENT hocr_fts_text_hocr_version (#CDATA)>
+            <!ELEMENT hocr_fts_text_module_version (#CDATA)>
+            <!ELEMENT hocr_pageindex_hocr_version (#CDATA)>
+            <!ELEMENT hocr_pageindex_module_version (#CDATA)>
+            <!ELEMENT ocr (#CDATA)>
+            <!ELEMENT ocr_converted (#CDATA)>
+            <!ELEMENT ocr_detected_lang (#CDATA)>
+            <!ELEMENT ocr_detected_lang_conf (#CDATA)>
+            <!ELEMENT ocr_detected_script (#CDATA)>
+            <!ELEMENT ocr_detected_script_conf (#CDATA)>
+            <!ELEMENT ocr_module_version (#CDATA)>
+            <!ELEMENT ocr_parameters (#CDATA)>
+            <!ELEMENT pdf_module_version (#CDATA)>
+            <!ELEMENT word_conf_0_10 (#CDATA)>
+            <!ELEMENT word_conf_11_20 (#CDATA)>
+            <!ELEMENT word_conf_21_30 (#CDATA)>
+            <!ELEMENT word_conf_31_40 (#CDATA)>
+            <!ELEMENT word_conf_41_50 (#CDATA)>
+            <!ELEMENT word_conf_51_60 (#CDATA)>
+            <!ELEMENT word_conf_61_70 (#CDATA)>
+            <!ELEMENT word_conf_71_80 (#CDATA)>
+            <!ELEMENT word_conf_81_90 (#CDATA)>
+            <!ELEMENT word_conf_91_100 (#CDATA)>
+            <!ELEMENT album (#CDATA)>
+            <!ELEMENT artist (#CDATA)>
+            <!ELEMENT bitrate (#CDATA)>
+            <!ELEMENT creator (#CDATA)>
+            <!ELEMENT height (#CDATA)>
+            <!ELEMENT length (#CDATA)>
+            <!ELEMENT preview-image (#CDATA)>
+            <!ELEMENT rotation (#CDATA)>
+            <!ELEMENT title (#CDATA)>
+            <!ELEMENT track (#CDATA)>
+            <!ELEMENT width? (#CDATA)>
+
 ## AttractMode Format
 
 [AttractMode](http://attractmode.org/) is an emulator frontend that allows an end user to set up multiple emulators for easy access. For some reason, AttractMode has its own DAT format that is SSV-derived. Here is the current list of fields in the order that they are parsed:
@@ -66,6 +137,10 @@ All of these are the column names that should be the first line of the DAT, with
 ## ClrMamePro Format
 
 The [ClrMamePro](https://mamedev.emulab.it/clrmamepro/) DAT format is considered to be easy to manually edit and create because of its straightforward syntax. However, because it is proprietary, a custom parser has to be written for it. All information below is sourced from [http://www.logiqx.com/DatFAQs/CMPro.php](http://www.logiqx.com/DatFAQs/CMPro.php)
+
+### Example
+
+This is a simple example of a ClrMamePro DAT, showcasing the unique way that it handles fields and values.
 
     clrmamepro (
         name "DATNAME"
@@ -97,6 +172,118 @@ The [ClrMamePro](https://mamedev.emulab.it/clrmamepro/) DAT format is considered
         year YEAR
         rom ( name "ROMNAME" size SIZE crc CRC md5 MD5 sha1 SHA1 )
     )
+
+### Document Type Definition (DTD)
+
+Even though ClrMamePro is not an XML-based format, it is still useful to see a structural definition in this format. The types of `game`, `machine`, `resource`, and `set` had different meanings originally, but now are treated as aliases for the same type. In the DTD below, only `game` is defined to cut down on repetition. As far as I am aware, there is no official specification available.
+
+    <!ELEMENT (clrmamepro?, game*, machine*, resource*, set*)>
+        <!ELEMENT clrmamepro (name?, description?, rootdir?, category?, version?, date?, author?, homepage?, url?, comment?, type?, forcemerging?, forcezipping?, forcepacking?)>
+            <!ELEMENT name (#CDATA)>
+            <!ELEMENT description (#CDATA)>
+            <!ELEMENT rootdir (#CDATA)>
+            <!ELEMENT category (#CDATA)>
+            <!ELEMENT version (#CDATA)>
+            <!ELEMENT date (#CDATA)>
+            <!ELEMENT author (#CDATA)>
+            <!ELEMENT homepage (#CDATA)>
+            <!ELEMENT url (#CDATA)>
+            <!ELEMENT comment (#CDATA)>
+            <!ELEMENT header (#CDATA)>
+            <!ELEMENT type (#CDATA)>
+            <!ELEMENT forcemerging (none|split|merged|nonmerged|fullmerged|device|full) "split">
+            <!ELEMENT forcezipping (yes|no) "yes">
+            <!ELEMENT forcepacking (zip|unzip) "zip">
+        <!ELEMENT game (name, description?, year?, manufacturer?, category?, cloneof?, romof?, sampleof?, release*, biosset*, rom*, disk*, media*, sample*, archive*, chip*, video*, sound?, input?, dipswitch*, driver?)>
+            <!ELEMENT name (#CDATA)>
+            <!ELEMENT description (#CDATA)>
+            <!ELEMENT year (#CDATA)>
+            <!ELEMENT manufacturer (#CDATA)>
+            <!ELEMENT category (#CDATA)>
+            <!ELEMENT cloneof (#CDATA)>
+            <!ELEMENT romof (#CDATA)>
+            <!ELEMENT sampleof (#CDATA)>
+            <!ELEMENT release EMPTY>
+                <!ATTLIIST release name CDATA #REQUIRED>
+                <!ATTLIIST release region CDATA #REQUIRED>
+                <!ATTLIIST release language CDATA #IMPLIED>
+                <!ATTLIIST release date CDATA #IMPLIED>
+                <!ATTLIIST release default (yes|no) "no">
+            <!ELEMENT biosset EMPTY>
+                <!ATTLIIST biosset name CDATA #REQUIRED>
+                <!ATTLIIST biosset description CDATA #REQUIRED>
+                <!ATTLIIST biosset default (yes|no) "no">
+            <!ELEMENT rom EMPTY>
+                <!ATTLIIST rom name CDATA #REQUIRED>
+                <!ATTLIIST rom size CDATA #REQUIRED>
+                <!ATTLIIST rom crc CDATA #IMPLIED>
+                <!ATTLIIST rom md5 CDATA #IMPLIED>
+                <!ATTLIIST rom sha1 CDATA #IMPLIED>
+                <!ATTLIIST rom sha256 CDATA #IMPLIED>
+                <!ATTLIIST rom sha384 CDATA #IMPLIED>
+                <!ATTLIIST rom sha512 CDATA #IMPLIED>
+                <!ATTLIIST rom spamsum CDATA #IMPLIED>
+                <!ATTLIIST rom xxh3_64 CDATA #IMPLIED>
+                <!ATTLIIST rom xxh3_128 CDATA #IMPLIED>
+                <!ATTLIIST rom merge CDATA #IMPLIED>
+                <!ATTLIIST rom status (none|good|baddump|nodump|verified) "good">
+                <!ATTLIIST rom region CDATA #IMPLIED>
+                <!ATTLIIST rom flags CDATA #IMPLIED>
+                <!ATTLIIST rom offs CDATA #IMPLIED>
+                <!ATTLIIST rom serial CDATA #IMPLIED>
+                <!ATTLIIST rom header CDATA #IMPLIED>
+                <!ATTLIIST rom date CDATA #IMPLIED>
+                <!ATTLIIST rom inverted (yes|no) "no">
+                <!ATTLIIST rom mia (yes|no) "no">
+            <!ELEMENT disk EMPTY>
+                <!ATTLIIST disk name CDATA #REQUIRED>
+                <!ATTLIIST disk md5 CDATA #IMPLIED>
+                <!ATTLIIST disk sha1 CDATA #IMPLIED>
+                <!ATTLIIST disk merge CDATA #IMPLIED>
+                <!ATTLIIST disk status (none|good|baddump|nodump|verified) "good">
+                <!ATTLIIST disk flags CDATA #IMPLIED>
+            <!ELEMENT media EMPTY>
+                <!ATTLIIST media name CDATA #REQUIRED>
+                <!ATTLIIST media md5 CDATA #IMPLIED>
+                <!ATTLIIST media sha1 CDATA #IMPLIED>
+                <!ATTLIIST media sha256 CDATA #IMPLIED>
+                <!ATTLIIST media spamsum CDATA #IMPLIED>
+            <!ELEMENT sample EMPTY>
+                <!ATTLIIST sample name CDATA #REQUIRED>
+            <!ELEMENT archive EMPTY>
+                <!ATTLIIST archive name CDATA #REQUIRED>
+            <!ELEMENT chip EMPTY>
+                <!ATTLIIST chip type (cpu|audio) #REQUIRED>
+                <!ATTLIIST chip name CDATA #REQUIRED>
+                <!ATTLIIST chip flags CDATA #IMPLIED>
+                <!ATTLIIST chip clock CDATA #IMPLIED>
+            <!ELEMENT video EMPTY>
+                <!ATTLIIST video screen (raster|vector) #REQUIRED>
+                <!ATTLIIST video orientation (vertical|horizontal) #REQUIRED>
+                <!ATTLIIST video x CDATA #IMPLIED>
+                <!ATTLIIST video y CDATA #IMPLIED>
+                <!ATTLIIST video aspectx CDATA #IMPLIED>
+                <!ATTLIIST video aspecty CDATA #IMPLIED>
+                <!ATTLIIST video freq CDATA #IMPLIED>
+            <!ELEMENT sound EMPTY>
+                <!ATTLIIST sound channels CDATA #REQUIRED>
+            <!ELEMENT input EMPTY>
+                <!ATTLIIST input players CDATA #REQUIRED>
+                <!ATTLIIST input control CDATA #IMPLIED>
+                <!ATTLIIST input buttons CDATA #REQUIRED>
+                <!ATTLIIST input coins CDATA #IMPLIED>
+                <!ATTLIIST input tilt (yes|no) "no">
+                <!ATTLIIST input service (yes|no) "no">
+            <!ELEMENT dipswitch EMPTY>
+                <!ATTLIIST dipswitch name CDATA #REQUIRED>
+                <!ATTLIIST dipswitch entry ENTITIES #IMPLIED>
+                <!ATTLIIST dipswitch default (yes|no) "no">
+            <!ELEMENT driver EMPTY>
+                <!ATTLIIST driver status (good|imperfect|preliminary) #REQUIRED>
+                <!ATTLIIST driver color (good|imperfect|preliminary) #IMPLIED>
+                <!ATTLIIST driver sound (good|imperfect|preliminary) #IMPLIED>
+                <!ATTLIIST driver palettesize CDATA #IMPLIED>
+                <!ATTLIIST driver blit (plain|dirty) #IMPLIED>
 
 ## DOSCenter Format
 
