@@ -214,12 +214,16 @@ This is a simple example of a ClrMamePro DAT, showcasing the unique way that it 
         rom ( name "ROMNAME" size SIZE crc CRC md5 MD5 sha1 SHA1 )
     )
 
+    info (
+        source "Data source name and date"
+    )
+
 ### Document Type Definition (DTD)
 
 Even though ClrMamePro is not an XML-based format, it is still useful to see a structural definition in this format. The types of `game`, `machine`, `resource`, and `set` had different meanings originally, but now are treated as aliases for the same type. In the DTD below, only `game` is defined to cut down on repetition. As far as I am aware, there is no official specification available.
 
     <!DOCTYPE clrmamepro [
-    <!ELEMENT (clrmamepro?, game*, machine*, resource*, set*)>
+    <!ELEMENT (clrmamepro?, game*, machine*, resource*, set*, info?)>
         <!ELEMENT clrmamepro (name?, description?, rootdir?, category?, version?, date?, author?, homepage?, url?, comment?, type?, forcemerging?, forcezipping?, forcepacking?)>
             <!ELEMENT name (#CDATA)>
             <!ELEMENT description (#CDATA)>
@@ -330,6 +334,8 @@ Even though ClrMamePro is not an XML-based format, it is still useful to see a s
                 <!ATTLIST driver sound (good|imperfect|preliminary) #IMPLIED>
                 <!ATTLIST driver palettesize CDATA #IMPLIED>
                 <!ATTLIST driver blit (plain|dirty) #IMPLIED>
+        <!ELEMENT info (source*)>
+            <!ELEMENT source (#CDATA)>
     ]>
 
 ## DOSCenter Format
