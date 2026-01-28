@@ -240,9 +240,10 @@ Even though ClrMamePro is not an XML-based format, it is still useful to see a s
             <!ELEMENT forcemerging (none|split|merged|nonmerged|fullmerged|device|full) "split">
             <!ELEMENT forcezipping (yes|no) "yes">
             <!ELEMENT forcepacking (zip|unzip) "zip">
-        <!ELEMENT game (name, description?, year?, manufacturer?, category?, cloneof?, romof?, sampleof?, release*, biosset*, rom*, disk*, media*, sample*, archive*, chip*, video*, sound?, input?, dipswitch*, driver?)>
+        <!ELEMENT game (name, description?, driverstatus?, year?, manufacturer?, category?, cloneof?, romof?, sampleof?, release*, biosset*, rom*, disk*, media*, sample*, archive*, chip*, video*, sound?, input?, dipswitch*, driver?)>
             <!ELEMENT name (#CDATA)>
             <!ELEMENT description (#CDATA)>
+            <!ELEMENT driverstatus (#CDATA)>
             <!ELEMENT year (#CDATA)>
             <!ELEMENT manufacturer (#CDATA)>
             <!ELEMENT category (#CDATA)>
