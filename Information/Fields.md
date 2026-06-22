@@ -60,6 +60,8 @@ Below is a full list of currently supported game/machine fields. Please note tha
 | `machine.year` | Machine year | `string` | Common Machine field |
 | `machine.manufacturer` | Machine manufacturer | `string` | Common Machine field |
 | `machine.publisher` | Machine publisher | `string` | Common Machine field |
+| `machine.serial` | Machine serial code(s) | `string` | Common Machine field |
+| `machine.version` | Machine version | `string` | Common Machine field |
 | `machine.category` | Machine category | `string` | Common Machine field |
 | `machine.romof` | Machine romof parent | `string` | Common Machine field |
 | `machine.cloneof` | Machine cloneof parent | `string` | Common Machine field |

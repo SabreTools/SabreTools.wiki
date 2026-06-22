@@ -562,7 +562,7 @@ The Logiqx XML format has been modified by so many projects and people that the 
                 <!ATTLIST romcenter lockrommode (yes|no) "no">
                 <!ATTLIST romcenter lockbiosmode (yes|no) "no">
                 <!ATTLIST romcenter locksamplemode (yes|no) "no">
-        <!ELEMENT game (comment*, description, year?, manufacturer?, publisher?, category*, trurip?, release*, biosset*, rom*, disk*, media*, device_ref*, sample*, archive*, driver?, softwarelist*, url?, hash?)>
+        <!ELEMENT game (comment*, description, year?, manufacturer?, publisher?, serial?, version?, category*, trurip?, release*, biosset*, rom*, disk*, media*, device_ref*, sample*, archive*, driver?, softwarelist*, url?, hash?)>
             <!ATTLIST game name CDATA #REQUIRED>
             <!ATTLIST game sourcefile CDATA #IMPLIED>
             <!ATTLIST game isbios (yes|no) "no">
@@ -580,6 +580,8 @@ The Logiqx XML format has been modified by so many projects and people that the 
             <!ELEMENT year (#PCDATA)>
             <!ELEMENT manufacturer (#PCDATA)>
             <!ELEMENT publisher (#PCDATA)>
+            <!ELEMENT serial (#PCDATA)>
+            <!ELEMENT version (#PCDATA)>
             <!ELEMENT category (#PCDATA)>
             <!ELEMENT trurip (titleid?, publisher?, developer?, year?, genre?, subgenre?, ratings?, score?, players?, enabled?, crc?, source?, cloneof?, relatedto?)>
                 <!ELEMENT titleid (#PCDATA)>
