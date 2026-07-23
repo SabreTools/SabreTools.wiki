@@ -135,7 +135,7 @@ The Logiqx XML format has been modified by so many projects and people that the 
         <!ATTLIST datafile build CDATA #IMPLIED>
         <!ATTLIST datafile debug (yes|no) "no">
         <!ATTLIST datafile schemaLocation CDATA #IMPLIED>
-        <!ELEMENT header (id?, name, description, rootdir?, category?, version, date?, author, email?, homepage?, url?, comment?, type?, clrmamepro?, romcenter?)>
+        <!ELEMENT header (id?, name, description, rootdir?, category?, version, date?, author, email?, homepage?, url?, comment?, subset?, type?, romvault?, clrmamepro?, romcenter?)>
             <!ELEMENT id (#PCDATA)>
             <!ELEMENT name (#PCDATA)>
             <!ELEMENT description (#PCDATA)>
@@ -148,7 +148,14 @@ The Logiqx XML format has been modified by so many projects and people that the 
             <!ELEMENT homepage (#PCDATA)>
             <!ELEMENT url (#PCDATA)>
             <!ELEMENT comment (#PCDATA)>
+            <!ELEMENT subset (#PCDATA)>
             <!ELEMENT type (#PCDATA)>
+            <!ELEMENT romvault EMPTY>
+                <!ATTLIST romvault header CDATA #IMPLIED>
+                <!ATTLIST romvault forcemerging (none|split|merged|nonmerged|fullmerged|device|full) "split">
+                <!ATTLIST romvault forcenodump (obsolete|required|ignore) "obsolete">
+                <!ATTLIST romvault forcepacking (zip|unzip) "zip">
+                <!ATTLIST romvault dir (noautodir|nogame)>
             <!ELEMENT clrmamepro EMPTY>
                 <!ATTLIST clrmamepro header CDATA #IMPLIED>
                 <!ATTLIST clrmamepro forcemerging (none|split|merged|nonmerged|fullmerged|device|full) "split">
@@ -176,6 +183,7 @@ The Logiqx XML format has been modified by so many projects and people that the 
             <!ATTLIST game id CDATA #IMPLIED>
             <!ATTLIST game cloneofid CDATA #IMPLIED>
             <!ATTLIST game runnable (no|partial|yes) "no">
+            <!ATTLIST game type (dir|zip|7z)>
             <!ELEMENT description (#PCDATA)>
             <!ELEMENT year (#PCDATA)>
             <!ELEMENT manufacturer (#PCDATA)>
