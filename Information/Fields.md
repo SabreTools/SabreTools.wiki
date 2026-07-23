@@ -113,6 +113,7 @@ Below is a full list of currently supported item fields:
 | `item.sha384` | SHA-384 hash | `string` | `rom` only |
 | `item.sha512` | SHA-512 hash | `string` | `rom` only |
 | `item.spamsum` | SpamSum fuzzy hash | `string` | `media` and `rom` only |
+| `item.blake3` | BLAKE3 hash | `string` | `rom` only |
 | `item.merge` | Name of item in parent set to merge with | `string` | `disk` and `rom` only |
 | `item.region` | Item region, usually referring to in the machine | `string` | `archive`, `disk`, `release`, and `rom` only |
 | `item.offset` | Offset within item to start at | `string` (might be numeric?) | `rom` only |

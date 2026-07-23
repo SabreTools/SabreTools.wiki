@@ -222,6 +222,7 @@ The Logiqx XML format has been modified by so many projects and people that the 
                 <!ATTLIST rom sha384 CDATA #IMPLIED>
                 <!ATTLIST rom sha512 CDATA #IMPLIED>
                 <!ATTLIST rom spamsum CDATA #IMPLIED>
+                <!ATTLIST rom blake3 CDATA #IMPLIED>
                 <!ATTLIST rom xxh3_64 CDATA #IMPLIED>
                 <!ATTLIST rom xxh3_128 CDATA #IMPLIED>
                 <!ATTLIST rom merge CDATA #IMPLIED>

@@ -276,6 +276,7 @@ Please note that both `partial` and `flat` are not common and may not be support
 | `%sha512%` | Replaced with item SHA-512 hash |
 | `%size%` | Replaced with item size |
 | `%spamsum%` | Replaced with item SpamSum fuzzy hash |
+| `%blake3%` | Replaced with item BLAKE3 hash |
 
 More fields may be supported in the future. Please open a [GitHub issue](https://github.com/SabreTools/SabreTools/issues) or a [pull request](https://github.com/SabreTools/SabreTools/pulls) to add them.
 

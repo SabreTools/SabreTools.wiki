@@ -9,6 +9,7 @@ For features that allow for writing out to a DatFile, see the following table fo
 | `all` | All available DatFile types |
 | `ado, archive` | [Archive.org](https://github.com/SabreTools/SabreTools/wiki/Archive.org) |
 | `am, attractmode` | [AttractMode](https://github.com/SabreTools/SabreTools/wiki/AttractMode) |
+| `blake3` | [BLAKE3 Hashfile](https://github.com/SabreTools/SabreTools/wiki/Hashfile) |
 | `cmp, clrmamepro` | [ClrMamePro](https://github.com/SabreTools/SabreTools/wiki/ClrMamePro) |
 | `csv` | [Standardized CSV](https://github.com/SabreTools/SabreTools/wiki/Separated-Value) |
 | `dc, doscenter` | [DOSCenter](https://github.com/SabreTools/SabreTools/wiki/DOSCenter) |
@@ -23,8 +24,8 @@ For features that allow for writing out to a DatFile, see the following table fo
 | `msx, openmsx` | [openMSX](https://github.com/SabreTools/SabreTools/wiki/openMSX-XML) |
 | `ol, offlinelist` | [OfflineList](https://github.com/SabreTools/SabreTools/wiki/OfflineList-XML) |
 | `rc, romcenter` | [RomCenter](https://github.com/SabreTools/SabreTools/wiki/RomCenter) |
-| `ripemd128` | **NOT CURRENTLY IMPLEMENTED** [RIPEMD128 Hashfile](https://github.com/SabreTools/SabreTools/wiki/Hashfile) |
-| `ripemd160` | **NOT CURRENTLY IMPLEMENTED** [RIPEMD160 Hashfile](https://github.com/SabreTools/SabreTools/wiki/Hashfile) |
+| `ripemd128` | [RIPEMD128 Hashfile](https://github.com/SabreTools/SabreTools/wiki/Hashfile) |
+| `ripemd160` | [RIPEMD160 Hashfile](https://github.com/SabreTools/SabreTools/wiki/Hashfile) |
 | `sd, sabredat, sx, sabrexml` | [SabreDAT XML Format](https://github.com/SabreTools/SabreTools/wiki/SabreDAT-XML) |
 | `sfv` | [SFV Hashfile](https://github.com/SabreTools/SabreTools/wiki/Hashfile) |
 | `sha1` | [SHA-1 Hashfile](https://github.com/SabreTools/SabreTools/wiki/Hashfile) |

@@ -97,6 +97,7 @@ Even though ClrMamePro is not an XML-based format, it is still useful to see a s
                 <!ATTLIST rom sha384 CDATA #IMPLIED>
                 <!ATTLIST rom sha512 CDATA #IMPLIED>
                 <!ATTLIST rom spamsum CDATA #IMPLIED>
+                <!ATTLIST rom blake3 CDATA #IMPLIED>
                 <!ATTLIST rom xxh3_64 CDATA #IMPLIED>
                 <!ATTLIST rom xxh3_128 CDATA #IMPLIED>
                 <!ATTLIST rom merge CDATA #IMPLIED>
